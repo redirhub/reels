@@ -9,8 +9,9 @@ frames propose. Each one is Leo's call; the frames already work with the script 
 |---|---|---|---|---|
 | D-1 | 14 | "Amazon doesn't need to pay itself a commission… [pause] So it looks like these two names now earn money for someone else, every time someone shops through them." | "Amazon doesn't need to pay itself a commission… [pause] So whoever holds that tag earns a cut, every time someone shops through them. Who that is… isn't public." | ❌ as written: awake.com is registered to Amazon Technologies, Inc. (open-questions.md F-1). The new line keeps the twist (a tag that doesn't belong) and says only what the trace shows. It matches the Commission frame ("Paid to the tag's owner", "whose? not public"). |
 | D-2 | 16 | "That's the part nobody thinks about. A domain you let go doesn't stop working… [pause] It starts working for someone else." | "That's the part nobody thinks about. Let a domain go, and it doesn't stop working… [pause] It starts working for someone else." | Small, but it stops implying Amazon let these names go (F-1b). LetGo already uses generic cards. Optional. |
-| D-3 | — (heading) | "C · The names that got away" | "C · The names with a tag" | The chapter card's title. The names didn't get away (RDAP). Not spoken. |
+| D-3 | — (headings) | "C · The names that got away" | "C · The other names" (Chapter 2 card); Chapter 3 keeps the script's "What Amazon holds on to" | The names didn't get away (RDAP), and a title that names the tag or the missing O gives the reveal away before the viewer spots it. Not spoken. |
 | D-4 | 20 | "In 2018, researchers found more than a thousand…" | "In 2018, a security researcher found more than a thousand…" | Krebs credits one researcher (F-3). |
+| D-6 | 25 | "Keep each one pointing home, with a permanent redirect, a 301…" | unchanged; see open-questions.md F-7 | The film's own trace of relentless.com ends in a **302** (Hook, Checker). A viewer who knows redirects will notice the advice and the example differ. Options in F-7. |
 | D-5 | 9 | "Thirty years later, relentless dot com…" | "More than thirty years later, relentless dot com…" | Registered 1994-09-25: 32 years (F-5). On screen: "30+ YEARS LATER". |
 
 ## What the frames add or reshape (no voice change needed)
@@ -33,12 +34,13 @@ frames propose. Each one is Leo's call; the frames already work with the script 
 | Frame | On screen | Why |
 |---|---|---|
 | OnPurpose, Door, Flip, TagReveal, Bookmall, Checker, ExtraE | Traced Dec 3, 2026 · Washington, D.C. | The series' trace stamp: every trace is dated. |
-| Hook | 301 · 302 | The hops of the live trace (T-1). |
+| OnPurpose | REGISTERED 1994 · STILL ON · 2026 | The picture of "for decades"; 1994 is the registration (RDAP). |
 | Door | 30+ YEARS LATER · The shop is over there → | The date stamp and the door note (the note is the voice's own words). |
 | Coin | affiliate tag = commission · on every sale | The coin needs a label for first-time viewers. |
-| Commission | Paid to the tag's owner. · whose? not public | Neutral on purpose (F-1). |
+| Coin | &tag=yourstore-20 · any website's link | A generic tag: awake.com's and browse.com's appear only in their landing addresses (brief §3). |
+| Commission | Two tags. Whose? Not public. | Neutral on purpose (F-1). |
 | LetGo | a name you keep · a name let go · Let go. Still working. | Generic cards (F-1b). |
 | Typos | missing the a · missing the o · two swapped | So the voice never spells a domain. |
 | Impersonated | Source: Zscaler ThreatLabz, 2024 | The claim's source (F-4). |
-| Guards | the name it chose · the name it almost had · unregistered · Guarded. Not guarded. | New frame (beat 30a). |
+| Guards | typos of the name it chose · the name it almost had · unregistered · Guarded. Not guarded. | New frame (beat 30a). |
 | SignOff | RedirHub isn't affiliated with Amazon. | Required by the brief. |

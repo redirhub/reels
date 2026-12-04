@@ -16,7 +16,7 @@ and my own traces and registry lookups (`fact-check-claude.md`). Who answers eac
   Amazon's trademark page require something else?
 - **A-2 · Frames that use it** (always alone on its own card, identifying Amazon; never on the sign-off card, never
   next to RedirHub's logo): w50-World (board), w50-Hook, w50-OnPurpose, w50-Chosen, w50-Door, w50-Flip,
-  w50-Commission, w50-Typos, w50-Impersonated, w50-StillAddress. Moves: whole-logo fades, rises and push-ins only.
+  w50-Commission (Amazon as the destination of both landing addresses), w50-Typos, w50-Impersonated, w50-StillAddress. Moves: whole-logo fades, rises and push-ins only.
 - **A-3 · Disclaimer.** The sign-off card carries "RedirHub isn't affiliated with Amazon." (24 px, under the logo).
 
 ## X · The two exceptions to the locked rules **[Leo]**
@@ -57,8 +57,13 @@ published sources). Details: `fact-check-claude.md`.
 - **F-6 · Beats 12–13.** Amazon Associates help: links carry "&tag=(your store/tracking ID)"; "-20" is added to every
   US Associate ID. The script's wording holds. ⚠️ only because the help page is the source, not a statement about
   these two names.
+- **F-7 · 301 advice vs Amazon's 302 (beat 25).** relentless.com goes 301 (http → https) then **302** to Amazon, and
+  the Checker frame shows it; three beats later the voice says "a permanent redirect, a 301". Not wrong (a 302 is
+  Amazon's choice; a 301 is the advice for names you keep for good), but an IT viewer may call it out. Options:
+  (a) leave it; (b) add half a line to beat 26, e.g. "…the same one we used for this video. Amazon's ends in a
+  temporary 302; yours should be a 301."; (c) trace a different name in the Checker. I'd pick (b). **[Leo]**
 - **T-1 · relentless.com trace.** 301 → https://relentless.com → 302 → https://www.amazon.com/. Matches the sheet.
-  The Hook's hop label reads "301 · 302"; the Checker frame shows the three steps (301, 302, 200).
+  The Hook shows the hop as a dot (no codes in the first 3 s); the Checker frame shows the three steps (301, 302, 200).
 - **T-2 · bookmall.com trace.** 301 → https://bookmall.com, whose certificate is for an unrelated host: a browser
   stops on a **privacy error** before it ever sees the 404. The sheet says "an error page", which is right; the frame
   says "Error page". If Leo wants the exact one, "Privacy error" is the truthful label.
@@ -85,9 +90,9 @@ mybrandlegacy.com, mybrandhq.com. The home card says "your website", never a rea
 
 - **S-1 · Amber.** rule.md v0.3 says `#e49426`; the brief and `src/remotion/brand/tokens.ts` say `#E59426`. The frames
   use #E59426 (the token). One should change.
-- **S-2 · Small text.** rule.md v0.3 asks on-screen text of 48 px or more. Exceptions here: the trace stamp (24 px),
-  hop codes, the "kept"/note lines on cards (28–34 px), the source line, the disclaimer. Each is a stamp or a
-  footnote, not a line the viewer must read to follow the story. Raise the trace stamp to 32 px if that's too small.
+- **S-2 · Small text.** rule.md v0.3 asks on-screen text of 48 px or more. Exceptions here (raised at Gate 4): the
+  trace stamp (32 px), hop codes (28 px), the notes on cards (28–34 px), the source line (32 px), the disclaimer (30 px). Each is a stamp or a
+  footnote, not a line the viewer must read to follow the story.
 - **S-3 · Caveat (OFL).** The only handwriting face, only inside the 1994 props (`data-hand`): the whiteboard and the
   notepad. Approved by Leo (Dec 4). File: `style-canvas/caveat.woff2` (Latin subset, Google Fonts).
 - **S-4 · Checker additions.** `scripts/yt/keyframes-check.py` gained optional settings (HAND_FONT, HAND_FONT_FILE,

@@ -31,6 +31,7 @@ def garage(w=1100, h=640, word='Cadabra'):
          f'<rect x="120" y="470" width="760" height="26" fill="{PAPER_HI}" {L}></rect>'
          f'<path d="M180 496 L150 620 M180 496 L210 620 M820 496 L790 620 M820 496 L850 620" {L}></path>'
          # CRT monitor + keyboard
+         f'<path d="M440 340 L500 362 L500 452 L440 474 Z" fill="{PAPER_HI}" {L}></path>'
          f'<rect x="250" y="330" width="210" height="150" rx="14" fill="{PAPER_HI}" {L}></rect>'
          f'<rect x="272" y="350" width="166" height="104" rx="8" {L}></rect>'
          f'<path d="M300 480 L290 470 M410 480 L420 470" {L}></path>'
@@ -217,10 +218,17 @@ def fake_warning(w=620):
             f'box-shadow: 0 40px 90px rgba(0,0,0,0.6), 0 0 0 4px {RED}">'
             f'<div style="height: 64px; background: {RED}; display: flex; align-items: center; padding: 0 26px; gap: 14px">'
             f'<span style="width: 34px; height: 34px; border-radius: 50%; background: #FFFFFF; color: {RED}; font-size: 26px; font-weight: 800; display: flex; align-items: center; justify-content: center">!</span>'
-            f'<span style="font-size: 28px; font-weight: 800; color: #FFFFFF; letter-spacing: 0.02em">WARNING</span></div>'
+            f'<span style="font-size: 30px; font-weight: 800; color: #FFFFFF; letter-spacing: 0.02em">WARNING</span></div>'
             f'<div style="padding: 30px 32px 34px; display: flex; flex-direction: column; gap: 18px">'
             f'<span style="font-size: 44px; font-weight: 800; line-height: 1.1; color: #181D27">Your computer may be infected</span>'
             f'<span style="font-size: 26px; line-height: 1.35; color: #475467">Call support now. Do not close this window.</span>'
             f'<div style="display: flex; gap: 14px"><span style="padding: 12px 22px; border-radius: 10px; background: {RED}; color: #FFFFFF; font-size: 24px; font-weight: 700">Scan now</span>'
             f'<span style="padding: 12px 22px; border-radius: 10px; box-shadow: inset 0 0 0 2px #D0D5DD; color: #344054; font-size: 24px; font-weight: 700">Call</span></div></div>'
-            f'<div style="position: absolute; right: 18px; top: 15px; padding: 6px 12px; border-radius: 6px; background: #181D27; color: #FFFFFF; font-size: 18px; font-weight: 700; letter-spacing: 0.1em">ILLUSTRATION</div></div>')
+            f'<div style="position: absolute; right: 18px; top: 11px; padding: 6px 12px; border-radius: 6px; background: #181D27; color: #FFFFFF; font-size: 24px; font-weight: 700; letter-spacing: 0.1em">ILLUSTRATION</div></div>')
+
+
+def cm_pill(lit=False):
+    """One lookalike .cm domain in the 2018 trap grid: a pill with the name hidden, only the ending shown."""
+    c = RED if lit else INK_MUTE
+    return (f'<div style="width: 140px; height: 42px; box-sizing: border-box; border-radius: 999px; box-shadow: inset 0 0 0 2px {c}; '
+            f'display: flex; align-items: center; justify-content: center; {MONO}; font-size: 24px; font-weight: 600; color: {c}">••••.cm</div>')

@@ -132,12 +132,12 @@ def signoff_inner(end=False):
     """The sign-off card: the series name, RedirHub's logo (small), the ask, and the not-affiliated line. The right
     half stays clear (it is also the end-screen hold)."""
     return frame('night',
-                 f'<div style="position: absolute; left: 120px; top: 120px; font-size: 24px; font-weight: 700; letter-spacing: 0.22em; color: {INK_MUTE}">EPISODE #1 · <span style="{MONO}; letter-spacing: 0.04em">relentless.com</span></div>'
+                 f'<div style="position: absolute; left: 120px; top: 120px; font-size: 30px; font-weight: 700; letter-spacing: 0.2em; color: {INK_SOFT}">EPISODE #1 · <span style="{MONO}; letter-spacing: 0.04em">relentless.com</span></div>'
                  + thread_path([(-40, 660), (700, 640)], hook='st', width=4, end='arrive')
                  + f'<div data-o="sotitle" style="position: absolute; left: 120px; top: 230px; width: 800px; font-size: 120px; font-weight: 800; line-height: 0.98; letter-spacing: -0.04em">Where Does<br />It Go?</div>'
                  + f'<div data-o="soask" style="position: absolute; left: 120px; top: 520px; font-size: 44px; font-weight: 800; color: {INK}">Which domain next? <span style="color: {TEAL}">↓</span> Comments</div>'
                  + f'<div style="position: absolute; left: 120px; top: 740px; width: 220px">{rh_logo(220)}</div>'
-                 + f'<div style="position: absolute; left: 120px; top: 830px; font-size: 24px; font-weight: 600; color: {INK_MUTE}">RedirHub isn’t affiliated with Amazon.</div>',
+                 + f'<div style="position: absolute; left: 120px; top: 830px; font-size: 30px; font-weight: 600; color: {INK_SOFT}">RedirHub isn’t affiliated with Amazon.</div>',
                  extra=' data-endcard' if end else '')
 
 
@@ -152,26 +152,32 @@ def _hook():
     return frame('night',
                  place(120, 468, address_bar('relentless.com', w=800, size=56), extra=' data-o="bar"')
                  + thread_path([(920, 524), (1120, 500), (1360, 524)], hook='t1', end=None)
-                 + hop(1120, 500, '301 · 302')
+                 + hop(1120, 500, '')
                  + _amazon_at(1360, 404, 440, 240))
 
 
 @F('w50-OnPurpose', 'On purpose')
 def _onpurpose():
     return frame('desk',
-                 thread_path([(-40, 470), (650, 470)], hook='t2')
-                 + _amazon_at(650, 300, 620, 340)
-                 + caption('On purpose.', y=700, size=80, align='center')
-                 + trace_stamp(726, 820, TRACE))
+                 date_stamp('REGISTERED 1994', 120, 320)
+                 + place(120, 400, address_bar('relentless.com', w=620, size=50, cursor=False))
+                 + thread_path([(740, 450), (1000, 440), (1220, 450)], hook='t2')
+                 + date_stamp('STILL ON · 2026', 1220, 240)
+                 + _amazon_at(1220, 320, 560, 300)
+                 + caption('On purpose.', y=700, size=88)
+                 + trace_stamp(124, 830, TRACE))
 
 
 @F('w50-SeriesTitle', 'Series title')
 def _series():
+    files = place(120, 700, domain_card('relentless.com', 'kept', w=420, h=150), extra=' data-o="f0"') + ''.join(
+        place(600 + k * 400, 700, domain_card('', face_down=True, w=340, h=150), extra=f' data-o="f{k + 1}"') for k in range(3))
     return frame('night',
-                 eyebrow('A SERIES ABOUT FAMOUS DOMAINS', y=250)
-                 + f'<div data-o="title" style="position: absolute; left: 120px; top: 300px; font-size: 176px; font-weight: 800; line-height: 1; letter-spacing: -0.045em">Where Does It Go?</div>'
-                 + thread_path([(-40, 540), (1500, 540)], hook='t3', end='arrive')
-                 + f'<div data-o="ep" style="position: absolute; left: 120px; top: 600px; font-size: 60px; font-weight: 800; color: {INK_SOFT}">#1 · {mono("relentless.com", INK)}</div>')
+                 eyebrow('A SERIES ABOUT FAMOUS DOMAINS', y=150, color=INK_SOFT)
+                 + f'<div data-o="title" style="position: absolute; left: 120px; top: 200px; font-size: 176px; font-weight: 800; line-height: 1; letter-spacing: -0.045em">Where Does It Go?</div>'
+                 + thread_path([(-40, 440), (1500, 440)], hook='t3', end='arrive')
+                 + f'<div data-o="ep" style="position: absolute; left: 120px; top: 500px; font-size: 60px; font-weight: 800; color: {INK_SOFT}">#1 · {mono("relentless.com", INK)}</div>'
+                 + files)
 
 
 # ================================================================ chapter 1 · the name that almost was (beats 5–10)
@@ -201,7 +207,7 @@ def _shortlist():
                  date_stamp('1994', 120, 110, dark=False)
                  + place(560, 140, notepad(['Cadabra', 'Relentless'], w=620, h=760, circle=1, strike=(0,)))
                  + place(1240, 600, pen(420), extra=' data-o="pen"')
-                 + place(1230, 250, stamp_mark('relentless.com · registered', size=28), extra=''), vig=0.35)
+                 + place(1210, 250, stamp_mark('relentless.com · registered', size=30), extra=''), vig=0.35)
 
 
 @F('w50-Chosen', 'Amazon chosen; relentless.com pinned')
@@ -219,7 +225,7 @@ def _door():
                  + place(250, 170, door_note('relentless.com', w=420))
                  + thread_path([(700, 560), (1000, 560), (1320, 540)], hook='t4', end=None)
                  + _amazon_at(1320, 420, 460, 250)
-                 + trace_stamp(1190, 700, TRACE))
+                 + trace_stamp(1030, 700, TRACE))
 
 
 @F('w50-FaceDown', 'Two more cards, face down')
@@ -230,10 +236,10 @@ def _facedown():
                  + place(1360, 470, domain_card('', face_down=True, w=420, h=180), extra=' data-o="fd2"'), vig=0.6)
 
 
-# ================================================================ chapter 2 · the names with a tag (beats 11–16)
-@F('w50-Ch2', 'Chapter 2 · The names with a tag')
+# ================================================================ chapter 2 · the other names (beats 11–16)
+@F('w50-Ch2', 'Chapter 2 · The other names')
 def _ch2():
-    return chapter_card(2, 'The names with a tag')
+    return chapter_card(2, 'The other names')
 
 
 @F('w50-Flip', 'awake.com, browse.com: they land on Amazon too')
@@ -244,7 +250,7 @@ def _flip():
                  + thread_path([(580, 345), (900, 345), (1300, 500)], hook='t5')
                  + thread_path([(580, 685), (900, 685), (1300, 560)], hook='t6')
                  + _amazon_at(1300, 400, 480, 260)
-                 + trace_stamp(1190, 700, TRACE, color=PAPER_HI), vig=0.6)
+                 + trace_stamp(1030, 700, TRACE, color=PAPER_HI), vig=0.6)
 
 
 @F('w50-TagReveal', 'The tag at the end of the address')
@@ -263,25 +269,34 @@ def _tag():
 @F('w50-Coin', 'An affiliate tag means a commission')
 def _coin():
     chip = (f'<div style="padding: 22px 32px; border-radius: 18px; background: rgba(255,255,255,0.06); box-shadow: inset 0 0 0 2px {INK_MUTE}; '
-            f'{MONO}; font-size: 48px; color: {INK}">tag=awake.com-20</div>')
+            f'{MONO}; font-size: 48px; color: {INK}">&amp;tag=yourstore-20</div>')
     return frame('night',
                  caption('affiliate tag = commission', y=150, size=72)
+                 + label('any website’s link', 160, 380, size=36, color=INK_MUTE, w=600, weight=700)
                  + place(160, 462, chip, extra=' data-o="chip"')
-                 + thread_path([(720, 512), (1120, 512)], hook='t7', dashed=True, color=INK_MUTE, width=5)
+                 + thread_path([(780, 512), (1120, 512)], hook='t7', dashed=True, color=INK_MUTE, width=5)
                  + place(1160, 412, coin(200), extra=' data-o="coin"')
                  + label('on every sale', 1060, 650, size=44, color=INK_SOFT, w=400, weight=700, align='center', extra=' data-o="cap2"'))
 
 
-@F('w50-Commission', 'Paid to the tag, not to Amazon')
+def _tail(domain, link):
+    return (f'<div style="width: 1080px; height: 110px; box-sizing: border-box; padding: 0 40px; border-radius: 55px; background: rgba(255,255,255,0.06); '
+            f'box-shadow: inset 0 0 0 2px rgba(255,255,255,0.22); display: flex; align-items: center; overflow: hidden">'
+            f'<span style="{MONO}; font-size: 44px; color: {INK_MUTE}; white-space: nowrap">…&amp;<span style="color: {INK}; font-weight: 600">tag={domain}-20</span>&amp;linkId={link}…</span></div>')
+
+
+@F('w50-Commission', 'Two names, two tags')
 def _commission():
     return frame('night',
-                 _amazon_at(120, 380, 440, 240, caption='amazon.com', hook='amz')
-                 + thread_path([(560, 500), (820, 500)], hook='t7b', dashed=True, color=INK_MUTE, width=5)
-                 + place(850, 425, coin(150), extra=' data-o="coin"')
-                 + thread_path([(1020, 500), (1300, 500)], hook='t8', dashed=True, color=INK_MUTE, width=5)
-                 + place(1340, 330, wallet(340), extra=' data-o="wallet"')
-                 + label('whose? not public', 1290, 630, size=40, color=INK_SOFT, w=440, weight=700, align='center')
-                 + caption('Paid to the tag’s owner.', y=800, size=64))
+                 label(f'<span style="{MONO}">awake.com</span> lands on', 120, 200, size=40, color=INK_MUTE, w=1000, weight=700)
+                 + place(120, 260, _tail('awake.com', '166a'), extra=' data-o="a1"')
+                 + label(f'<span style="{MONO}">browse.com</span> lands on', 120, 430, size=40, color=INK_MUTE, w=1000, weight=700)
+                 + place(120, 490, _tail('browse.com', 'f50d'), extra=' data-o="a2"')
+                 + thread_path([(1200, 315), (1300, 315), (1400, 440)], hook='tc1')
+                 + thread_path([(1200, 545), (1300, 545), (1400, 440)], hook='tc2')
+                 + _amazon_at(1400, 330, 400, 220)
+                 + caption('Two tags. Whose? Not public.', y=760, size=64)
+                 + trace_stamp(124, 860, TRACE))
 
 
 @F('w50-Bookmall', 'bookmall.com: an error page')
@@ -293,7 +308,7 @@ def _bookmall():
                  place(160, 430, domain_card('bookmall.com', 'plain', w=480, h=180))
                  + thread_path([(640, 520), (1000, 520), (1240, 520)], hook='t9', end='dead')
                  + place(1300, 395, err, extra=' data-o="err"')
-                 + trace_stamp(1190, 700, TRACE, color=PAPER_HI), vig=0.6)
+                 + trace_stamp(1030, 700, TRACE, color=PAPER_HI), vig=0.6)
 
 
 @F('w50-LetGo', 'A name let go keeps working')
@@ -311,9 +326,9 @@ def _letgo():
 
 
 # ================================================================ chapter 3 · the missing O (beats 17–22)
-@F('w50-Ch3', 'Chapter 3 · The missing O')
+@F('w50-Ch3', 'Chapter 3 · What Amazon holds on to')
 def _ch3():
-    return chapter_card(3, 'The missing O')
+    return chapter_card(3, 'What Amazon holds on to')
 
 
 @F('w50-Typos', 'Every typo lands home')
@@ -323,7 +338,7 @@ def _typos():
     for k, (d, note) in enumerate(rows):
         y = 200 + k * 190
         out += place(120, y, address_bar(d, w=560, size=46, cursor=False), extra=f' data-o="bar{k}"')
-        out += label(note, 150, y + 100, size=28, color=INK_MUTE, w=500, weight=700)
+        out += label(note, 150, y + 98, size=32, color=INK_SOFT, w=500, weight=700)
         out += thread_path([(700, y + 46), (1000, y + 46), (1320, 470)], hook=f'ty{k}')
     return frame('night', out + _amazon_at(1320, 350, 460, 250) + caption('All of them land home.', y=820, size=64))
 
@@ -345,17 +360,20 @@ def _cameroon():
                  f'<div data-bg style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: linear-gradient(rgba(201,183,154,0.35), rgba(201,183,154,0.35)), {PAPER}"></div>'
                  + f'<div data-bg style="position: absolute; left: 0; top: -60px">{m}</div>'
                  + f'<div style="position: absolute; left: 120px; top: 110px; padding: 18px 30px; border-radius: 16px; background: {PAPER_HI}; box-shadow: 0 16px 30px rgba(0,0,0,0.25), inset 0 0 0 2px {SEPIA}">'
-                 + f'<span style="{MONO}; font-size: 64px; font-weight: 700; color: {SEPIA}">.cm</span><span style="font-size: 56px; font-weight: 800; color: {SEPIA}"> = Cameroon</span></div>', vig=0.35)
+                 + f'<span style="{MONO}; font-size: 64px; font-weight: 700; color: {SEPIA}">.cm</span><span style="font-size: 56px; font-weight: 800; color: {SEPIA}"> = Cameroon</span></div>'
+                 + f'<div data-o="loc" style="position: absolute; left: 1420px; top: 520px; width: 380px; box-sizing: border-box; padding: 24px 30px 18px; border-radius: 16px; background: {PAPER_HI}; '
+                 + f'box-shadow: 0 16px 30px rgba(0,0,0,0.25), inset 0 0 0 2px {SEPIA}; display: flex; flex-direction: column; align-items: center; gap: 6px">'
+                 + africa_map(300, 296, hook='cm2') + f'<span style="font-size: 32px; font-weight: 800; color: {SEPIA}">Africa</span></div>', vig=0.35)
 
 
 @F('w50-Trap2018', '2018: a thousand .cm traps')
 def _trap():
-    doors = ''.join(place(120 + c * 52, 260 + r * 76, tiny_door(34, lit=(r * 3 + c) % 11 == 0)) for r in range(7) for c in range(18))
+    doors = ''.join(place(120 + c * 156, 230 + r * 62, cm_pill(lit=(r * 4 + c) % 9 == 0)) for r in range(8) for c in range(6))
     return frame('night',
                  date_stamp('2018', 120, 110)
                  + doors
-                 + label(f'1,000+ lookalike {mono(".cm")} domains', 120, 830, size=56, color=INK, w=1000, weight=800)
-                 + label('Walmart · Chase · Costco', 120, 900, size=34, color=INK_SOFT, w=1000, weight=700)
+                 + label(f'1,000+ lookalike {mono(".cm")} domains', 120, 816, size=56, color=INK, w=1000, weight=800)
+                 + label('Walmart · Chase · Costco', 120, 896, size=42, color=INK_SOFT, w=1000, weight=700)
                  + place(1150, 240, fake_warning(620), extra=' data-o="warn"'), vig=0.75)
 
 
@@ -367,7 +385,7 @@ def _imp():
                  + label('most impersonated brand', 128, 560, size=64, color=INK, w=900, weight=800)
                  + label('in lookalike domains', 128, 650, size=40, color=INK_SOFT, w=900, weight=700)
                  + _amazon_at(1200, 300, 560, 300, caption=None)
-                 + label('Source: Zscaler ThreatLabz, 2024', 128, 860, size=28, color=INK_MUTE, w=900, weight=600))
+                 + label('Source: Zscaler ThreatLabz, 2024', 128, 860, size=32, color=INK_SOFT, w=900, weight=600))
 
 
 @F('w50-Locks', 'Amazon locks its typo doors')
@@ -376,8 +394,7 @@ def _locks():
     out = ''
     for k, n in enumerate(names):
         x, y = 160 + (k % 2) * 820, 210 + (k // 2) * 270
-        out += place(x, y, domain_card(n, 'kept', w=600, h=170), extra=f' data-o="k{k}"')
-        out += place(x + 620, y + 52, padlock(70))
+        out += place(x, y, domain_card(n, 'kept', w=600, h=170, note='lands home', note_size=30), extra=f' data-o="k{k}"')
     return frame('cork', out + label('Locked before anyone else.', 120, 820, size=72, color=PAPER_HI, w=1680, weight=800, extra=' data-o="cap"'), vig=0.6)
 
 
@@ -408,11 +425,12 @@ def _home():
     for k, (d, _) in enumerate(DEMO):
         y = 170 + k * 170
         out += place(120, y, domain_card(d, 'kept', w=560, h=130), extra=f' data-o="h{k}"')
-        out += thread_path([(680, y + 65), (1000, y + 65), (1300, 480)], hook=f'th{k}')
+        out += place(700, y + 39, padlock(52), extra=f' data-o="p{k}"')
+        out += thread_path([(770, y + 65), (1040, y + 65), (1300, 480)], hook=f'th{k}')
     chip = (f'<div style="padding: 14px 26px; border-radius: 999px; background: {NIGHT}; box-shadow: inset 0 0 0 2px {TEAL}; {MONO}; font-size: 34px; font-weight: 600; color: {INK}">301 · permanent</div>')
     return frame('night',
                  out + place(1300, 380, site_card('your website', w=480, h=200))
-                 + place(1410, 610, f'<div style="display: flex; align-items: center; gap: 14px">{padlock(56)}<span style="font-size: 36px; font-weight: 800; color: {INK}">padlock on</span></div>')
+                 + label('padlock on each', 1300, 610, size=36, color=INK, w=480, weight=800, align='center')
                  + place(860, 860, chip, extra=' data-o="chip"'))
 
 
@@ -473,10 +491,9 @@ def _guards():
              f'<span style="{MONO}; font-size: 34px; font-weight: 600; color: {PAPER_HI}">relenteless.com</span>'
              f'<span style="font-size: 30px; font-weight: 700; color: rgba(251,247,239,0.8)">unregistered</span></div>')
     return frame('cork',
-                 label('the name it chose', 160, 250, size=48, color=PAPER_HI, w=700, weight=800)
-                 + place(160, 340, domain_card('amzon.com', 'kept', w=600, h=200), extra=' data-o="kept"')
-                 + place(780, 405, padlock(70))
-                 + label('the name it almost had', 1060, 250, size=48, color=PAPER_HI, w=760, weight=800, extra=' data-o="cap2"')
+                 label('typos of the name it chose', 160, 180, size=48, color=PAPER_HI, w=800, weight=800)
+                 + ''.join(place(160, 270 + k * 130, domain_card(d, 'kept', w=600, h=104), extra=f' data-o="g{k}"') for k, d in enumerate(['amzon.com', 'amazn.com', 'amaozn.com']))
+                 + label('the name it almost had', 1060, 180, size=48, color=PAPER_HI, w=760, weight=800, extra=' data-o="cap2"')
                  + place(1060, 340, ghost, extra=' data-o="ghost"')
                  + label('Guarded. Not guarded.', 120, 790, size=72, color=PAPER_HI, w=1680, weight=800, extra=' data-o="cap"'), vig=0.6)
 
@@ -486,7 +503,7 @@ def _still():
     return frame('cork',
                  place(160, 330, domain_card('relentless.com', 'kept', w=600, h=200))
                  + thread_path([(760, 430), (1060, 430), (1300, 430)], hook='tf', end=None)
-                 + place(1300, 300, amazon_card(500, 260, caption=None))
+                 + place(1300, 300, amazon_card(500, 260))
                  + label('Still the address.', 120, 790, size=80, color=PAPER_HI, w=1680, weight=800, extra=' data-o="cap"'), vig=0.6)
 
 

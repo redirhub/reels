@@ -184,14 +184,14 @@ def hop(x, y, code, hook='', dark=True):
     c = INK_SOFT if dark else SEPIA_SOFT
     return (f'<div{hook} style="position: absolute; left: {x - 9}px; top: {y - 9}px; width: 18px; height: 18px; border-radius: 50%; background: {NIGHT if dark else PAPER}; '
             f'box-shadow: inset 0 0 0 4px {TEAL}"></div>'
-            f'<div style="position: absolute; left: {x - 60}px; top: {y + 18}px; width: 120px; text-align: center; {MONO}; font-size: 22px; font-weight: 600; color: {c}">{code}</div>')
+            f'<div style="position: absolute; left: {x - 80}px; top: {y + 18}px; width: 160px; text-align: center; {MONO}; font-size: 28px; font-weight: 600; color: {c}">{code}</div>')
 
 
 def trace_stamp(x, y, text='Traced Dec 3, 2026 · Washington, D.C.', dark=True, hook='', color=None):
     """The trace stamp: a small evidence label under every trace."""
     c = color or (INK_SOFT if dark else SEPIA_MUTE)
-    return (f'<div{hook} style="position: absolute; left: {x}px; top: {y}px; display: inline-flex; align-items: center; gap: 10px; {MONO}; font-size: 24px; '
-            f'letter-spacing: 0.04em; color: {c}"><span style="width: 8px; height: 8px; border-radius: 50%; background: {TEAL}"></span>{text}</div>')
+    return (f'<div{hook} style="position: absolute; left: {x}px; top: {y}px; display: inline-flex; align-items: center; gap: 10px; {MONO}; font-size: 32px; '
+            f'letter-spacing: 0.03em; color: {c}"><span style="width: 10px; height: 10px; border-radius: 50%; background: {TEAL}"></span>{text}</div>')
 
 
 # ---------------------------------------------------------------- destination cards
@@ -225,7 +225,7 @@ def domain_card(name, state='kept', w=380, h=150, note=None, hook='', face_down=
     if face_down:
         body = (f'<div style="width: {w}px; height: {h}px; box-sizing: border-box; border-radius: 10px; background: {DEEP}; '
                 f'box-shadow: 0 18px 34px rgba(0,0,0,0.45), inset 0 0 0 2px rgba(255,255,255,0.10); display: flex; align-items: center; justify-content: center">'
-                f'<span style="font-size: 64px; font-weight: 800; color: rgba(255,255,255,0.22)">?</span></div>')
+                f'<span style="font-size: 64px; font-weight: 800; color: rgba(255,255,255,0.6)">?</span></div>')
         return f'<div{hook} style="position: relative; width: {w}px; height: {h}px">{body}{pin(w // 2, 0)}</div>'
     bg = GREY_CARD if state == 'gone' else PAPER_HI
     fg = SEPIA_MUTE if state == 'gone' else SEPIA
@@ -249,7 +249,7 @@ def chapter_card(num, title, sub=None, kicker=None):
             f'box-shadow: 0 0 0 10px rgba(32,167,149,0.18)"></div>')
     s = (f'<div data-o="csub" style="position: absolute; left: 580px; top: 690px; font-size: 32px; font-weight: 600; color: {INK_SOFT}">{sub}</div>' if sub else '')
     return frame('night',
-                 f'<div style="position: absolute; left: 120px; top: 120px; font-size: 24px; font-weight: 700; letter-spacing: 0.22em; color: {INK_MUTE}">WHERE DOES IT GO? · #1</div>'
+                 f'<div style="position: absolute; left: 120px; top: 120px; font-size: 30px; font-weight: 700; letter-spacing: 0.2em; color: {INK_SOFT}">WHERE DOES IT GO? · #1</div>'
                  + thread + knot
                  + f'<div style="position: absolute; left: 580px; top: 380px; {MONO}; font-size: 40px; font-weight: 600; letter-spacing: 0.2em; color: {TEAL}">{kicker or f"CHAPTER {num:02d}"}</div>'
                  + f'<div data-o="ctitle" style="position: absolute; left: 580px; top: 440px; width: 1220px; font-size: 104px; font-weight: 800; line-height: 1.02; letter-spacing: -0.035em">{title}</div>'
