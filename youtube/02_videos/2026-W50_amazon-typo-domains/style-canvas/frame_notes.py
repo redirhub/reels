@@ -93,7 +93,7 @@ META = {
                   'lightly amused', 'None (the [pause] is the joke’s timing).', 'So what did they pick?', 'The lawyer is a phone, not a person.'),
     'w50-Shortlist': ('Relentless, registered', '7', 'Relentless was on the list; he registered relentless.com.',
                       'The notepad is there from the cut, “Cadabra” struck; on “One on his list was Relentless” the circle draws round “Relentless” (draw: chosen); on “He registered relentless dot com” the stamp lands.',
-                      'storytelling', 'None.', 'Did he use it?', 'No hand drawn (v1 had a crude hand, replaced by the pen at Gate 2). Bezos is never drawn.'),
+                      'storytelling', 'None.', 'Did he use it?', 'No hand drawn (v1 had a crude hand, replaced by the pen at Check 2). Bezos is never drawn.'),
     'w50-Chosen': ('Amazon chosen, relentless.com kept', '8', 'He chose Amazon, but never let the other name go.',
                    'Match cut from paper to cork: Amazon’s card pins on “He chose Amazon”; the relentless.com card pins beside it with its teal glow (kept) on “never let the other name go”; “Never let go.” lands.',
                    'thoughtful', 'A pin into cork.', 'What does a kept name do?', 'Amazon’s logo: identifies Amazon only (A-1).'),
@@ -116,7 +116,7 @@ META = {
                  'A generic link’s tag (“&tag=yourstore-20”, “any website’s link”) comes in on “That’s an Amazon affiliate tag”; “affiliate tag = commission” lands with it; on “earn a commission” the dotted line draws and the coin appears; “on every sale” on “what you buy”.',
                  'matter-of-fact', 'None.', 'So who earns this one?', 'Generic on purpose: awake.com’s and browse.com’s tags appear only inside their landing addresses (brief §3). Wording checked against Amazon Associates help (F-6).'),
     'w50-Commission': ('Two names, two tags', '14', 'Both names land on Amazon with a tag; whose tags they are isn’t public.',
-                       'New at Gate 3, reworked at Gate 4. Both landing addresses, tails only, tags in white: awake.com’s on “Amazon doesn’t need to pay itself a commission”, browse.com’s on “these two names”; their threads draw to Amazon; “Two tags. Whose? Not public.” lands after the [pause].',
+                       'New at Check 3, reworked at Check 4. Both landing addresses, tails only, tags in white: awake.com’s on “Amazon doesn’t need to pay itself a commission”, browse.com’s on “these two names”; their threads draw to Amazon; “Two tags. Whose? Not public.” lands after the [pause].',
                        'dry, knowing', 'None.', 'And the third name?', '❌ The voice line is not supported: awake.com is registered to Amazon (open-questions.md F-1; rewrite in script-deltas.md D-1). The frame shows the tags in their addresses and nothing else; no owner shown, guessed or implied.'),
     'w50-Bookmall': ('bookmall.com: an error page', '15', 'A third early name now goes nowhere.',
                      'The card pins on “bookmall dot com”; its thread draws and ends in the red dot (dead end) on “goes nowhere”; “Error page” lands on “error page”.',
@@ -135,7 +135,7 @@ META = {
                      'intrigued, slow', 'None.', 'Where is .cm?', 'Amber once: the missing o.'),
     'w50-Cameroon': ('.cm is Cameroon', '19b', '.cm is the country ending for Cameroon.',
                      'Map zoom: out from the letters to the paper map, settling on Cameroon as it fills navy on “Cameroon”; the label lands with it; the Africa locator card pins in the corner.',
-                     'intrigued, slow', 'A page turns (paper).', 'Why would anyone want a typo of .com?', 'Natural Earth (public domain) map; the sea tinted at Gate 2; the locator added at Gate 4.'),
+                     'intrigued, slow', 'A page turns (paper).', 'Why would anyone want a typo of .com?', 'Natural Earth (public domain) map; the sea tinted at Check 2; the locator added at Check 4.'),
     'w50-Trap2018': ('2018: a thousand traps', '20', 'In 2018 a researcher found 1,000+ lookalike .cm domains; visitors got fake virus warnings.',
                      '“2018” stamps; the grid of “••••.cm” names fills row by row on “more than a thousand dot C-M domains”; a few turn red on “waiting for exactly that slip”; the brand names land as text on “Walmart, Chase or Costco”; the drawn warning pops on “fake virus warnings”.',
                      'serious, low', 'One low tone as the warning appears.', 'How often is Amazon the target?', 'The names are hidden (••••): no real lookalike is shown. Drawn warning, tagged Illustration; brands as plain text. ⚠️ “researchers” vs one researcher (F-3).'),
@@ -166,7 +166,7 @@ META = {
                    'The bar types “relenteless.com” (keyboard taps), the extra “e” lit in amber on “with an extra E”; Enter after the [pause]; the thread draws a few dots and fizzles on “Nothing.”; silence; the line and the trace stamp.',
                    'lightly → deadpan', 'Keyboard taps; then silence (the bed drops out).', 'So what does it mean?', 'Amber once: the extra e. NXDOMAIN, never registered.'),
     'w50-Guards': ('The name it chose, not the name it almost had', '30a', 'Amazon guards the typos of the name it chose, not of the name it almost had.',
-                   'New at Gate 4 (StillAddress held 12 s on one picture). Match cut from ExtraE: the dashed relenteless.com outline is the bar’s fizzle, pinned to the cork. amzon.com (kept, padlock) on “the typos of the name it chose”; the outline and its label on “Not the name it almost had”; the line after the breath.',
+                   'New at Check 4 (StillAddress held 12 s on one picture). Match cut from ExtraE: the dashed relenteless.com outline is the bar’s fizzle, pinned to the cork. amzon.com (kept, padlock) on “the typos of the name it chose”; the outline and its label on “Not the name it almost had”; the line after the breath.',
                    'warm, slow', 'None.', 'Then what is relentless.com now?', 'The outline is not a card: nobody holds the name (NXDOMAIN).'),
     'w50-StillAddress': ('Still the address', '30b', 'Relentless never became the name, but it’s still the address.',
                          'Back on the cork: relentless.com (kept) and Amazon’s card; the thread draws between them on “it’s still the address”; the line lands.',
@@ -187,21 +187,21 @@ REWORKED = {
     'w50-Bookmall': 'Genre 1 → 2: three red dots; now one, the dead end.',
     'w50-YourNames': 'Clarity 1 → 2: the card notes were 20 px; now 32 px.',
     'w50-SignOff': 'Craft 0 → 2: the thread crossed the title; it now runs under the ask.',
-    'w50-StillAddress': 'Hook 1 → 2 (Gate 4 retention map): 12 s on one picture; split, the first half is Guards.',
-    'w50-Coin': 'Idea 1 → 2 (Gate 3): one frame held beats 13–14 for 22 s; split into Coin and Commission. Honesty (Gate 4): the chip showed awake.com’s tag outside its landing address; now a generic tag.',
-    'w50-Commission': 'Honesty (Gate 4): a wallet and “Paid to the tag’s owner” drew the eye to an owner, and only awake.com’s tag was shown; now both tags, in their landing addresses.',
-    'w50-OnPurpose': 'Hook 1 → 2 (Gate 4): repeated the Hook; now 1994 → 2026 pictures “for decades”.',
-    'w50-SeriesTitle': 'Hook 1 → 2 (Gate 4): mostly empty navy; now the case files (the series’ face-down cards).',
-    'w50-Ch2': 'Hook (Gate 4): the title spoiled the tag reveal; now “The other names”.',
-    'w50-Ch3': 'Hook (Gate 4): the title spoiled the missing o; now the script’s own heading.',
-    'w50-Guards': 'Honesty (Gate 4): “the name it chose” sat over amzon.com; now three typos under “typos of the name it chose”.',
-    'w50-Trap2018': 'Craft 0 → 2: the Illustration tag covered the warning’s headline. Clarity (Gate 4): the door icons read as tombstones; now “••••.cm” names; the brands and the tag larger.',
-    'w50-Locks': 'Clarity (Gate 4): its padlocks meant “owned”, Home301’s mean HTTPS; padlocks removed here.',
-    'w50-Home301': 'Clarity (Gate 4): one padlock under “your website”; now one on each name.',
-    'w50-FaceDown': 'Clarity (Gate 4): the “?” on the face-down cards was nearly invisible; brighter.',
-    'w50-Cameroon': 'Craft 1 → 2: the paper’s ruled lines showed through the sea; the sea is tinted. Clarity (Gate 4): an Africa locator.',
-    'w50-Garage': 'Craft (Gate 4): the monitor read as a flat panel; now a CRT with depth.',
-    'w50-Hook': 'Clarity (Gate 4): “301 · 302” was jargon in the first 3 s; the hop is a dot, the codes wait for the Checker.',
+    'w50-StillAddress': 'Hook 1 → 2 (Check 4 retention map): 12 s on one picture; split, the first half is Guards.',
+    'w50-Coin': 'Idea 1 → 2 (Check 3): one frame held beats 13–14 for 22 s; split into Coin and Commission. Honesty (Check 4): the chip showed awake.com’s tag outside its landing address; now a generic tag.',
+    'w50-Commission': 'Honesty (Check 4): a wallet and “Paid to the tag’s owner” drew the eye to an owner, and only awake.com’s tag was shown; now both tags, in their landing addresses.',
+    'w50-OnPurpose': 'Hook 1 → 2 (Check 4): repeated the Hook; now 1994 → 2026 pictures “for decades”.',
+    'w50-SeriesTitle': 'Hook 1 → 2 (Check 4): mostly empty navy; now the case files (the series’ face-down cards).',
+    'w50-Ch2': 'Hook (Check 4): the title spoiled the tag reveal; now “The other names”.',
+    'w50-Ch3': 'Hook (Check 4): the title spoiled the missing o; now the script’s own heading.',
+    'w50-Guards': 'Honesty (Check 4): “the name it chose” sat over amzon.com; now three typos under “typos of the name it chose”.',
+    'w50-Trap2018': 'Craft 0 → 2: the Illustration tag covered the warning’s headline. Clarity (Check 4): the door icons read as tombstones; now “••••.cm” names; the brands and the tag larger.',
+    'w50-Locks': 'Clarity (Check 4): its padlocks meant “owned”, Home301’s mean HTTPS; padlocks removed here.',
+    'w50-Home301': 'Clarity (Check 4): one padlock under “your website”; now one on each name.',
+    'w50-FaceDown': 'Clarity (Check 4): the “?” on the face-down cards was nearly invisible; brighter.',
+    'w50-Cameroon': 'Craft 1 → 2: the paper’s ruled lines showed through the sea; the sea is tinted. Clarity (Check 4): an Africa locator.',
+    'w50-Garage': 'Craft (Check 4): the monitor read as a flat panel; now a CRT with depth.',
+    'w50-Hook': 'Clarity (Check 4): “301 · 302” was jargon in the first 3 s; the hop is a dot, the codes wait for the Checker.',
 }
 
 
@@ -213,12 +213,12 @@ def gate2(f):
         return 'Board.'
     s = 'Idea 2 · Hook 2 · Clarity 2 · Craft 2 · Honesty 2 · Genre 2.'
     if f == 'w50-Commission':
-        s += ' New at Gate 3.'
+        s += ' New at Check 3.'
     if f == 'w50-Guards':
-        s += ' New at Gate 4.'
+        s += ' New at Check 4.'
     if f in REWORKED:
         s += ' Reworked: ' + REWORKED[f]
-    s += ' Small type raised at Gate 4 where it appears (trace stamp 32 px, hop codes 28 px, chapter eyebrow 30 px, disclaimer 30 px).' if f in SMALL else ''
+    s += ' Small type raised at Check 4 where it appears (trace stamp 32 px, hop codes 28 px, chapter eyebrow 30 px, disclaimer 30 px).' if f in SMALL else ''
     return s
 
 
@@ -294,7 +294,7 @@ def md():
                 out.append(f'### `{f}` · {t}\n')
             if note:
                 out.append(f'- **Note:** {note}')
-            out.append(f'- **Gate 2:** {gate2(f)}')
+            out.append(f'- **Check 2:** {gate2(f)}')
             out.append('')
     return '\n'.join(out)
 

@@ -55,3 +55,67 @@ Amazon US Press Center, Logos: https://press.aboutamazon.com/logos (main "Amazon
 https://assets.aboutamazon.com/2e/d7/ac71f1f344c39f8949f48fc89e71/amazon-logo-squid-ink-smile-orange.png (PNG 6110 × 2047,
 squid-ink wordmark, orange smile). No SVG, black-only or white version of the main logo on that page. Non-press use is
 pointed to Amazon's Trademarks page (not readable from here). For Kris's sign-off.
+
+---
+
+# Pass 2 · Check 3: every on-screen claim (page W50 v2, 2026-12-04)
+
+Re-run today from this session's server: live traces with curl, Verisign and MarkMonitor RDAP, Google DNS; the
+published sources re-read (KrebsOnSecurity, Zscaler ThreatLabz, Amazon Associates help).
+
+## What changed since pass 1
+
+- **Traces:** every landing address is the same as on Dec 3. Amazon now answers this server's requests with 503
+  (bot protection), so the final page loads were not seen; every redirect hop was. Re-run before publishing.
+- **awake.com and browse.com** both resolve to the same IP (3.33.139.32) on MarkMonitor's name servers, and both 301
+  to Amazon's own short-link domain (amzn.to, on Amazon's AWS name servers), which 301s to the tagged Amazon URL.
+- **browse.com's registrant is redacted** (state: CA); awake.com, relentless.com and bookmall.com are registered to
+  Amazon Technologies, Inc. (Reno, NV). So "Amazon owns it" is exact for awake.com only.
+- **Krebs:** one researcher, Matthew Chambers; "more than a thousand so-called 'typosquatting' domains hosted on the
+  same Internet address"; chase[dot]cm, costco[dot]cm, walmart[dot]cm named; visitors "bombarded with malware alerts
+  and other misleading messages". Amazon is not mentioned.
+- **Zscaler (2024-09-10):** "Google, Microsoft, and Amazon emerged as the top three targeted vendors by far. Google
+  accounted for the highest percentage of typosquatting and brand impersonation instances at 28.8%, followed by
+  Microsoft at 23.6%, and Amazon at 22.3%."
+- **Amazon Associates help:** the `tag=` value is the "Associate ID" (also "tracking ID"); "affiliate tag" is common
+  usage, not Amazon's term; the "-20" suffix was not on the pages read today.
+- **Wayback Machine:** unreachable from this session, so when relentless.com's redirect began is still not on record.
+
+## On screen, frame by frame
+
+| Frame | Claim on screen | Verdict | Source |
+|---|---|---|---|
+| Hook | relentless.com → (one hop) → Amazon | ✅ | trace: 301 → https://relentless.com → 302 → https://www.amazon.com/ |
+| OnPurpose | relentless.com · registered Sep 25, 1994 · held by Amazon Technologies, Inc. | ✅ | Verisign RDAP (created 1994-09-25); MarkMonitor RDAP (registrant) |
+| OnPurpose | "Still pointing there · Dec 2026" | ✅ | trace, Dec 3 and Dec 4 |
+| Garage | 1994 · Cadabra, as in abracadabra | ✅ | CNBC 2019-07-05; Stone, *The Everything Store* |
+| Phone | "Cadabra" heard as "cadaver" (by the lawyer) | ✅ | Stone (Todd Tarbert) |
+| Shortlist | Relentless on the list; relentless.com registered Sep 25, 1994 | ✅ | Stone; Verisign RDAP |
+| Chosen | Amazon chosen; relentless.com kept | ✅ | RDAP: still Amazon's |
+| Door | 30+ years later · still → Amazon through a redirect | ✅ | 32 years since registration; trace |
+| Flip | awake.com, browse.com land on Amazon | ✅ | trace |
+| TagReveal | awake.com lands on www.amazon.com/…&linkCode=sl2&tag=awake.com-20&linkId=166a… | ✅ | trace (shortened with "…" only) |
+| Coin | an affiliate tag earns a website a cut of a sale | ✅ wording ⚠️ | Amazon Associates help (Associate ID in `tag=`); "affiliate tag" is common usage (D-9) |
+| WhoPaid | browse.com lands on …&tag=browse.com-20&linkId=… | ✅ | trace |
+| Twist | awake.com · registered Sep 20, 1994 · held by Amazon Technologies, Inc. | ✅ | Verisign + MarkMonitor RDAP |
+| Twist | browse.com: registered the same day, same registrar; owner hidden | ✅ | Verisign RDAP (1994-09-20, MarkMonitor); MarkMonitor RDAP (redacted) |
+| Twist | "They never left." | ✅ awake.com · ⚠️ browse.com | as above; the frame shows browse.com's owner as hidden |
+| Twist | "Then why the tag? We don't know." | ✅ | no public source on why; the tag's holder isn't public |
+| Bookmall | bookmall.com · an early name too · 1994 · ends on an error page | ✅ | Verisign RDAP (1994-10-24, Amazon); trace: a certificate error before a 404 |
+| LetGo | a name let go keeps working, now someone else's | ✅ (general) | how expired domains are re-registered; generic cards, no real names |
+| Typos | amzon.com, amazn.com, amaozn.com all land on Amazon | ✅ | trace; RDAP (Amazon, 1997–98) |
+| MissingO | amazon.cm: a typo of .com, not of Amazon | ✅ | the spelling |
+| Cameroon | .cm = Cameroon; Yaoundé (capital), Douala | ✅ | IANA root zone (.cm, Cameroon); Natural Earth populated places |
+| Trap2018 | March 2018 · more than 1,000 lookalike .cm domains · Walmart · Chase · Costco · malware alerts | ✅ | KrebsOnSecurity, 2018-03-29 (quotes above) |
+| Trap2018 | the warning ("Your computer may be infected") | ✅ labelled | drawn, tagged ILLUSTRATION; no real page or real lookalike shown |
+| Targeted | 2024 · top three targeted: Google 28.8 %, Microsoft 23.6 %, Amazon 22.3 % | ✅ | Zscaler ThreatLabz, 2024-09-10 |
+| Locks | amzon, amazn, amaozn, amazon.cm: each "lands home" | ✅ | trace. amazon.cm's holder is not public, so no card says "owned" |
+| YourNames, WhereTo, Home301, Dashboard | myoldbrand.com, myretiredproduct.com, mybrandv1.com, mybarnd.com | ✅ | unregistered on Dec 4 (no RDAP record, NXDOMAIN); labelled demo / EXAMPLE |
+| Home301 | a 301 is permanent; HTTPS padlock | ✅ | HTTP semantics (RFC 9110) |
+| Checker | relentless.com: 301 → 302 → 200 | ✅ | trace (Amazon's final 200 seen on Dec 3; 503 to bots on Dec 4) |
+| ExtraE | relenteless.com doesn't exist | ✅ | NXDOMAIN; Verisign RDAP 404 |
+| Guards | typos of the name it chose: held; typos of the name it almost had: nobody holds it | ✅ | RDAP |
+| StillAddress | relentless.com, since 1994, still → Amazon | ✅ | RDAP; trace. "since 1994" is the registration |
+| SignOff | RedirHub isn't affiliated with Amazon. | ✅ | required |
+
+No ❌ on screen. The ❌ and ⚠️ items in the voice are in script-deltas.md (D-1, D-4, D-7, D-8, D-9).

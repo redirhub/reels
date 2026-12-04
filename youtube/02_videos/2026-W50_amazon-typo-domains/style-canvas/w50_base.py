@@ -171,7 +171,7 @@ def thread_path(pts, hook='t', width=8, dashed=False, color=None, end=None, gid=
         tip = (f'<circle data-o="{hook}end" cx="{ex:.1f}" cy="{ey:.1f}" r="{width * 3.2:.1f}" fill="{RED}"></circle>')
     elif end == 'fizzle':
         tip = ''.join(f'<circle data-o="{hook}end" cx="{ex + 22 + k * 22:.1f}" cy="{ey + (k % 2) * 8 - 4:.1f}" r="{max(1.5, width - k):.1f}" fill="{TEAL}" fill-opacity="{0.7 - k * 0.15:.2f}"></circle>' for k in range(4))
-    # a soft teal glow keeps the thread legible at thumbnail size (Gate 1: 5 px vanished at 168 px wide)
+    # a soft teal glow keeps the thread legible at thumbnail size (Check 1: 5 px vanished at 168 px wide)
     gl = ' filter: drop-shadow(0 0 10px rgba(32,167,149,0.55));' if glow and not color else ''
     # a thread that enters from off-frame is an edge bleed by design (the checker allows data-bg layers to reach the edge)
     bleed = ' data-bg' if pts[0][0] < 0 else ''

@@ -1032,6 +1032,342 @@
       "w": 1920,
       "x": 0,
       "y": 12580
+    },
+    "w50v2-Bookmall.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "17 · bookmall.com: nowhere",
+      "w": 1920,
+      "x": 12000,
+      "y": 8230
+    },
+    "w50v2-Cameroon.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "22 · .cm is Cameroon",
+      "w": 1920,
+      "x": 6000,
+      "y": 10630
+    },
+    "w50v2-Ch1.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "05 · Chapter 1",
+      "w": 1920,
+      "x": 0,
+      "y": 5830
+    },
+    "w50v2-Ch2.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "12 · Chapter 2",
+      "w": 1920,
+      "x": 0,
+      "y": 8230
+    },
+    "w50v2-Ch3.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "19 · Chapter 3",
+      "w": 1920,
+      "x": 0,
+      "y": 10630
+    },
+    "w50v2-Checker.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "29 · The free Redirect Checker",
+      "w": 1920,
+      "x": 6000,
+      "y": 13030
+    },
+    "w50v2-Chosen.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "09 · Never let go",
+      "w": 1920,
+      "x": 10000,
+      "y": 5830
+    },
+    "w50v2-Coin.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "15 · A tag means a commission",
+      "w": 1920,
+      "x": 6000,
+      "y": 8230
+    },
+    "w50v2-Dashboard.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "30 · Which names people type",
+      "w": 1920,
+      "x": 8000,
+      "y": 13030
+    },
+    "w50v2-Door-Alt.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "10 · Alt: forwarding order",
+      "w": 1920,
+      "x": 14000,
+      "y": 5830
+    },
+    "w50v2-Door.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "10 · The shop is over there",
+      "w": 1920,
+      "x": 12000,
+      "y": 5830
+    },
+    "w50v2-Epilogue.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "31 · Epilogue",
+      "w": 1920,
+      "x": 0,
+      "y": 15430
+    },
+    "w50v2-ExtraE.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "32 · Nothing. (crickets)",
+      "w": 1920,
+      "x": 2000,
+      "y": 15430
+    },
+    "w50v2-FaceDown.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "11 · Not the only one",
+      "w": 1920,
+      "x": 16000,
+      "y": 5830
+    },
+    "w50v2-Flip.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "13 · They land on Amazon too",
+      "w": 1920,
+      "x": 2000,
+      "y": 8230
+    },
+    "w50v2-Garage.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "06 · 1994: Cadabra",
+      "w": 1920,
+      "x": 2000,
+      "y": 5830
+    },
+    "w50v2-Glitch.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "03 · Not a glitch.",
+      "w": 1920,
+      "x": 2000,
+      "y": 3430
+    },
+    "w50v2-Guards.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "33 · Guarded. Not guarded.",
+      "w": 1920,
+      "x": 4000,
+      "y": 15430
+    },
+    "w50v2-Home301.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "28 · Each one pointing home",
+      "w": 1920,
+      "x": 4000,
+      "y": 13030
+    },
+    "w50v2-Hook.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "02 · Type it. Press Enter.",
+      "w": 1920,
+      "x": 0,
+      "y": 3430
+    },
+    "w50v2-LetGo.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "18 · Let go. Still working.",
+      "w": 1920,
+      "x": 14000,
+      "y": 8230
+    },
+    "w50v2-Locks.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "25 · Locked before anyone else",
+      "w": 1920,
+      "x": 14000,
+      "y": 10630
+    },
+    "w50v2-MissingO.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "21 · The missing o",
+      "w": 1920,
+      "x": 4000,
+      "y": 10630
+    },
+    "w50v2-OnPurpose.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "03b · On purpose.",
+      "w": 1920,
+      "x": 4000,
+      "y": 3430
+    },
+    "w50v2-Phone-Alt.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "07 · Alt: type only",
+      "w": 1920,
+      "x": 6000,
+      "y": 5830
+    },
+    "w50v2-Phone.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "07 · “…cadaver?”",
+      "w": 1920,
+      "x": 4000,
+      "y": 5830
+    },
+    "w50v2-SeriesTitle.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "04 · Where Does It Go?",
+      "w": 1920,
+      "x": 6000,
+      "y": 3430
+    },
+    "w50v2-Shortlist.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "08 · Relentless, registered",
+      "w": 1920,
+      "x": 8000,
+      "y": 5830
+    },
+    "w50v2-SignOff.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "35 · Sign-off + end-screen hold",
+      "w": 1920,
+      "x": 8000,
+      "y": 15430
+    },
+    "w50v2-Sound.dc.html": {
+      "h": 1400,
+      "page": "w50v2",
+      "title": "Sound v2",
+      "w": 2400,
+      "x": 2480,
+      "y": 17830
+    },
+    "w50v2-StillAddress.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "34 · Still the address",
+      "w": 1920,
+      "x": 6000,
+      "y": 15430
+    },
+    "w50v2-System.dc.html": {
+      "h": 1400,
+      "page": "w50v2",
+      "title": "System v2",
+      "w": 2400,
+      "x": 0,
+      "y": 17830
+    },
+    "w50v2-TagReveal.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "14 · There’s a tag",
+      "w": 1920,
+      "x": 4000,
+      "y": 8230
+    },
+    "w50v2-Targeted.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "24 · 2024: top three targeted",
+      "w": 1920,
+      "x": 12000,
+      "y": 10630
+    },
+    "w50v2-Trap2018-Alt.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "23 · Alt: the warning alone",
+      "w": 1920,
+      "x": 10000,
+      "y": 10630
+    },
+    "w50v2-Trap2018.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "23 · 2018: the clipping",
+      "w": 1920,
+      "x": 8000,
+      "y": 10630
+    },
+    "w50v2-Twist.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "16b · They never left",
+      "w": 1920,
+      "x": 10000,
+      "y": 8230
+    },
+    "w50v2-Typos.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "20 · Every typo lands home",
+      "w": 1920,
+      "x": 2000,
+      "y": 10630
+    },
+    "w50v2-WhereTo.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "27 · Where does it take them?",
+      "w": 1920,
+      "x": 2000,
+      "y": 13030
+    },
+    "w50v2-WhoPaid.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "16 · So who gets paid?",
+      "w": 1920,
+      "x": 8000,
+      "y": 8230
+    },
+    "w50v2-World.dc.html": {
+      "h": 3050,
+      "page": "w50v2",
+      "title": "01 · The series kit, v2",
+      "w": 3600,
+      "x": 0,
+      "y": 0
+    },
+    "w50v2-YourNames.dc.html": {
+      "h": 1080,
+      "page": "w50v2",
+      "title": "26 · Your names",
+      "w": 1920,
+      "x": 0,
+      "y": 13030
     }
   },
   "createdOnFiles": {
@@ -1040,7 +1376,7 @@
   },
   "designSystems": [],
   "launch": {
-    "page": "w50",
+    "page": "w50v2",
     "view": "canvas"
   },
   "notes": {
@@ -2024,7 +2360,7 @@
       "maxH": 700,
       "page": "w50",
       "size": 24,
-      "text": "Beats 19b · 2:34.5–2:38.7 (4.2 s). .cm is the country ending for Cameroon.\nMOTION: Map zoom: out from the letters to the paper map, settling on Cameroon as it fills navy on “Cameroon”; the label lands with it; the Africa locator card pins in the corner.\nVOICE: [intrigued, slow] · SOUND: A page turns (paper).\nOPEN LOOP: Why would anyone want a typo of .com?\nNatural Earth (public domain) map; the sea tinted at Gate 2; the locator added at Gate 4.",
+      "text": "Beats 19b · 2:34.5–2:38.7 (4.2 s). .cm is the country ending for Cameroon.\nMOTION: Map zoom: out from the letters to the paper map, settling on Cameroon as it fills navy on “Cameroon”; the label lands with it; the Africa locator card pins in the corner.\nVOICE: [intrigued, slow] · SOUND: A page turns (paper).\nOPEN LOOP: Why would anyone want a typo of .com?\nNatural Earth (public domain) map; the sea tinted at Check 2; the locator added at Check 4.",
       "w": 1180,
       "x": 6000,
       "y": 11400
@@ -2087,7 +2423,7 @@
       "maxH": 700,
       "page": "w50",
       "size": 24,
-      "text": "Beats 14 · 1:38.3–1:51.5 (13.2 s). Both names land on Amazon with a tag; whose tags they are isn’t public.\nMOTION: New at Gate 3, reworked at Gate 4. Both landing addresses, tails only, tags in white: awake.com’s on “Amazon doesn’t need to pay itself a commission”, browse.com’s on “these two names”; their threads draw to Amazon; “Two tags. Whose? Not public.” lands after the [pause].\nVOICE: [dry, knowing] · SOUND: None.\nOPEN LOOP: And the third name?\n❌ The voice line is not supported: awake.com is registered to Amazon (open-questions.md F-1; rewrite in script-deltas.md D-1). The frame shows the tags in their addresses and nothing else; no owner shown, guessed or implied.",
+      "text": "Beats 14 · 1:38.3–1:51.5 (13.2 s). Both names land on Amazon with a tag; whose tags they are isn’t public.\nMOTION: New at Check 3, reworked at Check 4. Both landing addresses, tails only, tags in white: awake.com’s on “Amazon doesn’t need to pay itself a commission”, browse.com’s on “these two names”; their threads draw to Amazon; “Two tags. Whose? Not public.” lands after the [pause].\nVOICE: [dry, knowing] · SOUND: None.\nOPEN LOOP: And the third name?\n❌ The voice line is not supported: awake.com is registered to Amazon (open-questions.md F-1; rewrite in script-deltas.md D-1). The frame shows the tags in their addresses and nothing else; no owner shown, guessed or implied.",
       "w": 1180,
       "x": 8000,
       "y": 9100
@@ -2159,7 +2495,7 @@
       "maxH": 700,
       "page": "w50",
       "size": 24,
-      "text": "Beats 30a · 4:10.2–4:16.4 (6.2 s). Amazon guards the typos of the name it chose, not of the name it almost had.\nMOTION: New at Gate 4 (StillAddress held 12 s on one picture). Match cut from ExtraE: the dashed relenteless.com outline is the bar’s fizzle, pinned to the cork. amzon.com (kept, padlock) on “the typos of the name it chose”; the outline and its label on “Not the name it almost had”; the line after the breath.\nVOICE: [warm, slow] · SOUND: None.\nOPEN LOOP: Then what is relentless.com now?\nThe outline is not a card: nobody holds the name (NXDOMAIN).",
+      "text": "Beats 30a · 4:10.2–4:16.4 (6.2 s). Amazon guards the typos of the name it chose, not of the name it almost had.\nMOTION: New at Check 4 (StillAddress held 12 s on one picture). Match cut from ExtraE: the dashed relenteless.com outline is the bar’s fizzle, pinned to the cork. amzon.com (kept, padlock) on “the typos of the name it chose”; the outline and its label on “Not the name it almost had”; the line after the breath.\nVOICE: [warm, slow] · SOUND: None.\nOPEN LOOP: Then what is relentless.com now?\nThe outline is not a card: nobody holds the name (NXDOMAIN).",
       "w": 1180,
       "x": 4000,
       "y": 16000
@@ -2249,7 +2585,7 @@
       "maxH": 700,
       "page": "w50",
       "size": 24,
-      "text": "Beats 7 · 0:41.1–0:50.1 (9.0 s). Relentless was on the list; he registered relentless.com.\nMOTION: The notepad is there from the cut, “Cadabra” struck; on “One on his list was Relentless” the circle draws round “Relentless” (draw: chosen); on “He registered relentless dot com” the stamp lands.\nVOICE: [storytelling] · SOUND: None.\nOPEN LOOP: Did he use it?\nNo hand drawn (v1 had a crude hand, replaced by the pen at Gate 2). Bezos is never drawn.",
+      "text": "Beats 7 · 0:41.1–0:50.1 (9.0 s). Relentless was on the list; he registered relentless.com.\nMOTION: The notepad is there from the cut, “Cadabra” struck; on “One on his list was Relentless” the circle draws round “Relentless” (draw: chosen); on “He registered relentless dot com” the stamp lands.\nVOICE: [storytelling] · SOUND: None.\nOPEN LOOP: Did he use it?\nNo hand drawn (v1 had a crude hand, replaced by the pen at Check 2). Bezos is never drawn.",
       "w": 1180,
       "x": 6000,
       "y": 6800
@@ -2425,6 +2761,469 @@
       "w": 240,
       "x": 0,
       "y": -260
+    },
+    "w50v2-Bookmall-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 15 · 1:57.3–2:05.0 (7.7 s)\nONE IDEA: A third early name now leads nowhere.\nMOTION: bookmall.com (“an early name too · 1994”); the thread draws and ends on a red dot; the error card lands; a beat later the cactus (Fluent 3D) pops up beside it and holds.\nVOICE: softly · “And a third early name, bookmall dot com, now goes nowhere. It ends on an error page.”\nSOUND: A dry wind, one second (the tumbleweed moment).\nOPEN LOOP: —\nNOTE: Casual beat, chapter 2. Trace: a privacy (certificate) error before the 404 (F/T-2).",
+      "w": 1180,
+      "x": 12000,
+      "y": 9350
+    },
+    "w50v2-Cameroon-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 19 (end) · 2:40.3–2:44.5 (4.2 s)\nONE IDEA: .cm is Cameroon’s country ending.\nMOTION: Map zoom from the “o” into Cameroon: relief, the border draws in white, Douala and Yaoundé (capital) pop on; the Africa locator lands last with its box.\nVOICE: intrigued · “Dot C-M is the country ending for Cameroon.”\nSOUND: None.\nOPEN LOOP: Who uses that slip?\nNOTE: Richer, as Leo asked: Natural Earth shaded relief, rivers, borders, the two main cities (positions from Natural Earth populated places), a locator.",
+      "w": 1180,
+      "x": 6000,
+      "y": 11750
+    },
+    "w50v2-Ch1-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat card before 5 · 0:24.6–0:25.8 (1.2 s)\nONE IDEA: Chapter 1: the name that almost was.\nMOTION: The thread ties off at the knot; the title fades up; a faint “1994” sits behind, in medium blue at 10 %.\nVOICE: — (1.2 s breath on the bed)\nSOUND: The bed only.\nOPEN LOOP: —\nNOTE: Leo: chapter cards carry a faint object tied to the chapter.",
+      "w": 1180,
+      "x": 0,
+      "y": 6950
+    },
+    "w50v2-Ch2-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat card before 11 · 1:11.1–1:12.3 (1.2 s)\nONE IDEA: Chapter 2: the other names.\nMOTION: As every chapter card; faint outlines of index cards float behind.\nVOICE: — (1.2 s breath)\nSOUND: The bed only.\nOPEN LOOP: —",
+      "w": 1180,
+      "x": 0,
+      "y": 9350
+    },
+    "w50v2-Ch3-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat card before 17 · 2:15.2–2:16.4 (1.2 s)\nONE IDEA: Chapter 3: what Amazon holds on to.\nMOTION: As every chapter card; the three typos float faintly behind.\nVOICE: — (1.2 s breath)\nSOUND: The bed only.\nOPEN LOOP: —",
+      "w": 1180,
+      "x": 0,
+      "y": 11750
+    },
+    "w50v2-Checker-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 26 · 3:39.6–3:51.6 (12.0 s)\nONE IDEA: Check any domain yourself, free.\nMOTION: The Checker card rises; relentless.com types in; the three hops fill row by row; the lens settles beside it.\nVOICE: reassuring · “…You can check any domain in our free Redirect Checker, the same one we used for this video.”\nSOUND: Taps.\nOPEN LOOP: —\nNOTE: RedirHub UI (allowed here). Capture the live tool at build time (P-2).",
+      "w": 1180,
+      "x": 6000,
+      "y": 14150
+    },
+    "w50v2-Chosen-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 8 · 0:50.1–0:55.7 (5.6 s)\nONE IDEA: He chose Amazon, but kept relentless.com.\nMOTION: Dissolve to the case board: Amazon’s card pins first; the string draws to relentless.com, which pins with its teal edge (kept).\nVOICE: thoughtful · “He chose Amazon instead. But he never let the other name go.”\nSOUND: Two pins.\nOPEN LOOP: Why keep it?\nNOTE: Was cork (Leo: “doesn’t understand the cork”).",
+      "w": 1180,
+      "x": 10000,
+      "y": 6950
+    },
+    "w50v2-Coin-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 13 · 1:29.7–1:38.3 (8.6 s)\nONE IDEA: A tag is how a website earns a cut of a sale.\nMOTION: A website card’s link draws to Amazon; the coin (Fluent 3D) rides the light-blue string back to the website.\nVOICE: matter-of-fact · “That’s an Amazon affiliate tag. It’s the code a website uses to earn a commission on what you buy.”\nSOUND: One coin clink.\nOPEN LOOP: So who earns from awake.com?\nNOTE: Was empty with a dotted line (Leo). ⚠️ “affiliate tag” is common usage; Amazon calls the value an Associate ID / tracking ID (D-9).",
+      "w": 1180,
+      "x": 6000,
+      "y": 9350
+    },
+    "w50v2-Dashboard-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 27 · 3:51.6–4:04.5 (12.9 s)\nONE IDEA: RedirHub shows which old names people still type.\nMOTION: White room; the analytics card rises; the bars grow; the caption lands.\nVOICE: warm, confident · “And if you hold dozens of names like Amazon does, RedirHub points them all home…”\nSOUND: None.\nOPEN LOOP: —\nNOTE: Demo rows, labelled EXAMPLE. Still the weakest window (R-1).",
+      "w": 1180,
+      "x": 8000,
+      "y": 14150
+    },
+    "w50v2-Door-Alt-note": {
+      "fill": "teal",
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 9 · 0:55.7–1:07.2 (11.5 s)\nONE IDEA: A redirect is a forwarding order: old address, new address.\nMOTION: The label slides on; OLD fills, then NEW; the thread draws to Amazon.\nVOICE: warm\nSOUND: Paper slide.\nOPEN LOOP: —\nNOTE: Alt · Why: “a note on the door” without any door; the post office is a picture everyone already has for forwarding.",
+      "w": 1180,
+      "x": 14000,
+      "y": 6950
+    },
+    "w50v2-Door-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 9 · 0:55.7–1:07.2 (11.5 s)\nONE IDEA: A redirect is a note on the name: “the shop is over there”.\nMOTION: “30+ YEARS LATER” ticks on; the note swings down on its string from the address bar; the arrow points along the thread as it draws to Amazon (one hop; codes wait for the Checker).\nVOICE: warm · “…still points to Amazon, through a redirect… a note on the door that says, the shop is over there.”\nSOUND: Paper flutter as the note lands.\nOPEN LOOP: —\nNOTE: No door (Leo). Alt beside it: a forwarding label.",
+      "w": 1180,
+      "x": 12000,
+      "y": 6950
+    },
+    "w50v2-Epilogue-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat card before 28 · 4:04.5–4:05.7 (1.2 s)\nONE IDEA: Epilogue: one extra letter.\nMOTION: As every chapter card; a huge faint “e” behind.\nVOICE: — (1.2 s breath)\nSOUND: The bed only.\nOPEN LOOP: —",
+      "w": 1180,
+      "x": 0,
+      "y": 16550
+    },
+    "w50v2-ExtraE-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 28–29 · 4:05.7–4:16.0 (10.3 s)\nONE IDEA: relentless with an extra e doesn’t exist.\nMOTION: The address types with the extra e (orange); Enter; the thread runs out and fades; the bar shrugs (dips 8 px and settles); the cricket (Fluent 3D) hops in.\nVOICE: lightly → deadpan · “We typed relentless with an extra E… Nothing. That domain doesn’t exist.”\nSOUND: The bed drops out; crickets for about a second.\nOPEN LOOP: Why didn’t Amazon guard this one?\nNOTE: Casual beat, epilogue (Leo’s crickets idea). Orange: once (the e).",
+      "w": 1180,
+      "x": 2000,
+      "y": 16550
+    },
+    "w50v2-FaceDown-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 10 · 1:07.2–1:11.1 (3.9 s)\nONE IDEA: There are more names like this, face down.\nMOTION: Two strings draw from relentless.com to two navy face-down cards; the magnifying glass (Fluent 3D) drifts in over the second.\nVOICE: intrigued, lowering voice · “And relentless wasn’t the only name he kept.”\nSOUND: Two pins.\nOPEN LOOP: What’s on the face-down cards? (closes at 13)\nNOTE: Was too empty (Leo). The lens says “we’re investigating”, once.",
+      "w": 1180,
+      "x": 16000,
+      "y": 6950
+    },
+    "w50v2-Flip-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 11 · 1:12.3–1:20.0 (7.7 s)\nONE IDEA: awake.com and browse.com also land on Amazon.\nMOTION: Card flip: the two face-down cards turn over (awake.com, browse.com); two threads draw to Amazon’s card; the trace stamp.\nVOICE: curious · “Awake dot com. Browse dot com. Two more early names… and they land on Amazon too.”\nSOUND: One card flip; two pings.\nOPEN LOOP: Same as relentless?\nNOTE: Pays off FaceDown.",
+      "w": 1180,
+      "x": 2000,
+      "y": 9350
+    },
+    "w50v2-Garage-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 5 · 0:25.8–0:32.2 (6.4 s)\nONE IDEA: 1994: Amazon started as “Cadabra”.\nMOTION: Dissolve navy → paper. The 1994 computer (Storyset, recoloured to medium blue) sits on the desk; “Cadabra” types onto its screen; the caption lands.\nVOICE: storytelling, slow · “In 1994, Amazon wasn’t called Amazon. It was called Cadabra… as in, abracadabra.”\nSOUND: A paper turn; a CRT hum under the typing.\nOPEN LOOP: Why change a name like that?\nNOTE: No people in the illustration (checked).",
+      "w": 1180,
+      "x": 2000,
+      "y": 6950
+    },
+    "w50v2-Glitch-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 3 (first third) · 0:07.2–0:10.2 (3.0 s)\nONE IDEA: A fake-out: it looks broken for a moment, then it isn’t.\nMOTION: Match cut from the Hook: the bar tears for 3 frames (three slices pushed sideways), Amazon’s card dims; “Not a glitch.” stamps on, still; “Not a hack, either.” fades up.\nVOICE: matter-of-fact · “Not a glitch. Not a hack.”\nSOUND: 3 frames of static, then dead air under the stamp.\nOPEN LOOP: Then what is it?\nNOTE: Casual beat, chapter 0 (Leo’s idea from the review). The tear is a one-frame cut, not a transition: no whoosh.",
+      "w": 1180,
+      "x": 2000,
+      "y": 4550
+    },
+    "w50v2-Guards-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 30 (first half) · 4:16.0–4:22.1 (6.1 s)\nONE IDEA: Amazon guards typos of the name it chose, not the one it almost had.\nMOTION: Match cut onto the case board: the three typo cards pin in (teal edges); on the right, under “typos of the name it almost had”, an empty outline: relenteless.com, “nobody holds it”.\nVOICE: warm, slow · “Amazon guards the typos of the name it chose. Not the name it almost had…”\nSOUND: Three pins; none for the empty one.\nOPEN LOOP: —\nNOTE: Solid outline, not dashed (Leo: no dotted lines).",
+      "w": 1180,
+      "x": 4000,
+      "y": 16550
+    },
+    "w50v2-Home301-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 25 · 3:32.4–3:39.6 (7.2 s)\nONE IDEA: Point every name home with a 301 and HTTPS.\nMOTION: Four kept cards thread into your website; the padlock (Fluent 3D) lands on it on “padlock”; the 301 chip last.\nVOICE: friendly, clear · “Keep each one pointing home, with a permanent redirect, a 301… and the padlock showing.”\nSOUND: One ping.\nOPEN LOOP: —\nNOTE: F-7 still open (301 advice vs Amazon’s 302).",
+      "w": 1180,
+      "x": 4000,
+      "y": 14150
+    },
+    "w50v2-Hook-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 1–2 · 0:00.0–0:07.2 (7.2 s)\nONE IDEA: Type relentless.com and you land on Amazon.\nMOTION: The address types itself; the Enter key presses on “Press enter”; the thread draws through one hop; Amazon’s card lands, whole. Slow push-in.\nVOICE: intrigued, softly → quietly amused · “Type relentless dot com… Press enter. You’re on Amazon.”\nSOUND: Keyboard taps; one soft ping on arrival.\nOPEN LOOP: Why would a strange word lead to Amazon?\nNOTE: Echoes the thumbnail. Amazon: the reversed logo on its dark card, no “amazon” type next to it.",
+      "w": 1180,
+      "x": 0,
+      "y": 4550
+    },
+    "w50v2-LetGo-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 16 · 2:05.0–2:15.2 (10.2 s)\nONE IDEA: A name you let go keeps working, for someone else.\nMOTION: Two generic cards: the kept one threads home (teal); the grey one threads, in light blue, to “someone else”; “Let go. Now someone else’s.”\nVOICE: quiet, reflective · “That’s the part nobody thinks about…”\nSOUND: None.\nOPEN LOOP: What does Amazon keep, then?\nNOTE: Generic cards, not Amazon’s names (D-2).",
+      "w": 1180,
+      "x": 14000,
+      "y": 9350
+    },
+    "w50v2-Locks-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 22 · 3:04.2–3:11.4 (7.2 s)\nONE IDEA: So Amazon locks those names before anyone else can.\nMOTION: Four kept cards pin in; strings run into one padlock (Fluent 3D), which threads on to Amazon.\nVOICE: thoughtful · “So Amazon locks those doors… before someone else can hang a fake sign on them.”\nSOUND: One lock click.\nOPEN LOOP: —\nNOTE: amazon.cm says only “lands home” (its registrant isn’t public).",
+      "w": 1180,
+      "x": 14000,
+      "y": 11750
+    },
+    "w50v2-MissingO-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 19 (first part) · 2:29.6–2:40.3 (10.7 s)\nONE IDEA: amazon.cm is a typo of .com, not of Amazon.\nMOTION: Push-in on “amazon.c m”; the gap is visible before the voice names it; the “o” floats up out of it in Amazon orange.\nVOICE: intrigued, slow · “Amazon dot C-M. That’s not a typo of Amazon. It’s a typo of dot com, with the O left out…”\nSOUND: None.\nOPEN LOOP: Where is .cm?\nNOTE: Orange: once (the o).",
+      "w": 1180,
+      "x": 4000,
+      "y": 11750
+    },
+    "w50v2-OnPurpose-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 3 (rest) · 0:10.2–0:15.7 (5.5 s)\nONE IDEA: Somebody owns this on purpose: here is the record.\nMOTION: The tear heals into a registry record; the thread draws to Amazon’s card; “STILL POINTING THERE · DEC 2026” ticks on; “On purpose.” lands on the words.\nVOICE: matter-of-fact · “Somebody set that up on purpose… and kept it running for decades.”\nSOUND: A paper slide for the record.\nOPEN LOOP: Why keep a name you never used?\nNOTE: ⚠️ “kept it running for decades”: the registration (1994-09-25) is on record, the redirect’s start isn’t. The frame dates only the registration (script-deltas.md D-7). The record card introduces the device the twist pays off.",
+      "w": 1180,
+      "x": 4000,
+      "y": 4550
+    },
+    "w50v2-Phone-Alt-note": {
+      "fill": "teal",
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 6 · 0:32.2–0:41.1 (8.9 s)\nONE IDEA: The joke, in type: “Cadabra” bleeds into “Cadaver.”\nMOTION: The ghost “Cadabra.” slides under “Cada·ver.”: the “ver” lands in blue on the pause.\nVOICE: lightly amused\nSOUND: Line hiss; silence.\nOPEN LOOP: —\nNOTE: Alt · Why: if the coffin reads as too much, the type does the joke on its own, and keeps the frame calmer.",
+      "w": 1180,
+      "x": 6000,
+      "y": 6950
+    },
+    "w50v2-Phone-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 6 · 0:32.2–0:41.1 (8.9 s)\nONE IDEA: Over the phone, Cadabra sounds like cadaver.\nMOTION: The phone (Fluent 3D) sits still; “Cadabra.” pops; a beat; “…cadaver?” answers; on the [pause] the coffin drops in, deadpan, and holds.\nVOICE: lightly amused · “Over the phone, Cadabra sounds a lot like… cadaver.”\nSOUND: A 1990s line hiss; the joke lands on silence.\nOPEN LOOP: —\nNOTE: Casual beat, chapter 1. Alt beside it: the same joke in type only.",
+      "w": 1180,
+      "x": 4000,
+      "y": 6950
+    },
+    "w50v2-SeriesTitle-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 4 · 0:15.7–0:24.6 (8.9 s)\nONE IDEA: This is a series: one case file open, three face down.\nMOTION: Title rises; the thread ties under it; the case files land on the board strip one by one, relentless.com first.\nVOICE: warm, curious · “We follow domains for a living…”\nSOUND: One pin per card, soft.\nOPEN LOOP: What are the three face-down cards? (the series’ open loop)",
+      "w": 1180,
+      "x": 6000,
+      "y": 4550
+    },
+    "w50v2-Shortlist-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 7 · 0:41.1–0:50.1 (9.0 s)\nONE IDEA: He crossed out Cadabra and registered relentless.com.\nMOTION: The list card slides in (Caveat, the only handwriting, 1994 only); “Cadabra” strikes through; “Relentless” highlights; a short thread draws to the registration card.\nVOICE: storytelling · “One on his list was Relentless. He registered relentless dot com.”\nSOUND: A pen scratch on the strike.\nOPEN LOOP: —\nNOTE: No hand, no pen, no notepad lines (Leo). Date from Verisign RDAP.",
+      "w": 1180,
+      "x": 8000,
+      "y": 6950
+    },
+    "w50v2-SignOff-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 31–32 · 4:28.3–5:00.3 (32.0 s)\nONE IDEA: Where Does It Go? Which domain next?\nMOTION: The title holds; the ask fades up; RedirHub’s logo (small, its only appearance) and the not-affiliated line; the right half stays clear for end-screen elements for 20 s.\nVOICE: warm → friendly · “This was Where Does It Go… Which one should we follow next? Tell us in the comments.”\nSOUND: The bed resolves.\nOPEN LOOP: Which domain next?\nNOTE: Locked-rule exception X-2: no CTA card.",
+      "w": 1180,
+      "x": 8000,
+      "y": 16550
+    },
+    "w50v2-Sound-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Cues only on story beats, ≤ 6 per 30 s; the casual beats each get one restrained sound (line hiss, dry wind, crickets). No whooshes.",
+      "w": 1180,
+      "x": 2480,
+      "y": 19270
+    },
+    "w50v2-StillAddress-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 30 (second half) · 4:22.1–4:28.3 (6.2 s)\nONE IDEA: Relentless never became the name, but it’s still the address.\nMOTION: Pull back across the whole case board: every card from the film dims; relentless.com stays lit and threads to Amazon one last time.\nVOICE: warm, slow · “Relentless never became the name. But it’s still the address.”\nSOUND: One ping.\nOPEN LOOP: —\nNOTE: The board as the film’s memory: a producer’s payoff.",
+      "w": 1180,
+      "x": 6000,
+      "y": 16550
+    },
+    "w50v2-System-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Rooms (navy, case board, paper, white), type, and the motion grammar with the one-frame tear allowed only for the Glitch fake-out.",
+      "w": 1180,
+      "x": 0,
+      "y": 19270
+    },
+    "w50v2-TagReveal-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 12 · 1:20.0–1:29.7 (9.7 s)\nONE IDEA: The landing address ends in a tag.\nMOTION: Push-in on the long address; the tag underlines itself a beat before the voice says it; the lens drops down and the tag lights up in Amazon orange inside it.\nVOICE: slow, suspicious · “But look at the address they land on. There’s a tag at the end… awake dot com, dash twenty.”\nSOUND: None: the pause is the sound.\nOPEN LOOP: What’s a tag doing there?\nNOTE: Orange: once (the tag in the lens).",
+      "w": 1180,
+      "x": 4000,
+      "y": 9350
+    },
+    "w50v2-Targeted-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 21 · 2:57.3–3:04.2 (6.9 s)\nONE IDEA: Amazon is one of the three most targeted brands.\nMOTION: Three bars grow in turn; Amazon’s, last, in Amazon orange, with its card as the label.\nVOICE: matter-of-fact · “And in a 2024 study of lookalike domains, Amazon was one of the three most targeted brands.” (D-8)\nSOUND: None.\nOPEN LOOP: —\nNOTE: Zscaler’s exact ranking (28.8 / 23.6 / 22.3 %). Was “3rd most impersonated” (not Zscaler’s word). Google and Microsoft as plain text. Orange once.",
+      "w": 1180,
+      "x": 12000,
+      "y": 11750
+    },
+    "w50v2-Trap2018-Alt-note": {
+      "fill": "teal",
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 20 · 2:44.5–2:57.3 (12.8 s)\nONE IDEA: The trap, as the victim saw it.\nMOTION: The warning holds; “Meant for: Walmart, Chase, Costco” lands name by name.\nVOICE: serious, low\nSOUND: One low tone.\nOPEN LOOP: —\nNOTE: Alt · Why: the clipping is calm but second-hand; this shows what a shopper actually met, still one object.",
+      "w": 1180,
+      "x": 10000,
+      "y": 11750
+    },
+    "w50v2-Trap2018-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 20 · 2:44.5–2:57.3 (12.8 s)\nONE IDEA: In 2018, more than 1,000 lookalike .cm domains waited for that slip.\nMOTION: One calm object: the clipping slides up; the small Illustration warning tucks in behind it; nothing flashes.\nVOICE: serious, low · “In 2018, a security researcher found more than a thousand dot C-M domains… got bombarded with malware alerts instead.” (D-4)\nSOUND: One low tone.\nOPEN LOOP: Does it still happen?\nNOTE: Replaces the 40-cell grid (Leo: spammy). Brands as plain text; no real lookalike shown; source line Krebs. Alt beside it: the warning alone.",
+      "w": 1180,
+      "x": 8000,
+      "y": 11750
+    },
+    "w50v2-Twist-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 14 (twist) · 1:44.0–1:57.3 (13.3 s)\nONE IDEA: The twist: the names never left Amazon.\nMOTION: Card flip: the “belong to” card turns over into the registry record for awake.com; a thread draws from HELD BY to Amazon’s card; browse.com’s note slides in (same day, same registrar, owner hidden); “They never left.” lands; “Then why the tag? We don’t know.” last.\nVOICE: flat, surprised → slow · “We looked up awake dot com. Amazon owns it… These names never left. So why is there a tag on Amazon’s own redirect? We don’t know.”\nSOUND: The one card-flip sound in the film.\nOPEN LOOP: Why tag your own door? (left open, honestly)\nNOTE: ⚠️ New beat-14 line for Leo (script-deltas.md D-1). browse.com’s owner is redacted, so the frame never says Amazon owns it.",
+      "w": 1180,
+      "x": 10000,
+      "y": 9350
+    },
+    "w50v2-Typos-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 17–18 · 2:16.4–2:29.6 (13.2 s)\nONE IDEA: Amazon owns its own typos; each one lands home.\nMOTION: The three typos type in one after another (playful); their notes land; three threads braid into Amazon’s card.\nVOICE: curious → playful · “So what does Amazon keep? Its own mistakes. … Every one of them… lands back home.”\nSOUND: Taps; one ping as the threads meet.\nOPEN LOOP: Is there a typo Amazon missed?\nNOTE: Casual beat, chapter 3 (the playful typo run).",
+      "w": 1180,
+      "x": 2000,
+      "y": 11750
+    },
+    "w50v2-WhereTo-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 24 · 3:24.3–3:32.4 (8.1 s)\nONE IDEA: A name someone types can land in three places.\nMOTION: mybarnd.com types; the thread forks three ways: home (teal), an error page (red), someone else’s (light blue).\nVOICE: thoughtful · “Each one gets typed, by someone, at some point. The question is where it takes them.”\nSOUND: Taps.\nOPEN LOOP: Which one is yours?\nNOTE: Was empty with a dotted line (Leo).",
+      "w": 1180,
+      "x": 2000,
+      "y": 14150
+    },
+    "w50v2-WhoPaid-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 14 (setup) · 1:38.3–1:44.0 (5.7 s)\nONE IDEA: Two tags: so whose names are these now?\nMOTION: Both landing addresses, tags lit white; two threads run into an empty “THESE NAMES BELONG TO” card; the “?” pulses once.\nVOICE: dry, knowing · “Amazon doesn’t need to pay itself a commission… So whose names are these now?”\nSOUND: None.\nOPEN LOOP: Who? (closes in the next frame)\nNOTE: The first glance says: someone else has these names and is cashing in. That is what the twist flips. (Was “So who gets paid?”: Check 2’s viewer felt cheated when it ended in “not public”.)",
+      "w": 1180,
+      "x": 8000,
+      "y": 9350
+    },
+    "w50v2-World-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "What every episode reuses, in Leo’s locked colours (prompt §2): the website’s navy, Amazon’s dark card, medium blue for the thread, light blue for small labels, white to rest the eye, paper for 1994 only, teal only for “kept”, Amazon orange once a frame for the clue, red for dead ends. The case board replaces the cork; Amazon’s card is Amazon’s own reversed logo file with no caption; the record card is new (the series’ proof of who holds a name). Objects: Fluent 3D emoji (MIT) and one Storyset illustration (credit in the description). credits.md lists every file.",
+      "w": 1180,
+      "x": 3720,
+      "y": 1300
+    },
+    "w50v2-YourNames-note": {
+      "maxH": 900,
+      "page": "w50v2",
+      "size": 24,
+      "text": "Beat 23 · 3:11.4–3:24.3 (12.9 s)\nONE IDEA: You have names like these too.\nMOTION: Back on the case board (your names are evidence too); four demo cards pin in, one per spoken phrase.\nVOICE: warm, turning to the viewer · “You’re not Amazon. But you probably have names like these…”\nSOUND: Four soft pins.\nOPEN LOOP: Where do yours go?\nNOTE: Demo domains re-checked unregistered (Dec 4).",
+      "w": 1180,
+      "x": 0,
+      "y": 14150
+    },
+    "w50v2about": {
+      "fill": "teal",
+      "maxH": 1600,
+      "page": "w50v2",
+      "size": 40,
+      "text": "W50 v2 · Where Does It Go? #1 · relentless.com · key-frame pass 2 (Leo’s review, Dec 4). Compare with page “W50 · Where Does It Go? #1 · relentless.com” (pass 1, unchanged). Frames only: no Remotion build, no voice.\n\nWhat changed: the website’s navy (no glow), medium blue for the thread, white and paper for rest; the case board replaces the cork; Amazon’s own reversed logo, no “amazon” type; no hand-drawn props, no dotted lines, no door; the 2018 grid is one calm clipping; a richer map.\n\nNew: the twist (WhoPaid → Twist: the names never left Amazon), a casual beat in every chapter (Glitch, the coffin, the cactus, the crickets), the record card, the whole case board at the end.\n\nAlt frames (teal notes) sit beside the frame they would replace: Phone, Door, Trap2018. Leo picks.\n\nRepo: youtube/02_videos/2026-W50_amazon-typo-domains/ (branch yt/w50-keyframes): script-deltas.md (the beat-14 rewrite ⚠️), open-questions.md, fact-check-claude.md, review.md, credits.md.",
+      "w": 1000,
+      "x": 4900,
+      "y": 0
+    },
+    "w50v2rowA": {
+      "kind": "title1",
+      "maxW": 7920,
+      "page": "w50v2",
+      "text": "Cold open (beats 1–4) · type it, land on Amazon, “Not a glitch.”, the record",
+      "w": 240,
+      "x": 0,
+      "y": 3170
+    },
+    "w50v2rowB": {
+      "kind": "title1",
+      "maxW": 17920,
+      "page": "w50v2",
+      "text": "Chapter 1 · The name that almost was (beats 5–10) · Alt frames sit beside the frame they would replace",
+      "w": 240,
+      "x": 0,
+      "y": 5570
+    },
+    "w50v2rowC": {
+      "kind": "title1",
+      "maxW": 15920,
+      "page": "w50v2",
+      "text": "Chapter 2 · The other names (beats 11–16) · the twist: WhoPaid → Twist",
+      "w": 240,
+      "x": 0,
+      "y": 7970
+    },
+    "w50v2rowD": {
+      "kind": "title1",
+      "maxW": 15920,
+      "page": "w50v2",
+      "text": "Chapter 3 · What Amazon holds on to (beats 17–22)",
+      "w": 240,
+      "x": 0,
+      "y": 10370
+    },
+    "w50v2rowE": {
+      "kind": "title1",
+      "maxW": 9920,
+      "page": "w50v2",
+      "text": "Your names (beats 23–27; RedirHub’s UI only here)",
+      "w": 240,
+      "x": 0,
+      "y": 12770
+    },
+    "w50v2rowF": {
+      "kind": "title1",
+      "maxW": 9920,
+      "page": "w50v2",
+      "text": "Epilogue and sign-off (beats 28–32, then the 20 s end-screen hold)",
+      "w": 240,
+      "x": 0,
+      "y": 15170
+    },
+    "w50v2rowS": {
+      "kind": "title1",
+      "maxW": 4880,
+      "page": "w50v2",
+      "text": "The system behind every frame (v2): rooms, colour, type, motion, sound and voice",
+      "w": 240,
+      "x": 0,
+      "y": 17570
+    },
+    "w50v2rowW": {
+      "kind": "title1",
+      "maxW": 5000,
+      "page": "w50v2",
+      "text": "W50 v2 · the series kit: navy, white, one blue thread; the case board replaces the cork; Amazon’s own reversed logo",
+      "w": 240,
+      "x": 0,
+      "y": -260
     }
   },
   "order": [
@@ -2556,7 +3355,49 @@
     "w50-StillAddress.dc.html",
     "w50-SignOff.dc.html",
     "w50-System.dc.html",
-    "w50-Sound.dc.html"
+    "w50-Sound.dc.html",
+    "w50v2-World.dc.html",
+    "w50v2-Hook.dc.html",
+    "w50v2-Glitch.dc.html",
+    "w50v2-OnPurpose.dc.html",
+    "w50v2-SeriesTitle.dc.html",
+    "w50v2-Ch1.dc.html",
+    "w50v2-Garage.dc.html",
+    "w50v2-Phone.dc.html",
+    "w50v2-Phone-Alt.dc.html",
+    "w50v2-Shortlist.dc.html",
+    "w50v2-Chosen.dc.html",
+    "w50v2-Door.dc.html",
+    "w50v2-Door-Alt.dc.html",
+    "w50v2-FaceDown.dc.html",
+    "w50v2-Ch2.dc.html",
+    "w50v2-Flip.dc.html",
+    "w50v2-TagReveal.dc.html",
+    "w50v2-Coin.dc.html",
+    "w50v2-WhoPaid.dc.html",
+    "w50v2-Twist.dc.html",
+    "w50v2-Bookmall.dc.html",
+    "w50v2-LetGo.dc.html",
+    "w50v2-Ch3.dc.html",
+    "w50v2-Typos.dc.html",
+    "w50v2-MissingO.dc.html",
+    "w50v2-Cameroon.dc.html",
+    "w50v2-Trap2018.dc.html",
+    "w50v2-Trap2018-Alt.dc.html",
+    "w50v2-Targeted.dc.html",
+    "w50v2-Locks.dc.html",
+    "w50v2-YourNames.dc.html",
+    "w50v2-WhereTo.dc.html",
+    "w50v2-Home301.dc.html",
+    "w50v2-Checker.dc.html",
+    "w50v2-Dashboard.dc.html",
+    "w50v2-Epilogue.dc.html",
+    "w50v2-ExtraE.dc.html",
+    "w50v2-Guards.dc.html",
+    "w50v2-StillAddress.dc.html",
+    "w50v2-SignOff.dc.html",
+    "w50v2-System.dc.html",
+    "w50v2-Sound.dc.html"
   ],
   "pages": [
     {
@@ -2582,6 +3423,10 @@
     {
       "id": "w50",
       "name": "W50 · Where Does It Go? #1 · relentless.com"
+    },
+    {
+      "id": "w50v2",
+      "name": "W50 v2 · relentless.com"
     }
   ],
   "title": "RedirHub YouTube Style Frames",
