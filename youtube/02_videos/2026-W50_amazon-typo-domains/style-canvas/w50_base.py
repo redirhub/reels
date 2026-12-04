@@ -31,7 +31,7 @@ HAND = "font-family: 'Caveat', cursive"
 FONTS = ('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700'
          '&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Caveat:wght@500;600;700&amp;display=swap')
 
-AMAZON_LOGO = 'w50-assets/amazon-logo.svg'          # Amazon's official file, as supplied (open-questions.md A-1)
+AMAZON_LOGO = 'w50-assets/amazon-logo.png'          # Amazon's official file, as supplied (open-questions.md A-1)
 RH_LOGO = 'w50-assets/redirhub-logo-white.svg'       # RedirHub's own logo (sign-off card only)
 
 
@@ -145,7 +145,7 @@ def address_bar(text, w=980, cursor=True, dark=True, size=44, hook='', note=None
 
 
 # ---------------------------------------------------------------- the thread (series device)
-def thread_path(pts, hook='t', width=5, dashed=False, color=None, end=None, gid=None):
+def thread_path(pts, hook='t', width=8, dashed=False, color=None, end=None, gid=None, glow=True):
     """A thin line in the brand gradient (#1C6DB6 -> #20A795) that draws hop by hop. pts: [(x, y), ...] in frame
     px; consecutive points are joined by gentle curves. end: 'arrive' (a teal dot), 'dead' (a Signal Red dot),
     'fizzle' (the line breaks up), None."""
@@ -171,7 +171,11 @@ def thread_path(pts, hook='t', width=5, dashed=False, color=None, end=None, gid=
         tip = (f'<circle data-o="{hook}end" cx="{ex:.1f}" cy="{ey:.1f}" r="{width * 3.2:.1f}" fill="{RED}"></circle>')
     elif end == 'fizzle':
         tip = ''.join(f'<circle data-o="{hook}end" cx="{ex + 22 + k * 22:.1f}" cy="{ey + (k % 2) * 8 - 4:.1f}" r="{max(1.5, width - k):.1f}" fill="{TEAL}" fill-opacity="{0.7 - k * 0.15:.2f}"></circle>' for k in range(4))
-    return (f'<svg style="position: absolute; left: {x0:.0f}px; top: {y0:.0f}px; overflow: visible" width="{W:.0f}" height="{H:.0f}" viewBox="0 0 {W:.0f} {H:.0f}" aria-hidden="true" fill="none">'
+    # a soft teal glow keeps the thread legible at thumbnail size (Gate 1: 5 px vanished at 168 px wide)
+    gl = ' filter: drop-shadow(0 0 10px rgba(32,167,149,0.55));' if glow and not color else ''
+    # a thread that enters from off-frame is an edge bleed by design (the checker allows data-bg layers to reach the edge)
+    bleed = ' data-bg' if pts[0][0] < 0 else ''
+    return (f'<svg{bleed} style="position: absolute; left: {x0:.0f}px; top: {y0:.0f}px; overflow: visible;{gl}" width="{W:.0f}" height="{H:.0f}" viewBox="0 0 {W:.0f} {H:.0f}" aria-hidden="true" fill="none">'
             f'{grad}<path data-draw="{hook}" d="{d}" stroke="{stroke}" stroke-width="{width}" stroke-linecap="round"{dash}></path>{tip}</svg>')
 
 
@@ -183,10 +187,10 @@ def hop(x, y, code, hook='', dark=True):
             f'<div style="position: absolute; left: {x - 60}px; top: {y + 18}px; width: 120px; text-align: center; {MONO}; font-size: 22px; font-weight: 600; color: {c}">{code}</div>')
 
 
-def trace_stamp(x, y, text='Traced Dec 3, 2026 · Washington, D.C.', dark=True, hook=''):
+def trace_stamp(x, y, text='Traced Dec 3, 2026 · Washington, D.C.', dark=True, hook='', color=None):
     """The trace stamp: a small evidence label under every trace."""
-    c = INK_MUTE if dark else SEPIA_MUTE
-    return (f'<div{hook} style="position: absolute; left: {x}px; top: {y}px; display: inline-flex; align-items: center; gap: 10px; {MONO}; font-size: 20px; '
+    c = color or (INK_SOFT if dark else SEPIA_MUTE)
+    return (f'<div{hook} style="position: absolute; left: {x}px; top: {y}px; display: inline-flex; align-items: center; gap: 10px; {MONO}; font-size: 24px; '
             f'letter-spacing: 0.04em; color: {c}"><span style="width: 8px; height: 8px; border-radius: 50%; background: {TEAL}"></span>{text}</div>')
 
 
@@ -215,7 +219,7 @@ def pin(x, y):
             f'background: radial-gradient(circle at 35% 30%, #FFFFFF 0%, {PAPER} 45%, {SEPIA_LINE} 100%); box-shadow: 0 4px 6px rgba(0,0,0,0.45)"></div>')
 
 
-def domain_card(name, state='kept', w=380, h=150, note=None, hook='', face_down=False):
+def domain_card(name, state='kept', w=380, h=150, note=None, hook='', face_down=False, note_size=28):
     """A domain pinned as an index card. kept: a teal glow (it still points home). gone: greyed out (let go).
     dead: a Signal Red dot (a dead end). plain: no state yet. face_down: the back of the card (an open loop)."""
     if face_down:
@@ -228,7 +232,7 @@ def domain_card(name, state='kept', w=380, h=150, note=None, hook='', face_down=
     glow = f', 0 0 0 4px {TEAL}, 0 0 40px rgba(32,167,149,0.55)' if state == 'kept' else ''
     dot = (f'<span style="position: absolute; right: 18px; top: 18px; width: 26px; height: 26px; border-radius: 50%; background: {RED}"></span>'
            if state == 'dead' else '')
-    nt = f'<span style="font-size: 20px; font-weight: 600; color: {SEPIA_MUTE}; letter-spacing: 0.02em">{note}</span>' if note else ''
+    nt = f'<span style="font-size: {note_size}px; font-weight: 700; color: {SEPIA_SOFT}; letter-spacing: 0.01em">{note}</span>' if note else ''
     size = 34 if len(name) <= 15 else 28
     return (f'<div{hook} style="position: relative; width: {w}px; height: {h}px">'
             f'<div style="position: relative; width: {w}px; height: {h}px; box-sizing: border-box; border-radius: 10px; background: {bg}; '
@@ -237,17 +241,17 @@ def domain_card(name, state='kept', w=380, h=150, note=None, hook='', face_down=
 
 
 # ---------------------------------------------------------------- chapter card + sign-off (series devices)
-def chapter_card(num, title, sub=None):
+def chapter_card(num, title, sub=None, kicker=None):
     """The series signature: the thread comes in from the left and ties off at the chapter number; the title in
     Plus Jakarta Sans ExtraBold on the night archive. Same layout every episode; only the words change."""
-    thread = thread_path([(-40, 560), (520, 540)], hook='ct', width=4)
+    thread = thread_path([(-40, 560), (520, 540)], hook='ct', width=8)
     knot = (f'<div style="position: absolute; left: 510px; top: 528px; width: 26px; height: 26px; border-radius: 50%; background: {TEAL}; '
             f'box-shadow: 0 0 0 10px rgba(32,167,149,0.18)"></div>')
     s = (f'<div data-o="csub" style="position: absolute; left: 580px; top: 690px; font-size: 32px; font-weight: 600; color: {INK_SOFT}">{sub}</div>' if sub else '')
     return frame('night',
                  f'<div style="position: absolute; left: 120px; top: 120px; font-size: 24px; font-weight: 700; letter-spacing: 0.22em; color: {INK_MUTE}">WHERE DOES IT GO? · #1</div>'
                  + thread + knot
-                 + f'<div style="position: absolute; left: 580px; top: 380px; {MONO}; font-size: 40px; font-weight: 600; letter-spacing: 0.2em; color: {TEAL}">CHAPTER {num:02d}</div>'
+                 + f'<div style="position: absolute; left: 580px; top: 380px; {MONO}; font-size: 40px; font-weight: 600; letter-spacing: 0.2em; color: {TEAL}">{kicker or f"CHAPTER {num:02d}"}</div>'
                  + f'<div data-o="ctitle" style="position: absolute; left: 580px; top: 440px; width: 1220px; font-size: 104px; font-weight: 800; line-height: 1.02; letter-spacing: -0.035em">{title}</div>'
                  + s)
 

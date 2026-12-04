@@ -141,7 +141,8 @@ def page(src, bg_only=False):
         s = s.replace('<head>', '<head><style>x-dc > div > *:not([data-bg]){visibility:hidden !important}</style>', 1)
     s = s.replace('<script src="./support.js"></script>', '')
     s = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '', s)
-    s = s.replace('<head>', '<head><style>' + FACES + '</style>', 1)
+    # images in a frame (a brand's logo file) are relative to the project folder, not to the temp copy
+    s = s.replace('<head>', f'<head><base href="file://{os.path.abspath(PROJ)}/"><style>' + FACES + '</style>', 1)
     shop = '[' + ', '.join("'rgb(%d, %d, %d)'" % tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) for h in SHOP_HEX) + ']'
     s = s.replace('</body>', AUDIT.replace('__PROP__', PROP_FONT).replace('__HAND__', HAND_FONT).replace('__SHOP__', shop).replace('__NOTILT__', 'true' if NO_TILT else 'false') + '</body>')
     return s
