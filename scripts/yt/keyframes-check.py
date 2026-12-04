@@ -10,6 +10,9 @@ data-endcard, solid boards with data-solid-bg, the logo with data-logo, and deco
 layers (grids, floors, glows) with data-bg: the ink check compares each frame with a render of its background
 only, so those layers may reach the edge.
 
+A series may also add HAND_FONT=<family> HAND_FONT_FILE=<woff2> (allowed only inside [data-hand]: drawn paper props)
+and EXTRA_HEX="AABBCC ..." (its palette, allowed everywhere). HEADLESS_SHELL overrides the Chromium headless shell.
+
 A story world (W44 on) may add one prop typeface for its fictional logos and a palette for its fictional
 shops: PROP_FONT=<family> PROP_FONT_FILE=<woff2> allows that family only inside [data-logo], and SHOP_HEX="AABBCC ..."
 allows those colours only inside [data-shop] or [data-logo]. A board that is not 1920 x 1080 (a world or
@@ -25,7 +28,9 @@ from PIL import Image, ImageChops
 
 PROJ, STILLS = sys.argv[1], sys.argv[2]
 NAMES = sys.argv[3:]
-HS = '/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell'
+import glob as _glob
+# the preinstalled headless shell (its folder name carries the Playwright build number, which changes)
+HS = os.environ.get('HEADLESS_SHELL') or ([p for p in sorted(_glob.glob('/opt/pw-browsers/chromium_headless_shell-*/chrome-*/*headless[-_]shell')) if os.access(p, os.X_OK)] or [''])[-1]
 FONTS = '/home/user/reels/public/fonts'
 import tempfile
 WORK = os.path.join(tempfile.gettempdir(), 'keyframes-check')
@@ -33,6 +38,11 @@ PREFIX = os.environ.get('PREFIX', 'w43-')
 PROP_FONT = os.environ.get('PROP_FONT', '')
 PROP_FONT_FILE = os.environ.get('PROP_FONT_FILE', '')
 SHOP_HEX = os.environ.get('SHOP_HEX', '').split()
+# A series may add a hand-lettering face for drawn paper props only (W50: Caveat on the 1994 notepad), allowed
+# only inside [data-hand], and its own palette (W50: the night archive and paper), allowed everywhere.
+HAND_FONT = os.environ.get('HAND_FONT', '')
+HAND_FONT_FILE = os.environ.get('HAND_FONT_FILE', '')
+EXTRA_HEX = os.environ.get('EXTRA_HEX', '').split()
 NO_TILT = os.environ.get('NO_TILT', '') == '1'
 os.makedirs(WORK, exist_ok=True); os.makedirs(STILLS, exist_ok=True)
 
@@ -44,6 +54,8 @@ x-dc{{display:block}} html,body{{margin:0;background:#000}}
 """
 if PROP_FONT and PROP_FONT_FILE:
     FACES += f"@font-face{{font-family:'{PROP_FONT}';font-weight:100 900;src:url(file://{os.path.abspath(PROP_FONT_FILE)}) format('woff2')}}\n"
+if HAND_FONT and HAND_FONT_FILE:
+    FACES += f"@font-face{{font-family:'{HAND_FONT}';font-weight:100 900;src:url(file://{os.path.abspath(HAND_FONT_FILE)}) format('woff2')}}\n"
 
 AUDIT = r"""
 <script>
@@ -52,7 +64,7 @@ window.addEventListener('load', () => setTimeout(() => {
   const R = root.getBoundingClientRect();
   const out = { texts: [], viol: [], colors: {}, amber: [] };
   const ok = ['Plus Jakarta Sans', 'JetBrains Mono', 'Inter'];
-  const PROP = '__PROP__', SHOP = __SHOP__;
+  const PROP = '__PROP__', SHOP = __SHOP__, HAND = '__HAND__';
   const film = Math.round(R.width) === 1920 && Math.round(R.height) === 1080;
   out.film = film;
   const end = !!root.closest('[data-endcard]') || !!document.querySelector('[data-endcard]');
@@ -68,7 +80,8 @@ window.addEventListener('load', () => setTimeout(() => {
     const box = { x: Math.round(b.left - R.left), y: Math.round(b.top - R.top), r: Math.round(b.right - R.left), b: Math.round(b.bottom - R.top) };
     out.texts.push({ t: t.slice(0, 70), fam, ui, px: cs.fontSize, ...box });
     const logo = !!el.closest('[data-logo]');
-    if (!ok.includes(fam) && !(PROP && fam === PROP && logo)) out.viol.push(`font ${fam}${fam === PROP ? ' outside a logo' : ''}: ${t}`);
+    const hand = !!el.closest('[data-hand]');
+    if (!ok.includes(fam) && !(PROP && fam === PROP && logo) && !(HAND && fam === HAND && hand)) out.viol.push(`font ${fam}${fam === PROP ? ' outside a logo' : fam === HAND ? ' outside a hand-lettered prop' : ''}: ${t}`);
     if (fam === 'Inter' && !ui) out.viol.push(`Inter outside product UI: ${t}`);
     if (!ui && /([a-z0-9-]+\.)+(com|net|co)\b|https?:\/\//.test(t) && fam !== 'JetBrains Mono') out.viol.push(`domain/URL not mono: ${t}`);
     if (film && box.b > 950) out.viol.push(`text below y=950 (b=${box.b}): ${t}`);
@@ -114,7 +127,7 @@ FBF7EF F4EFE6 FFF4D6 3B3A36 6B675F 8A8478 1E2A44 F97066 FDB022 32D583 000000
 F2F7FC EEF8F6 7FB6E6 5FD1BE FFD9A3 1D81AB 1962A4 CC7D1F B26A12 1D7BAD
 337CBD D5D7DA 414651 717680 8EB6DB F5F9FC FFFAEB FEDF89 B54708 7A2E0E 027A48 12B76A 535862 FCFCFD
 FEF0C7 079455""".split()
-ALLOWED = {tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) for h in HEX + SHOP_HEX}
+ALLOWED = {tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) for h in HEX + SHOP_HEX + EXTRA_HEX}
 
 def rgb_of(v):
     m = re.search(r'rgba?\(([^)]+)\)', v)
@@ -130,7 +143,7 @@ def page(src, bg_only=False):
     s = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '', s)
     s = s.replace('<head>', '<head><style>' + FACES + '</style>', 1)
     shop = '[' + ', '.join("'rgb(%d, %d, %d)'" % tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) for h in SHOP_HEX) + ']'
-    s = s.replace('</body>', AUDIT.replace('__PROP__', PROP_FONT).replace('__SHOP__', shop).replace('__NOTILT__', 'true' if NO_TILT else 'false') + '</body>')
+    s = s.replace('</body>', AUDIT.replace('__PROP__', PROP_FONT).replace('__HAND__', HAND_FONT).replace('__SHOP__', shop).replace('__NOTILT__', 'true' if NO_TILT else 'false') + '</body>')
     return s
 
 def chrome(args, size=(1920, 1080)):
