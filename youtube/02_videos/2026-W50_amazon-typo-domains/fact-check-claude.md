@@ -119,3 +119,25 @@ published sources re-read (KrebsOnSecurity, Zscaler ThreatLabz, Amazon Associate
 | SignOff | RedirHub isn't affiliated with Amazon. | ✅ | required |
 
 No ❌ on screen. The ❌ and ⚠️ items in the voice are in script-deltas.md (D-1, D-4, D-7, D-8, D-9).
+
+---
+
+# Pass 3 · script v2.2 (2026-12-08)
+
+Re-run Dec 8 from this session's server (curl, Verisign and MarkMonitor RDAP):
+
+| Claim | Verdict | Source |
+|---|---|---|
+| relentless.com registered 1994-09-25, held by Amazon Technologies, Inc. ("hasn't let this name go since 1994") | ✅ | RDAP Dec 8 (created 1994-09-25, expires 2027-04-16; registrant Amazon Technologies, Inc.) |
+| awake.com: held by Amazon (beat 14) | ✅ | MarkMonitor RDAP Dec 8: registrant Amazon Technologies, Inc. (Hostmaster, Amazon Legal Dept.) |
+| browse.com's holder | not claimed | RDAP Dec 8: redacted |
+| the tag in the landing address: awake.com-20 | ✅ | trace Dec 8: awake.com 301 → amzn.to/293jMIb → amazon.com/…&tag=awake.com-20&… |
+| bookmall.com goes nowhere | ✅ | trace Dec 8: 301 → https://bookmall.com (certificate for another host) |
+| the company's lawyer; over the phone, Cadabra sounded like "cadaver" (beat 6) | ✅ | Brad Stone, *The Everything Store* (2013), ch. 2 "The Book of Bezos" (Todd Tarbert, Bezos's first lawyer); CNBC 2019-07-05; CSMonitor 2013-11-04; Wikipedia "History of Amazon" (citing a 2015 Telegraph interview with Bezos) |
+| Bezos registered relentless.com; awake.com, browse.com, bookmall.com were early names | ✅ | Stone, ch. 2: "they registered the Web domains Awake.com, Browse.com, and Bookmall.com… he registered the URL [Relentless.com] in September 1994, and he kept it" |
+| "tag" (beat 13) | ✅ wording | Amazon Associates help: the Associate ID / tracking ID goes in `tag=` |
+| one security researcher; "bombarded with malware alerts" (beat 20) | ✅ | KrebsOnSecurity 2018-03-29 |
+| "among the top three targeted brands" (beat 21) | ✅ | Zscaler ThreatLabz 2024-09-10 |
+| amzon/amazn/amaozn land home; amazon.cm lands home; relenteless.com doesn't exist | ✅ | traces Dec 8 (relenteless.com: no DNS answer) |
+
+All traces are re-run within 48 h of the final render, and the on-screen stamp takes that date.

@@ -1,4 +1,30 @@
-# W50 script deltas · proposals from the key-frame passes (pass 1 and pass 2, 2026-12-04)
+# W50 script deltas
+
+## Pass 3 · script v2.2 (2026-12-08)
+
+`script.md` is now **v2.2**. v2.1 (Leo, 2026-12-03) is quoted word for word in the table. Every v2.2 line is ✅
+in `fact-check-claude.md` (pass 3) before it is recorded.
+
+| Beat | v2.1 | v2.2 | Why / source |
+|---|---|---|---|
+| 3 | "…and kept it running for decades." | "…and hasn't let this name go since 1994." | Leo's line. relentless.com created 1994-09-25 (Verisign RDAP, re-checked Dec 8); the redirect's start isn't on record |
+| 6 | "Then the company's lawyer pointed out a problem…" | unchanged | ✅ Brad Stone, *The Everything Store* (2013), ch. 2: "Todd Tarbert, Bezos's first lawyer… over the phone, people tended to hear the name as Cadaver"; quoted by CNBC (2019-07-05) and CSMonitor (2013-11-04) |
+| 9 | "Thirty years later…" | "More than thirty years later…" | 32 years (D-5) |
+| C heading | "The names that got away" | "The other names" | Leo: keep pass 2's titles |
+| 13 | "That's an Amazon affiliate tag." | unchanged | Amazon's Associates help calls the value an "Associate ID" / "tracking ID", passed as `tag=`. Leo: keep the plain spoken word "tag" |
+| 14 | "Amazon doesn't need to pay itself… earn money for someone else…" | "So who's collecting? We looked up who holds awake dot com… Amazon. The tag is on Amazon's own door. Why it's there… we couldn't find out." | Leo's exact wording. RDAP Dec 8: awake.com registrant Amazon Technologies, Inc. Nothing said about browse.com's holder (redacted) |
+| 16 | "A domain you let go doesn't stop working… It starts working for someone else." | "A name you let go doesn't just disappear… someone else can pick it up." | Leo's line (the names didn't get away; bookmall.com goes nowhere) |
+| 20 | "researchers found… got fake virus warnings" | "a security researcher found… were bombarded with malware alerts" | KrebsOnSecurity 2018-03-29: one researcher (Matthew Chambers); "bombarded with malware alerts" |
+| 21 | "the third most impersonated brand" | "among the top three targeted brands" | Zscaler ThreatLabz 2024-09-10: "the top three targeted vendors" |
+| 23-27 | 121 words (~52 s) | 75 words (~34 s, estimate) | Leo: 35 s or less. Honest exit (26) and one RedirHub line (27, Leo's suggestion) kept |
+| 25 | "…a 301… and the padlock showing." | "Point each one home, with a permanent redirect… a 301." | The padlock moves to 27; Amazon's real chain (301 → 302 → 200) stays on screen in the Checker |
+
+Voice-only spellings (not on screen): "301" → "three-oh-one"; "RedirHub" → "Redir Hub" (W46's alias); delivery tags
+"softly"/"quiet" → "gently"/"calm" (W46: "[softly]" was performed as a whisper). `voiceover/make_passages.py`.
+
+---
+
+## Passes 1 and 2 (2026-12-04)
 
 `script.md` is v2.1 (Leo, 2026-12-03), word for word: nothing has been changed in it. These are the changes the
 frames propose. Each one is Leo's call. **No voice is recorded until the ⚠️ and ❌ items here are settled.**

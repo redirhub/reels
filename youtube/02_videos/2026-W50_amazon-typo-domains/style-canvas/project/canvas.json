@@ -1368,6 +1368,318 @@
       "w": 1920,
       "x": 0,
       "y": 13030
+    },
+    "w50v3-Bookmall.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Bookmall",
+      "w": 1920,
+      "x": 14000,
+      "y": 4360
+    },
+    "w50v3-Boxes.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Boxes",
+      "w": 1920,
+      "x": 0,
+      "y": 8720
+    },
+    "w50v3-Cadabra.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Cadabra",
+      "w": 1920,
+      "x": 2000,
+      "y": 2180
+    },
+    "w50v3-Cadaver.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Cadaver",
+      "w": 1920,
+      "x": 4000,
+      "y": 2180
+    },
+    "w50v3-Callback.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Callback",
+      "w": 1920,
+      "x": 4000,
+      "y": 10900
+    },
+    "w50v3-Ch1.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Ch1",
+      "w": 1920,
+      "x": 0,
+      "y": 2180
+    },
+    "w50v3-Ch2.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Ch2",
+      "w": 1920,
+      "x": 0,
+      "y": 4360
+    },
+    "w50v3-Ch3.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Ch3",
+      "w": 1920,
+      "x": 0,
+      "y": 6540
+    },
+    "w50v3-Checker.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Checker",
+      "w": 1920,
+      "x": 6000,
+      "y": 8720
+    },
+    "w50v3-Chose.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Chose",
+      "w": 1920,
+      "x": 10000,
+      "y": 2180
+    },
+    "w50v3-Clipping.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Clipping",
+      "w": 1920,
+      "x": 10000,
+      "y": 6540
+    },
+    "w50v3-Collecting.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Collecting",
+      "w": 1920,
+      "x": 8000,
+      "y": 4360
+    },
+    "w50v3-Dashboard.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Dashboard",
+      "w": 1920,
+      "x": 8000,
+      "y": 8720
+    },
+    "w50v3-Dictionary.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Dictionary",
+      "w": 1920,
+      "x": 6000,
+      "y": 2180
+    },
+    "w50v3-Epilogue.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Epilogue",
+      "w": 1920,
+      "x": 0,
+      "y": 10900
+    },
+    "w50v3-ExtraE.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "ExtraE",
+      "w": 1920,
+      "x": 2000,
+      "y": 10900
+    },
+    "w50v3-FaceDown.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "FaceDown",
+      "w": 1920,
+      "x": 16000,
+      "y": 2180
+    },
+    "w50v3-Flip.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Flip",
+      "w": 1920,
+      "x": 2000,
+      "y": 4360
+    },
+    "w50v3-Funnel.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Funnel",
+      "w": 1920,
+      "x": 2000,
+      "y": 6540
+    },
+    "w50v3-Glitch.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Glitch",
+      "w": 1920,
+      "x": 2000,
+      "y": 0
+    },
+    "w50v3-Holder.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Holder",
+      "w": 1920,
+      "x": 10000,
+      "y": 4360
+    },
+    "w50v3-Home301.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Home301",
+      "w": 1920,
+      "x": 4000,
+      "y": 8720
+    },
+    "w50v3-Hook.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Hook",
+      "w": 1920,
+      "x": 0,
+      "y": 0
+    },
+    "w50v3-Locks.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Locks",
+      "w": 1920,
+      "x": 14000,
+      "y": 6540
+    },
+    "w50v3-Map.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Map",
+      "w": 1920,
+      "x": 8000,
+      "y": 6540
+    },
+    "w50v3-MissingO.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "MissingO",
+      "w": 1920,
+      "x": 4000,
+      "y": 6540
+    },
+    "w50v3-OwnDoor.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "OwnDoor",
+      "w": 1920,
+      "x": 12000,
+      "y": 4360
+    },
+    "w50v3-PickUp.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "PickUp",
+      "w": 1920,
+      "x": 16000,
+      "y": 4360
+    },
+    "w50v3-Plane.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Plane",
+      "w": 1920,
+      "x": 14000,
+      "y": 2180
+    },
+    "w50v3-Receipt.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Receipt",
+      "w": 1920,
+      "x": 6000,
+      "y": 4360
+    },
+    "w50v3-Relentless.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Relentless",
+      "w": 1920,
+      "x": 8000,
+      "y": 2180
+    },
+    "w50v3-SeriesTitle.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "SeriesTitle",
+      "w": 1920,
+      "x": 6000,
+      "y": 0
+    },
+    "w50v3-SignOff.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "SignOff",
+      "w": 1920,
+      "x": 6000,
+      "y": 10900
+    },
+    "w50v3-Since.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Since",
+      "w": 1920,
+      "x": 4000,
+      "y": 0
+    },
+    "w50v3-Stamps.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Stamps",
+      "w": 1920,
+      "x": 6000,
+      "y": 6540
+    },
+    "w50v3-SwingTag.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "SwingTag",
+      "w": 1920,
+      "x": 4000,
+      "y": 4360
+    },
+    "w50v3-Targeted.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Targeted",
+      "w": 1920,
+      "x": 12000,
+      "y": 6540
+    },
+    "w50v3-Taxi.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "Taxi",
+      "w": 1920,
+      "x": 2000,
+      "y": 8720
+    },
+    "w50v3-ThenNow.dc.html": {
+      "h": 1080,
+      "page": "w50v3",
+      "title": "ThenNow",
+      "w": 1920,
+      "x": 12000,
+      "y": 2180
     }
   },
   "createdOnFiles": {
@@ -1376,7 +1688,7 @@
   },
   "designSystems": [],
   "launch": {
-    "page": "w50v2",
+    "page": "w50v3",
     "view": "canvas"
   },
   "notes": {
@@ -2701,7 +3013,7 @@
     },
     "w50rowB": {
       "kind": "title1",
-      "maxW": 13920,
+      "maxW": 8000,
       "page": "w50",
       "text": "Chapter 1 · The name that almost was (beats 5–10)",
       "w": 240,
@@ -2710,7 +3022,7 @@
     },
     "w50rowC": {
       "kind": "title1",
-      "maxW": 13920,
+      "maxW": 8000,
       "page": "w50",
       "text": "Chapter 2 · The other names (beats 11–16)",
       "w": 240,
@@ -2719,7 +3031,7 @@
     },
     "w50rowD": {
       "kind": "title1",
-      "maxW": 13920,
+      "maxW": 8000,
       "page": "w50",
       "text": "Chapter 3 · What Amazon holds on to (beats 17–22)",
       "w": 240,
@@ -2728,7 +3040,7 @@
     },
     "w50rowE": {
       "kind": "title1",
-      "maxW": 9920,
+      "maxW": 8000,
       "page": "w50",
       "text": "Your names (beats 23–27; RedirHub’s UI only here)",
       "w": 240,
@@ -2737,7 +3049,7 @@
     },
     "w50rowF": {
       "kind": "title1",
-      "maxW": 9920,
+      "maxW": 8000,
       "page": "w50",
       "text": "Epilogue and sign-off (beats 28–32, then the end-screen hold)",
       "w": 240,
@@ -3164,7 +3476,7 @@
     },
     "w50v2rowB": {
       "kind": "title1",
-      "maxW": 17920,
+      "maxW": 8000,
       "page": "w50v2",
       "text": "Chapter 1 · The name that almost was (beats 5–10) · Alt frames sit beside the frame they would replace",
       "w": 240,
@@ -3173,7 +3485,7 @@
     },
     "w50v2rowC": {
       "kind": "title1",
-      "maxW": 15920,
+      "maxW": 8000,
       "page": "w50v2",
       "text": "Chapter 2 · The other names (beats 11–16) · the twist: WhoPaid → Twist",
       "w": 240,
@@ -3182,7 +3494,7 @@
     },
     "w50v2rowD": {
       "kind": "title1",
-      "maxW": 15920,
+      "maxW": 8000,
       "page": "w50v2",
       "text": "Chapter 3 · What Amazon holds on to (beats 17–22)",
       "w": 240,
@@ -3191,7 +3503,7 @@
     },
     "w50v2rowE": {
       "kind": "title1",
-      "maxW": 9920,
+      "maxW": 8000,
       "page": "w50v2",
       "text": "Your names (beats 23–27; RedirHub’s UI only here)",
       "w": 240,
@@ -3200,7 +3512,7 @@
     },
     "w50v2rowF": {
       "kind": "title1",
-      "maxW": 9920,
+      "maxW": 8000,
       "page": "w50v2",
       "text": "Epilogue and sign-off (beats 28–32, then the 20 s end-screen hold)",
       "w": 240,
@@ -3224,6 +3536,421 @@
       "w": 240,
       "x": 0,
       "y": -260
+    },
+    "w50v3-Bookmall-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 15 · charcoal\nONE IDEA: bookmall.com goes nowhere.\nMOTION: The thread draws, stops on a red dot; the error card; the cactus pops up a beat later.\nSOUND / WINK: A dry breeze, 1 s.",
+      "w": 1180,
+      "x": 14000,
+      "y": 5480
+    },
+    "w50v3-Boxes-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 23 · warm\nONE IDEA: You have names like these.\nMOTION: Four boxes slide in, one per phrase; one opens a crack: only a cobweb (the wink).\nSOUND / WINK: WINK: the cobweb box.\nNOTE: Beats 23-27: 35 s or less.",
+      "w": 1180,
+      "x": 0,
+      "y": 9840
+    },
+    "w50v3-Cadabra-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 5 · paper\nONE IDEA: 1994: the company was \"Cadabra\".\nMOTION: The name tag is pressed onto the 1994 computer (scale 0.98→1, 300 ms); the name writes in.\nSOUND / WINK: A sticker press.\nNOTE: Storyset computer, no people.",
+      "w": 1180,
+      "x": 2000,
+      "y": 3300
+    },
+    "w50v3-Cadaver-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 6 · paper\nONE IDEA: Over the phone, it sounds like \"cadaver\".\nMOTION: On \"cadaver\" the scribble draws over the name, fast and messy (the wink).\nSOUND / WINK: WINK: the scribble gets aggressive; a pen scratch timed to it.\nNOTE: Coffin dropped (Leo): the tag carries the joke.",
+      "w": 1180,
+      "x": 4000,
+      "y": 3300
+    },
+    "w50v3-Callback-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 30 · warm\nONE IDEA: Never the name. Still the address.\nMOTION: The two photos from beat 8 return and settle side by side.\nSOUND / WINK: None.\nNOTE: F2 callback.",
+      "w": 1180,
+      "x": 4000,
+      "y": 12020
+    },
+    "w50v3-Ch1-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat card · charcoal\nONE IDEA: Chapter 1.\nMOTION: Thread ties at the knot; title fades up 12 px.\nSOUND / WINK: Bed only, 1.2 s.\nNOTE: Faint name tag behind.",
+      "w": 1180,
+      "x": 0,
+      "y": 3300
+    },
+    "w50v3-Ch2-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat card · charcoal\nONE IDEA: Chapter 2.\nMOTION: As every chapter card.\nSOUND / WINK: Bed only.\nNOTE: Faint swing tag behind.",
+      "w": 1180,
+      "x": 0,
+      "y": 5480
+    },
+    "w50v3-Ch3-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat card · charcoal\nONE IDEA: Chapter 3.\nMOTION: As every chapter card.\nSOUND / WINK: Bed only.\nNOTE: Faint funnel behind.",
+      "w": 1180,
+      "x": 0,
+      "y": 7660
+    },
+    "w50v3-Checker-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 26 · mist\nONE IDEA: Check any domain yourself.\nMOTION: The checker card rises; relentless.com types; the three hops fill.\nSOUND / WINK: Taps.\nNOTE: The real tool, unbranded on screen.",
+      "w": 1180,
+      "x": 6000,
+      "y": 9840
+    },
+    "w50v3-Chose-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 8 · paper\nONE IDEA: He chose Amazon instead.\nMOTION: Relentless strikes through; \"Amazon\" writes in.\nSOUND / WINK: A pen stroke.",
+      "w": 1180,
+      "x": 10000,
+      "y": 3300
+    },
+    "w50v3-Clipping-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 20 · warm\nONE IDEA: 2018: 1,000+ lookalike .cm domains.\nMOTION: The clipping slides up; the Illustration warning tucks in behind.\nSOUND / WINK: One low tone.\nNOTE: Krebs 2018: one researcher; \"malware alerts\".",
+      "w": 1180,
+      "x": 10000,
+      "y": 7660
+    },
+    "w50v3-Collecting-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 14 \"So who's collecting?\" · charcoal\nONE IDEA: So who is collecting?\nMOTION: The tag swings beside an empty \"PAID TO\" card; \"Who?\" lands.\nSOUND / WINK: None.\nNOTE: Set-up of the twist.",
+      "w": 1180,
+      "x": 8000,
+      "y": 5480
+    },
+    "w50v3-Dashboard-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 27 · white\nONE IDEA: RedirHub shows which names people still type.\nMOTION: The analytics card rises; bars grow.\nSOUND / WINK: None.\nNOTE: RedirHub's only appearance before the sign-off; colour logo file in the header.",
+      "w": 1180,
+      "x": 8000,
+      "y": 9840
+    },
+    "w50v3-Dictionary-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 7 (2-3 s insert) · paper\nONE IDEA: Relentless: \"not stopping\".\nMOTION: Push in on the entry; the Sand highlight wipes left to right.\nSOUND / WINK: WINK (sound only): the highlighter squeaks.\nNOTE: Book recoloured: Sage cover, no purple.",
+      "w": 1180,
+      "x": 6000,
+      "y": 3300
+    },
+    "w50v3-Epilogue-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat card · charcoal\nONE IDEA: Epilogue.\nMOTION: As every chapter card.\nSOUND / WINK: Bed only.",
+      "w": 1180,
+      "x": 0,
+      "y": 12020
+    },
+    "w50v3-ExtraE-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 28-29 · charcoal\nONE IDEA: relenteless.com doesn't exist.\nMOTION: The extra e types (orange); Enter; nothing; one beat of silence; then the red X presses itself, late (the wink).\nSOUND / WINK: WINK: the buzzer, one beat late.\nNOTE: Orange once.",
+      "w": 1180,
+      "x": 2000,
+      "y": 12020
+    },
+    "w50v3-FaceDown-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 10 · charcoal\nONE IDEA: He kept more names.\nMOTION: Two face-down cards slide in; the magnifier drifts over the second.\nSOUND / WINK: None.\nNOTE: Open loop; closes at Flip.",
+      "w": 1180,
+      "x": 16000,
+      "y": 3300
+    },
+    "w50v3-Flip-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 11 · navy\nONE IDEA: awake.com and browse.com land on Amazon too.\nMOTION: The two bars type in; two threads draw to the card.\nSOUND / WINK: Two pings.\nNOTE: Layout 2 of 3.",
+      "w": 1180,
+      "x": 2000,
+      "y": 5480
+    },
+    "w50v3-Funnel-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 17-18 · warm\nONE IDEA: Every typo of Amazon lands home.\nMOTION: The typos drop into the funnel one by one; one bounces off the rim and tries again (the wink); one clean address comes out and threads to Amazon.\nSOUND / WINK: WINK: the bounce.\nNOTE: Layout 3 of 3.",
+      "w": 1180,
+      "x": 2000,
+      "y": 7660
+    },
+    "w50v3-Glitch-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 3 (first) · charcoal\nONE IDEA: It looks broken for a moment. It isn't.\nMOTION: Three frames of tear (60 fps), then the words land, still.\nSOUND / WINK: 3 frames of static, then dead air.\nNOTE: The only tear in the film.",
+      "w": 1180,
+      "x": 2000,
+      "y": 1120
+    },
+    "w50v3-Holder-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 14 \"We looked up… Amazon.\" · warm\nONE IDEA: The holder is Amazon.\nMOTION: The record card fills; on \"Amazon\" the thread draws from HELD BY to Amazon's card.\nSOUND / WINK: One card flip.\nNOTE: RDAP Dec 8: awake.com held by Amazon Technologies, Inc.",
+      "w": 1180,
+      "x": 10000,
+      "y": 5480
+    },
+    "w50v3-Home301-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 25 · warm\nONE IDEA: Point each one home with a 301.\nMOTION: Four threads draw into \"your site\"; the 301 chip lands; the padlock settles.\nSOUND / WINK: One ping.\nNOTE: Amazon's own chain shows its real 302 (Checker).",
+      "w": 1180,
+      "x": 4000,
+      "y": 9840
+    },
+    "w50v3-Hook-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 1-2 · navy\nONE IDEA: Type relentless.com and you land on Amazon.\nMOTION: The domain types itself; on \"Press enter\" the thread draws (ease-out, 500 ms); Amazon's card rises 12 px and settles; 3 % push-in throughout.\nSOUND / WINK: Key taps; one soft ping on arrival.\nNOTE: Echoes the thumbnail.",
+      "w": 1180,
+      "x": 0,
+      "y": 1120
+    },
+    "w50v3-Locks-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 22 · mist\nONE IDEA: So Amazon locks those names.\nMOTION: Four kept cards pin in; the padlock drops and clicks.\nSOUND / WINK: One lock click.\nNOTE: amazon.cm only \"lands home\" (holder not public).",
+      "w": 1180,
+      "x": 14000,
+      "y": 7660
+    },
+    "w50v3-Map-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 19 (end) · navy\nONE IDEA: Cameroon, on the map.\nMOTION: Match cut from the stamp into the map; the border draws; Douala and Yaoundé pop on.\nSOUND / WINK: None.\nNOTE: Natural Earth (public domain).",
+      "w": 1180,
+      "x": 8000,
+      "y": 7660
+    },
+    "w50v3-MissingO-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 19 (first) · charcoal\nONE IDEA: amazon.cm is .com with the o left out.\nMOTION: The gap is visible before it's spoken; the o floats out, orange.\nSOUND / WINK: None.\nNOTE: Orange once.",
+      "w": 1180,
+      "x": 4000,
+      "y": 7660
+    },
+    "w50v3-OwnDoor-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 14 \"…on Amazon's own door\" · charcoal\nONE IDEA: The tag hangs on Amazon's own door.\nMOTION: The tag swings from Amazon's card; \"Why?\" fades up on \"we couldn't find out\".\nSOUND / WINK: A soft tick of the tag.\nNOTE: No guess why.",
+      "w": 1180,
+      "x": 12000,
+      "y": 5480
+    },
+    "w50v3-PickUp-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 16 · mist\nONE IDEA: A name let go can be picked up.\nMOTION: The tag lifts off the floor (rise 12 px), its shadow stays.\nSOUND / WINK: None.\nNOTE: Generic, not Amazon's names.",
+      "w": 1180,
+      "x": 16000,
+      "y": 5480
+    },
+    "w50v3-Plane-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 9 · warm\nONE IDEA: A redirect: \"the shop is over there\".\nMOTION: The paper plane flies the path to Amazon's card (ease-out, no spin); the card alone, no bar.\nSOUND / WINK: A paper flutter.\nNOTE: A1, kept: it reads more simply than the thread here, and varies the layout.",
+      "w": 1180,
+      "x": 14000,
+      "y": 3300
+    },
+    "w50v3-Receipt-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 13 · mist\nONE IDEA: A tag earns a website a cut.\nMOTION: The receipt prints line by line; the tag line highlights; it keeps printing a little too long (the wink).\nSOUND / WINK: WINK: the printer runs on, then stops.\nNOTE: Shared-element morph from the swing tag into the receipt's tag line.",
+      "w": 1180,
+      "x": 6000,
+      "y": 5480
+    },
+    "w50v3-Relentless-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 7 · paper\nONE IDEA: He registered relentless.com.\nMOTION: Cadabra strikes through; \"Relentless\" writes in; the registration card slides in from the right.\nSOUND / WINK: A pen stroke.\nNOTE: Sep 25, 1994 (RDAP).",
+      "w": 1180,
+      "x": 8000,
+      "y": 3300
+    },
+    "w50v3-SeriesTitle-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 4 · charcoal\nONE IDEA: A series: one case open, three face down.\nMOTION: Title in; the cards slide onto the shelf one by one; slow push.\nSOUND / WINK: Three soft taps.\nNOTE: Open loop for the series.",
+      "w": 1180,
+      "x": 6000,
+      "y": 1120
+    },
+    "w50v3-SignOff-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 31-32 + 20 s hold · charcoal\nONE IDEA: Where Does It Go? Which domain next?\nMOTION: Title holds; ask fades up; right half clear for end-screen elements.\nSOUND / WINK: The bed resolves.\nNOTE: RedirHub logo file (white on charcoal) checked in the render; disclaimer.",
+      "w": 1180,
+      "x": 6000,
+      "y": 12020
+    },
+    "w50v3-Since-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 3 (rest) · warm\nONE IDEA: Someone has held this name since 1994.\nMOTION: The record card rises; rows fill top to bottom (250 ms each); \"Since 1994.\" lands on \"since\".\nSOUND / WINK: A paper slide.\nNOTE: Never says the redirect is from 1994 (registration only, RDAP).",
+      "w": 1180,
+      "x": 4000,
+      "y": 1120
+    },
+    "w50v3-Stamps-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 19 \"…country ending\" · mist\nONE IDEA: .cm is Cameroon's country ending.\nMOTION: The stamp sheet slides in; the .cm stamp is postmarked exactly on \"Cameroon\" (the wink).\nSOUND / WINK: WINK: the postmark thunk on the word.\nNOTE: Our own stamp designs; no real postal marks or emblems.",
+      "w": 1180,
+      "x": 6000,
+      "y": 7660
+    },
+    "w50v3-SwingTag-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 12 · warm\nONE IDEA: There's a tag at the end of the address.\nMOTION: The string drops from the address; the tag swings in, spins once, settles (the wink).\nSOUND / WINK: WINK: one spin, then still.\nNOTE: Tag exactly as in the landing address: awake.com-20. Orange once.",
+      "w": 1180,
+      "x": 4000,
+      "y": 5480
+    },
+    "w50v3-Targeted-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 21 · charcoal\nONE IDEA: Amazon is among the top three targeted.\nMOTION: Three bars grow in turn (400 ms each); Amazon's last, orange.\nSOUND / WINK: None.\nNOTE: Zscaler 2024: \"top three targeted\".",
+      "w": 1180,
+      "x": 12000,
+      "y": 7660
+    },
+    "w50v3-Taxi-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 24 · mist\nONE IDEA: Where does a typed name take people?\nMOTION: The cab drives the route; at the junction the route bends the wrong way; \"Recalculating…\" pops (the wink).\nSOUND / WINK: WINK: \"Recalculating…\".\nNOTE: A box opens into the trip (morph).",
+      "w": 1180,
+      "x": 2000,
+      "y": 9840
+    },
+    "w50v3-ThenNow-note": {
+      "maxH": 700,
+      "page": "w50v3",
+      "size": 24,
+      "text": "Beat 8-9 · warm\nONE IDEA: Same address, 1994 and 2026.\nMOTION: The 1994 photo drops in; the 2026 photo follows and develops slowly from grey (the wink).\nSOUND / WINK: WINK: the 2026 photo takes its time developing.\nNOTE: \"registered\", never \"redirecting since\".",
+      "w": 1180,
+      "x": 12000,
+      "y": 3300
+    },
+    "w50v3about": {
+      "fill": "teal",
+      "maxH": 1600,
+      "page": "w50v3",
+      "size": 40,
+      "text": "W50 v3 · pass 3 (Leo's picks, Dec 8). Inter only; light and charcoal rooms lead, navy only for traces, paper only for 1994; 1-3 words a frame; one soft-3D object language built from scratch (no Magnific files).\n\nLeo's picks: D1 name tag, D3 dictionary, F2 then and now (and the callback), C1 swing tag, C2 receipt, H1 funnel, A2 stamp, E5 mystery boxes, B3 taxi; E6 the late red X; A1 the paper plane at beat 9.\n\nThe bar→Amazon-card layout appears 3 times: Hook, Flip, Funnel.\n\nVoice and rough cut: blocked on the paid ElevenLabs account (see the report).",
+      "w": 1000,
+      "x": 18200,
+      "y": 0
+    },
+    "w50v3rowA": {
+      "kind": "title1",
+      "maxW": 7920,
+      "page": "w50v3",
+      "text": "Cold open (beats 1-4) · the bar→card layout 1 of 3",
+      "w": 240,
+      "x": 0,
+      "y": -260
+    },
+    "w50v3rowB": {
+      "kind": "title1",
+      "maxW": 17920,
+      "page": "w50v3",
+      "text": "Chapter 1 · The name that almost was (beats 5-10) · D1 name tag, D3 dictionary, F2 then and now, A1 paper plane",
+      "w": 240,
+      "x": 0,
+      "y": 1920
+    },
+    "w50v3rowC": {
+      "kind": "title1",
+      "maxW": 17920,
+      "page": "w50v3",
+      "text": "Chapter 2 · The other names (beats 11-16) · C1 swing tag, C2 receipt · the twist · layout 2 of 3",
+      "w": 240,
+      "x": 0,
+      "y": 4100
+    },
+    "w50v3rowD": {
+      "kind": "title1",
+      "maxW": 15920,
+      "page": "w50v3",
+      "text": "Chapter 3 · What Amazon holds on to (beats 17-22) · H1 funnel (layout 3 of 3), A2 stamp",
+      "w": 240,
+      "x": 0,
+      "y": 6280
+    },
+    "w50v3rowE": {
+      "kind": "title1",
+      "maxW": 9920,
+      "page": "w50v3",
+      "text": "Your names (beats 23-27, 35 s or less) · E5 mystery boxes, B3 taxi · RedirHub only in beat 27",
+      "w": 240,
+      "x": 0,
+      "y": 8460
+    },
+    "w50v3rowF": {
+      "kind": "title1",
+      "maxW": 7920,
+      "page": "w50v3",
+      "text": "Epilogue and sign-off (beats 28-32, then the 20 s hold) · E6 late buzzer, F2 callback",
+      "w": 240,
+      "x": 0,
+      "y": 10640
     }
   },
   "order": [
@@ -3397,7 +4124,46 @@
     "w50v2-StillAddress.dc.html",
     "w50v2-SignOff.dc.html",
     "w50v2-System.dc.html",
-    "w50v2-Sound.dc.html"
+    "w50v2-Sound.dc.html",
+    "w50v3-Hook.dc.html",
+    "w50v3-Glitch.dc.html",
+    "w50v3-Since.dc.html",
+    "w50v3-SeriesTitle.dc.html",
+    "w50v3-Ch1.dc.html",
+    "w50v3-Cadabra.dc.html",
+    "w50v3-Cadaver.dc.html",
+    "w50v3-Dictionary.dc.html",
+    "w50v3-Relentless.dc.html",
+    "w50v3-Chose.dc.html",
+    "w50v3-ThenNow.dc.html",
+    "w50v3-Plane.dc.html",
+    "w50v3-FaceDown.dc.html",
+    "w50v3-Ch2.dc.html",
+    "w50v3-Flip.dc.html",
+    "w50v3-SwingTag.dc.html",
+    "w50v3-Receipt.dc.html",
+    "w50v3-Collecting.dc.html",
+    "w50v3-Holder.dc.html",
+    "w50v3-OwnDoor.dc.html",
+    "w50v3-Bookmall.dc.html",
+    "w50v3-PickUp.dc.html",
+    "w50v3-Ch3.dc.html",
+    "w50v3-Funnel.dc.html",
+    "w50v3-MissingO.dc.html",
+    "w50v3-Stamps.dc.html",
+    "w50v3-Map.dc.html",
+    "w50v3-Clipping.dc.html",
+    "w50v3-Targeted.dc.html",
+    "w50v3-Locks.dc.html",
+    "w50v3-Boxes.dc.html",
+    "w50v3-Taxi.dc.html",
+    "w50v3-Home301.dc.html",
+    "w50v3-Checker.dc.html",
+    "w50v3-Dashboard.dc.html",
+    "w50v3-Epilogue.dc.html",
+    "w50v3-ExtraE.dc.html",
+    "w50v3-Callback.dc.html",
+    "w50v3-SignOff.dc.html"
   ],
   "pages": [
     {
@@ -3427,6 +4193,10 @@
     {
       "id": "w50v2",
       "name": "W50 v2 · relentless.com"
+    },
+    {
+      "id": "w50v3",
+      "name": "W50 v3"
     }
   ],
   "title": "RedirHub YouTube Style Frames",

@@ -30,3 +30,13 @@ on Dec 4 for the 1994 props only).
 
 3dicons, GIPHY, Thiings, Canva elements, flat LottieFiles animations, photography. The two Fluent files downloaded and
 looked at but not used (newspaper, desert) were deleted.
+
+## Pass 3 (2026-12-08)
+
+| File | What | Source | Licence | Credit? |
+|---|---|---|---|---|
+| `style-canvas/project/w50v3-assets/redirhub-logo-color.svg` | RedirHub's horizontal lockup, colour | Our own brand kit: the paths of `src/remotion/brand/Logo.tsx` (`RedirHubLogo`, `color`), copied verbatim | Ours | No |
+| All pass-3 objects (name tag, dictionary, instant photos, swing tag, receipt, funnel, stamps, boxes, taxi, red X button, paper plane) | Built from scratch in `style-canvas/w50v3_base.py` (CSS and SVG) | Ours | Ours | No |
+
+Not used: the Magnific reference images Leo circled (licence for commercial use unresolved; Leo prefers no credit
+line). They were shape references only; nothing was downloaded.

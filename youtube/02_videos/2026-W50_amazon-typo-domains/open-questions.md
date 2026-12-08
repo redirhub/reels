@@ -1,4 +1,46 @@
-# W50 open questions · Where Does It Go? #1 · relentless.com (key-frame pass 2, 2026-12-04)
+# W50 open questions · pass 3 (2026-12-08)
+
+## V · Voice: BLOCKED **[Leo]**
+
+- **V-1 · The ElevenLabs connector in this session is a free-tier workspace, and ElevenLabs has disabled it**
+  ("Unusual activity has been detected on your account, so Free Tier access has been disabled… Please upgrade to a
+  paid subscription"). Free-tier voice isn't licensed for commercial use (Leo's mistake list #7), so the 16 takes it
+  made (passages 1-5) are scratch only: kept on this machine for reference, not committed, not used.
+  **To unblock:** add the paid account's API key as a Network secret for `api.elevenlabs.io` (header `xi-api-key`) in
+  the environment's settings, or reconnect the ElevenLabs connector to the paid workspace. The direct API is better:
+  it takes W46's exact settings (stability 0.5, similarity 0.75, seed 42) and previous/next-text stitching between
+  passages; the connector takes only the voice and model.
+- **V-2 · The narrator's name.** W46's voice ID `GkP5h0UAcZQ2i4aDPipF` is listed in ElevenLabs as "Karen – Dynamic,
+  Smooth and Clear"; W46's notes call her "Sarah". Same ID, same narrator. Leo to confirm it's the voice he approved.
+- **V-3 · Pace.** The scratch takes ran at ~165 words a minute (the brief: ~140). v4 has no speed setting; pace comes
+  from [slowly] / [pause] tags and room-tone pauses between beats (never time-stretch). Decide on the first paid take.
+- **V-4 · Pitch check works.** Two of three scratch takes of passage 1 passed the F0 check against W46 (14.1 and 14.6
+  semitone spread vs W46's 13.6); one was flatter (10.0) and would be rejected (`voiceover/analyze_takes.py`).
+
+## M · Music (pass 3) **[Leo]**
+
+Pixabay blocks automated access from this session, so I couldn't download or audition. Three candidates whose pages
+showed **no Content ID notice** in search results (confirm on the page before downloading; save the licence
+certificate; not "Soft" by prettyjohn1):
+
+1. Universfield, "Documentary Piano Atmosphere" (2:05): https://pixabay.com/music/modern-classical-documentary-piano-atmosphere-283741/ (warm piano + pads; Universfield's one-shots are already in our library)
+2. DesiFreeMusic, "Informative Documentary Score with Gentle Piano Ambience" (1:40): https://pixabay.com/music/modern-classical-informative-documentary-score-with-gentle-piano-ambience-390515/
+3. AberrantRealities, "Classy & Curious" (2:09): https://pixabay.com/music/happy-childrens-tunes-classy-amp-curious-246078/ (curious pizzicato; lighter, more playful)
+
+Most "documentary" tracks on Pixabay are Content ID registered (penguinmusic, BoDleasons, Ashot_Danielyan, leberch,
+STAROSTIN, PaulYudin, Musictown, The_Mountain): avoided. Leo downloads his pick (or drops it in
+`youtube/01_library/audio/music/` with its certificate) and I fit it.
+
+## Still open from earlier passes
+
+- **A · Kris:** Amazon's reversed logo file (A-1). Still pending.
+- **X-1 / X-2:** opens on a mystery; ends on the "Where Does It Go?" card. Leo approved the structure; listed for the record.
+- **Chapter titles** ("The name that almost was", "What Amazon holds on to") run past the 1-3 word rule; Leo said to
+  keep them.
+
+---
+
+# Pass 2 (2026-12-04)
 
 Sources: Leo's Notion pack (rule.md v0.3, the W50 guide, the fact sheet, the Dec 2 audit, "Next-video direction",
 the series brief, the script and the pass-2 prompt), and my own traces and registry lookups (re-run Dec 4;

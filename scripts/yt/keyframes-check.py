@@ -19,7 +19,8 @@ allows those colours only inside [data-shop] or [data-logo]. A board that is not
 reference sheet) skips the safe-area and ink checks; fonts, colours and amber still apply. NO_TILT=1 flags any element
 that is rotated, skewed or put in perspective (Leo, W44: nothing on screen is tilted). CLUE_HEX=<hex> replaces amber
 as the once-a-frame clue colour (W50 v2: Amazon orange). NO_DOTS=1 flags dotted or dashed borders and stroke-dasharray
-lines (Leo, W50: no dotted lines).
+lines (Leo, W50: no dotted lines). FILM_FONT=<family> makes one family the film's only face (W50 v3: Inter):
+every text, domains included, must be set in it, and the Inter-only-in-UI rule is off.
 
 Each frame is written with literal markup (no {{holes}}), so it renders in plain Chromium once the
 canvas runtime line is dropped and the brand fonts are loaded from public/fonts. The audit runs in
@@ -47,6 +48,7 @@ HAND_FONT_FILE = os.environ.get('HAND_FONT_FILE', '')
 EXTRA_HEX = os.environ.get('EXTRA_HEX', '').split()
 NO_TILT = os.environ.get('NO_TILT', '') == '1'
 NO_DOTS = os.environ.get('NO_DOTS', '') == '1'
+FILM_FONT = os.environ.get('FILM_FONT', '')
 CLUE = os.environ.get('CLUE_HEX', 'E59426')
 CLUE_RGB = 'rgb(%d, %d, %d)' % tuple(int(CLUE[i:i + 2], 16) for i in (0, 2, 4))
 os.makedirs(WORK, exist_ok=True); os.makedirs(STILLS, exist_ok=True)
@@ -68,7 +70,8 @@ window.addEventListener('load', () => setTimeout(() => {
   const root = document.querySelector('x-dc > div');
   const R = root.getBoundingClientRect();
   const out = { texts: [], viol: [], colors: {}, amber: [] };
-  const ok = ['Plus Jakarta Sans', 'JetBrains Mono', 'Inter'];
+  const FILMF = '__FILM__';
+  const ok = FILMF ? [FILMF] : ['Plus Jakarta Sans', 'JetBrains Mono', 'Inter'];
   const PROP = '__PROP__', SHOP = __SHOP__, HAND = '__HAND__';
   const film = Math.round(R.width) === 1920 && Math.round(R.height) === 1080;
   out.film = film;
@@ -87,8 +90,8 @@ window.addEventListener('load', () => setTimeout(() => {
     const logo = !!el.closest('[data-logo]');
     const hand = !!el.closest('[data-hand]');
     if (!ok.includes(fam) && !(PROP && fam === PROP && logo) && !(HAND && fam === HAND && hand)) out.viol.push(`font ${fam}${fam === PROP ? ' outside a logo' : fam === HAND ? ' outside a hand-lettered prop' : ''}: ${t}`);
-    if (fam === 'Inter' && !ui) out.viol.push(`Inter outside product UI: ${t}`);
-    if (!ui && /([a-z0-9-]+\.)+(com|net|co)\b|https?:\/\//.test(t) && fam !== 'JetBrains Mono') out.viol.push(`domain/URL not mono: ${t}`);
+    if (!FILMF && fam === 'Inter' && !ui) out.viol.push(`Inter outside product UI: ${t}`);
+    if (!ui && /([a-z0-9-]+\.)+(com|net|co)\b|https?:\/\//.test(t) && fam !== (FILMF || 'JetBrains Mono')) out.viol.push(`domain/URL not in ${FILMF || 'mono'}: ${t}`);
     const deco = !!el.closest('[data-bg]');
     if (film && !deco && box.b > 950) out.viol.push(`text below y=950 (b=${box.b}): ${t}`);
     if (film && !deco && (box.x < 120 || box.r > 1800)) out.viol.push(`text outside the 120px gutters (x ${box.x}-${box.r}): ${t}`);
@@ -151,7 +154,7 @@ def page(src, bg_only=False):
     # images in a frame (a brand's logo file) are relative to the project folder, not to the temp copy
     s = s.replace('<head>', f'<head><base href="file://{os.path.abspath(PROJ)}/"><style>' + FACES + '</style>', 1)
     shop = '[' + ', '.join("'rgb(%d, %d, %d)'" % tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) for h in SHOP_HEX) + ']'
-    s = s.replace('</body>', AUDIT.replace('__PROP__', PROP_FONT).replace('__HAND__', HAND_FONT).replace('__SHOP__', shop).replace('__NOTILT__', 'true' if NO_TILT else 'false').replace('__CLUE__', CLUE_RGB).replace('__NODOTS__', 'true' if NO_DOTS else 'false') + '</body>')
+    s = s.replace('</body>', AUDIT.replace('__PROP__', PROP_FONT).replace('__HAND__', HAND_FONT).replace('__SHOP__', shop).replace('__NOTILT__', 'true' if NO_TILT else 'false').replace('__CLUE__', CLUE_RGB).replace('__NODOTS__', 'true' if NO_DOTS else 'false').replace('__FILM__', FILM_FONT) + '</body>')
     return s
 
 def chrome(args, size=(1920, 1080)):

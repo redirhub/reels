@@ -911,3 +911,67 @@ from `w50v2_base.py`; notes from `style-canvas/frame_notes_v2.py`; the map from 
 
 - **Note:** Cues only on story beats, ≤ 6 per 30 s; the casual beats each get one restrained sound (line hiss, dry wind, crickets). No whooshes.
 
+
+---
+
+# Pass 3 · W50 v3 (Leo's picks, 2026-12-08) · canvas page "W50 v3"
+
+Inter only; light and charcoal rooms lead; navy only for traces; paper only for 1994; 1-3 words a frame; one soft-3D
+object language built from scratch. Times come from the recorded voice (blocked: open-questions.md V-1).
+
+### Cold open (beats 1-4) · the bar→card layout 1 of 3
+
+- **`w50v3-Hook`** · beat 1-2 · navy · Type relentless.com and you land on Amazon. · *Motion:* The domain types itself; on "Press enter" the thread draws (ease-out, 500 ms); Amazon's card rises 12 px and settles; 3 % push-in throughout. · *Sound/wink:* Key taps; one soft ping on arrival. · *Note:* Echoes the thumbnail.
+- **`w50v3-Glitch`** · beat 3 (first) · charcoal · It looks broken for a moment. It isn't. · *Motion:* Three frames of tear (60 fps), then the words land, still. · *Sound/wink:* 3 frames of static, then dead air. · *Note:* The only tear in the film.
+- **`w50v3-Since`** · beat 3 (rest) · warm · Someone has held this name since 1994. · *Motion:* The record card rises; rows fill top to bottom (250 ms each); "Since 1994." lands on "since". · *Sound/wink:* A paper slide. · *Note:* Never says the redirect is from 1994 (registration only, RDAP).
+- **`w50v3-SeriesTitle`** · beat 4 · charcoal · A series: one case open, three face down. · *Motion:* Title in; the cards slide onto the shelf one by one; slow push. · *Sound/wink:* Three soft taps. · *Note:* Open loop for the series.
+
+### Chapter 1 · The name that almost was (beats 5-10) · D1 name tag, D3 dictionary, F2 then and now, A1 paper plane
+
+- **`w50v3-Ch1`** · beat card · charcoal · Chapter 1. · *Motion:* Thread ties at the knot; title fades up 12 px. · *Sound/wink:* Bed only, 1.2 s. · *Note:* Faint name tag behind.
+- **`w50v3-Cadabra`** · beat 5 · paper · 1994: the company was "Cadabra". · *Motion:* The name tag is pressed onto the 1994 computer (scale 0.98→1, 300 ms); the name writes in. · *Sound/wink:* A sticker press. · *Note:* Storyset computer, no people.
+- **`w50v3-Cadaver`** · beat 6 · paper · Over the phone, it sounds like "cadaver". · *Motion:* On "cadaver" the scribble draws over the name, fast and messy (the wink). · *Sound/wink:* WINK: the scribble gets aggressive; a pen scratch timed to it. · *Note:* Coffin dropped (Leo): the tag carries the joke.
+- **`w50v3-Dictionary`** · beat 7 (2-3 s insert) · paper · Relentless: "not stopping". · *Motion:* Push in on the entry; the Sand highlight wipes left to right. · *Sound/wink:* WINK (sound only): the highlighter squeaks. · *Note:* Book recoloured: Sage cover, no purple.
+- **`w50v3-Relentless`** · beat 7 · paper · He registered relentless.com. · *Motion:* Cadabra strikes through; "Relentless" writes in; the registration card slides in from the right. · *Sound/wink:* A pen stroke. · *Note:* Sep 25, 1994 (RDAP).
+- **`w50v3-Chose`** · beat 8 · paper · He chose Amazon instead. · *Motion:* Relentless strikes through; "Amazon" writes in. · *Sound/wink:* A pen stroke.
+- **`w50v3-ThenNow`** · beat 8-9 · warm · Same address, 1994 and 2026. · *Motion:* The 1994 photo drops in; the 2026 photo follows and develops slowly from grey (the wink). · *Sound/wink:* WINK: the 2026 photo takes its time developing. · *Note:* "registered", never "redirecting since".
+- **`w50v3-Plane`** · beat 9 · warm · A redirect: "the shop is over there". · *Motion:* The paper plane flies the path to Amazon's card (ease-out, no spin); the card alone, no bar. · *Sound/wink:* A paper flutter. · *Note:* A1, kept: it reads more simply than the thread here, and varies the layout.
+- **`w50v3-FaceDown`** · beat 10 · charcoal · He kept more names. · *Motion:* Two face-down cards slide in; the magnifier drifts over the second. · *Sound/wink:* None. · *Note:* Open loop; closes at Flip.
+
+### Chapter 2 · The other names (beats 11-16) · C1 swing tag, C2 receipt · the twist · layout 2 of 3
+
+- **`w50v3-Ch2`** · beat card · charcoal · Chapter 2. · *Motion:* As every chapter card. · *Sound/wink:* Bed only. · *Note:* Faint swing tag behind.
+- **`w50v3-Flip`** · beat 11 · navy · awake.com and browse.com land on Amazon too. · *Motion:* The two bars type in; two threads draw to the card. · *Sound/wink:* Two pings. · *Note:* Layout 2 of 3.
+- **`w50v3-SwingTag`** · beat 12 · warm · There's a tag at the end of the address. · *Motion:* The string drops from the address; the tag swings in, spins once, settles (the wink). · *Sound/wink:* WINK: one spin, then still. · *Note:* Tag exactly as in the landing address: awake.com-20. Orange once.
+- **`w50v3-Receipt`** · beat 13 · mist · A tag earns a website a cut. · *Motion:* The receipt prints line by line; the tag line highlights; it keeps printing a little too long (the wink). · *Sound/wink:* WINK: the printer runs on, then stops. · *Note:* Shared-element morph from the swing tag into the receipt's tag line.
+- **`w50v3-Collecting`** · beat 14 "So who's collecting?" · charcoal · So who is collecting? · *Motion:* The tag swings beside an empty "PAID TO" card; "Who?" lands. · *Sound/wink:* None. · *Note:* Set-up of the twist.
+- **`w50v3-Holder`** · beat 14 "We looked up… Amazon." · warm · The holder is Amazon. · *Motion:* The record card fills; on "Amazon" the thread draws from HELD BY to Amazon's card. · *Sound/wink:* One card flip. · *Note:* RDAP Dec 8: awake.com held by Amazon Technologies, Inc.
+- **`w50v3-OwnDoor`** · beat 14 "…on Amazon's own door" · charcoal · The tag hangs on Amazon's own door. · *Motion:* The tag swings from Amazon's card; "Why?" fades up on "we couldn't find out". · *Sound/wink:* A soft tick of the tag. · *Note:* No guess why.
+- **`w50v3-Bookmall`** · beat 15 · charcoal · bookmall.com goes nowhere. · *Motion:* The thread draws, stops on a red dot; the error card; the cactus pops up a beat later. · *Sound/wink:* A dry breeze, 1 s.
+- **`w50v3-PickUp`** · beat 16 · mist · A name let go can be picked up. · *Motion:* The tag lifts off the floor (rise 12 px), its shadow stays. · *Sound/wink:* None. · *Note:* Generic, not Amazon's names.
+
+### Chapter 3 · What Amazon holds on to (beats 17-22) · H1 funnel (layout 3 of 3), A2 stamp
+
+- **`w50v3-Ch3`** · beat card · charcoal · Chapter 3. · *Motion:* As every chapter card. · *Sound/wink:* Bed only. · *Note:* Faint funnel behind.
+- **`w50v3-Funnel`** · beat 17-18 · warm · Every typo of Amazon lands home. · *Motion:* The typos drop into the funnel one by one; one bounces off the rim and tries again (the wink); one clean address comes out and threads to Amazon. · *Sound/wink:* WINK: the bounce. · *Note:* Layout 3 of 3.
+- **`w50v3-MissingO`** · beat 19 (first) · charcoal · amazon.cm is .com with the o left out. · *Motion:* The gap is visible before it's spoken; the o floats out, orange. · *Sound/wink:* None. · *Note:* Orange once.
+- **`w50v3-Stamps`** · beat 19 "…country ending" · mist · .cm is Cameroon's country ending. · *Motion:* The stamp sheet slides in; the .cm stamp is postmarked exactly on "Cameroon" (the wink). · *Sound/wink:* WINK: the postmark thunk on the word. · *Note:* Our own stamp designs; no real postal marks or emblems.
+- **`w50v3-Map`** · beat 19 (end) · navy · Cameroon, on the map. · *Motion:* Match cut from the stamp into the map; the border draws; Douala and Yaoundé pop on. · *Sound/wink:* None. · *Note:* Natural Earth (public domain).
+- **`w50v3-Clipping`** · beat 20 · warm · 2018: 1,000+ lookalike .cm domains. · *Motion:* The clipping slides up; the Illustration warning tucks in behind. · *Sound/wink:* One low tone. · *Note:* Krebs 2018: one researcher; "malware alerts".
+- **`w50v3-Targeted`** · beat 21 · charcoal · Amazon is among the top three targeted. · *Motion:* Three bars grow in turn (400 ms each); Amazon's last, orange. · *Sound/wink:* None. · *Note:* Zscaler 2024: "top three targeted".
+- **`w50v3-Locks`** · beat 22 · mist · So Amazon locks those names. · *Motion:* Four kept cards pin in; the padlock drops and clicks. · *Sound/wink:* One lock click. · *Note:* amazon.cm only "lands home" (holder not public).
+
+### Your names (beats 23-27, 35 s or less) · E5 mystery boxes, B3 taxi · RedirHub only in beat 27
+
+- **`w50v3-Boxes`** · beat 23 · warm · You have names like these. · *Motion:* Four boxes slide in, one per phrase; one opens a crack: only a cobweb (the wink). · *Sound/wink:* WINK: the cobweb box. · *Note:* Beats 23-27: 35 s or less.
+- **`w50v3-Taxi`** · beat 24 · mist · Where does a typed name take people? · *Motion:* The cab drives the route; at the junction the route bends the wrong way; "Recalculating…" pops (the wink). · *Sound/wink:* WINK: "Recalculating…". · *Note:* A box opens into the trip (morph).
+- **`w50v3-Home301`** · beat 25 · warm · Point each one home with a 301. · *Motion:* Four threads draw into "your site"; the 301 chip lands; the padlock settles. · *Sound/wink:* One ping. · *Note:* Amazon's own chain shows its real 302 (Checker).
+- **`w50v3-Checker`** · beat 26 · mist · Check any domain yourself. · *Motion:* The checker card rises; relentless.com types; the three hops fill. · *Sound/wink:* Taps. · *Note:* The real tool, unbranded on screen.
+- **`w50v3-Dashboard`** · beat 27 · white · RedirHub shows which names people still type. · *Motion:* The analytics card rises; bars grow. · *Sound/wink:* None. · *Note:* RedirHub's only appearance before the sign-off; colour logo file in the header.
+
+### Epilogue and sign-off (beats 28-32, then the 20 s hold) · E6 late buzzer, F2 callback
+
+- **`w50v3-Epilogue`** · beat card · charcoal · Epilogue. · *Motion:* As every chapter card. · *Sound/wink:* Bed only.
+- **`w50v3-ExtraE`** · beat 28-29 · charcoal · relenteless.com doesn't exist. · *Motion:* The extra e types (orange); Enter; nothing; one beat of silence; then the red X presses itself, late (the wink). · *Sound/wink:* WINK: the buzzer, one beat late. · *Note:* Orange once.
+- **`w50v3-Callback`** · beat 30 · warm · Never the name. Still the address. · *Motion:* The two photos from beat 8 return and settle side by side. · *Sound/wink:* None. · *Note:* F2 callback.
+- **`w50v3-SignOff`** · beat 31-32 + 20 s hold · charcoal · Where Does It Go? Which domain next? · *Motion:* Title holds; ask fades up; right half clear for end-screen elements. · *Sound/wink:* The bed resolves. · *Note:* RedirHub logo file (white on charcoal) checked in the render; disclaimer.

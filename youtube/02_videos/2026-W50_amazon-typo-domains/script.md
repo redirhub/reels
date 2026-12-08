@@ -1,7 +1,7 @@
 # W50 · Where Does It Go? #1 · "Type relentless.com and You Land on Amazon. Why?"
 
-Script **v2.1, 2026-12-03** (Leo), saved exactly as given. The spine, not scripture: every change the frames
-propose is in `script-deltas.md`. Words in [brackets] are ElevenLabs v3 delivery tags (performed, not spoken);
+Script **v2.2, 2026-12-08**: v2.1 (Leo, 2026-12-03) with Leo's pass-3 lines (beats 3, 14, 16, 27) and the fact fixes
+from the key-frame passes; every change is logged in `script-deltas.md` (pass 3), and v2.1 is kept there word for word. Words in [brackets] are ElevenLabs v4 delivery tags (performed, not spoken);
 "…" marks a breath; [pause] marks a held beat of about 0.8 s. Narrator: a warm, curious documentary voice at
 about 140 words a minute.
 
@@ -11,7 +11,7 @@ about 140 words a minute.
 
 **2.** [quietly amused] You're on Amazon.
 
-**3.** [matter-of-fact] Not a glitch. Not a hack. Somebody set that up on purpose… and kept it running for decades.
+**3.** [matter-of-fact] Not a glitch. Not a hack. Somebody set that up on purpose… and hasn't let this name go since 1994.
 
 **4.** [warm, curious] We follow domains for a living. So we followed this one… and it led somewhere stranger than we expected.
 
@@ -25,11 +25,11 @@ about 140 words a minute.
 
 **8.** [thoughtful] He chose Amazon instead. But he never let the other name go.
 
-**9.** [warm] Thirty years later, relentless dot com still points to Amazon, through a redirect… a note on the door that says, "the shop is over there."
+**9.** [warm] More than thirty years later, relentless dot com still points to Amazon, through a redirect… a note on the door that says, "the shop is over there."
 
 **10.** [intrigued, lowering voice] And relentless wasn't the only name he kept.
 
-## C · The names that got away
+## C · The other names
 
 **11.** [curious] Awake dot com. Browse dot com. Two more early names… and they land on Amazon too.
 
@@ -37,11 +37,11 @@ about 140 words a minute.
 
 **13.** [matter-of-fact] That's an Amazon affiliate tag. It's the code a website uses to earn a commission on what you buy.
 
-**14.** [dry, knowing] Amazon doesn't need to pay itself a commission… [pause] So it looks like these two names now earn money for someone else, every time someone shops through them.
+**14.** [dry, knowing] So who's collecting? [pause] We looked up who holds awake dot com… [beat] Amazon. [lightly] The tag is on Amazon's own door. Why it's there… we couldn't find out.
 
 **15.** [softly] And a third early name, bookmall dot com, now goes nowhere. It ends on an error page.
 
-**16.** [quiet, reflective] That's the part nobody thinks about. A domain you let go doesn't stop working… [pause] It starts working for someone else.
+**16.** [quiet, reflective] That's the part nobody thinks about. A name you let go doesn't just disappear… [pause] someone else can pick it up.
 
 ## D · What Amazon holds on to
 
@@ -51,23 +51,23 @@ about 140 words a minute.
 
 **19.** [intrigued, slow] And one more. Amazon dot C-M. [pause] That's not a typo of Amazon. It's a typo of dot com, with the O left out… Dot C-M is the country ending for Cameroon.
 
-**20.** [serious, low] In 2018, researchers found more than a thousand dot C-M domains, waiting for exactly that slip. People heading for Walmart, Chase or Costco… got fake virus warnings instead.
+**20.** [serious, low] In 2018, a security researcher found more than a thousand dot C-M domains, waiting for exactly that slip. People heading for Walmart, Chase or Costco… were bombarded with malware alerts instead.
 
-**21.** [matter-of-fact] And in a 2024 study of lookalike domains, Amazon was the third most impersonated brand.
+**21.** [matter-of-fact] And in a 2024 study of lookalike domains, Amazon was among the top three targeted brands.
 
 **22.** [thoughtful] So Amazon locks those doors… before someone else can hang a fake sign on them.
 
 ## E · Your names
 
-**23.** [warm, turning to the viewer] You're not Amazon. But you probably have names like these. An old brand name. A product you retired. The domain from before the rebrand. The typos of your name.
+**23.** [warm, turning to the viewer] You're not Amazon. But you have names like these. An old brand. A retired product. Your typos.
 
-**24.** [thoughtful] Each one gets typed, by someone, at some point. [pause] The question is where it takes them.
+**24.** [thoughtful] Someone types each one, someday. [pause] Where does it take them?
 
-**25.** [friendly, clear] Keep each one pointing home, with a permanent redirect, a 301… and the padlock showing.
+**25.** [friendly, clear] Point each one home, with a permanent redirect… a 301.
 
-**26.** [reassuring] If your registrar's forwarding already does that, you're set. You can check any domain in our free Redirect Checker, the same one we used for this video.
+**26.** [reassuring] If your registrar's forwarding does that, you're set. Check any domain in our free Redirect Checker.
 
-**27.** [warm, confident] And if you hold dozens of names like Amazon does, RedirHub points them all home, keeps the padlock on each one, and shows you which ones people actually type.
+**27.** [warm, confident] And if you hold dozens of names, RedirHub points them all home, padlock on… and shows you which ones people still type.
 
 ## F · Close
 
