@@ -1,21 +1,14 @@
 # W50 open questions · pass 3 (2026-12-08)
 
-## V · Voice: BLOCKED **[Leo]**
+## V · Voice (Dec 9): unblocked on the paid account **[Leo]**
 
-- **V-1 · The ElevenLabs connector in this session is a free-tier workspace, and ElevenLabs has disabled it**
-  ("Unusual activity has been detected on your account, so Free Tier access has been disabled… Please upgrade to a
-  paid subscription"). Free-tier voice isn't licensed for commercial use (Leo's mistake list #7), so the 16 takes it
-  made (passages 1-5) are scratch only: kept on this machine for reference, not committed, not used.
-  **To unblock:** add the paid account's API key as a Network secret for `api.elevenlabs.io` (header `xi-api-key`) in
-  the environment's settings, or reconnect the ElevenLabs connector to the paid workspace. The direct API is better:
-  it takes W46's exact settings (stability 0.5, similarity 0.75, seed 42) and previous/next-text stitching between
-  passages; the connector takes only the voice and model.
-- **V-2 · The narrator's name.** W46's voice ID `GkP5h0UAcZQ2i4aDPipF` is listed in ElevenLabs as "Karen – Dynamic,
-  Smooth and Clear"; W46's notes call her "Sarah". Same ID, same narrator. Leo to confirm it's the voice he approved.
-- **V-3 · Pace.** The scratch takes ran at ~165 words a minute (the brief: ~140). v4 has no speed setting; pace comes
-  from [slowly] / [pause] tags and room-tone pauses between beats (never time-stretch). Decide on the first paid take.
-- **V-4 · Pitch check works.** Two of three scratch takes of passage 1 passed the F0 check against W46 (14.1 and 14.6
-  semitone spread vs W46's 13.6); one was flatter (10.0) and would be rejected (`voiceover/analyze_takes.py`).
+- **V-1 · Done.** Kris's paid-account key; every take regenerated there (production-notes.md, "Voice (Dec 9)").
+- **V-2 · Narrator.** On the paid account the ID is listed as "Sarah", matching W46. Same narrator.
+- **V-3 · Pace: Leo to decide.** She reads at ~150-170 wpm; tags don't slow her and we never stretch. The rough cut is
+  **4:06** (with the 20 s end screen), not 4:35-4:45. Options: accept her pace; add more room between passages
+  (each +0.3 s ≈ +3 s total); or write more script.
+- **V-4 · Beats 17-19 (p06) measure flat** in all three takes. Listen at 1:53-2:18; I can re-take that passage.
+- **V-5 · Hero takes:** all takes are in `voiceover/takes/` (p01 = beats 1-4, p02 = 5-7, p05 = 14-16, p10 = 28-30).
 
 ## M · Music (pass 3) **[Leo]**
 

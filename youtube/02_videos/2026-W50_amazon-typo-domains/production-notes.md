@@ -2,11 +2,12 @@
 
 ## Voice (pass 3)
 
-- **Narrator:** W46's voice, ElevenLabs `GkP5h0UAcZQ2i4aDPipF` (listed as "Karen – Dynamic, Smooth and Clear"; W46's
-  notes call her Sarah), model `eleven_v4`, stability 0.5, similarity 0.75, seed 42, mp3 44.1 kHz. W46 has no
+- **Narrator:** W46's voice, ElevenLabs `GkP5h0UAcZQ2i4aDPipF` (on the paid account she is listed as "Sarah", as in
+  W46's notes; the disabled free workspace called the same ID "Karen"), model `eleven_v4`, stability 0.5, similarity 0.75, seed 42, mp3 44.1 kHz. W46 has no
   production-notes.md; these come from W46's `voiceover/assembly.json` `_notes`.
-- **Account:** the paid account only. The connector in the Dec 8 session was a free workspace (disabled by
-  ElevenLabs): nothing it made is used (open-questions.md V-1).
+- **Account (Dec 9):** RedirHub's paid account only, through the key Kris put in the environment (`$ELEVENLABS_KEY`,
+  never printed, logged or committed; `voiceover/generate.py`). Starter plan. The voice ID was checked on this account
+  before anything was generated. The Dec 8 free-workspace takes are not in the repo and not used.
 - **By passage:** 11 passages of 2-4 beats (`voiceover/passages.json`, from `make_passages.py`), 3 takes each,
   previous/next text passed where the API allows. Split into beats from word timestamps.
 - **Takes picked by** `voiceover/analyze_takes.py`: Whisper word match ≥ 0.95; no clipped or doubled words; F0
@@ -27,3 +28,22 @@
 | awake.com-20 | "awake dot com, dash twenty" | as written |
 | RedirHub | re-DIR-hub | sent as "Redir Hub" (W46 alias); Whisper must hear "RedirHub" or "redirect hub" |
 | 301 | three-oh-one | sent as "three-oh-one" |
+
+## Voice (Dec 9, rough cut)
+
+- **Generated:** 11 passages × 3 takes (seeds 42, 1042, 2042), all stitched with the previous/next passage's text.
+  Sign-off (p11) taken 3 more times (seeds 3042-5042) with two pause tags added (`make_passages.py` PACE), because
+  takes 1-3 ran at ~195 wpm and were flat. Every take is committed in `voiceover/takes/` (mp3 + alignment JSON);
+  scores in `takes/report.json`.
+- **Picks** (`voiceover/picks.json`): p01 t2 · p02 t3 · p03 t3 · p04 t1 · p05 t3 · p06 t1 · p07 t3 · p08 t2 · p09 t2 ·
+  p10 t3 · p11 t4. Rule: pitch spread not flatter than W46 (13.6 st), then the slower and livelier take.
+  Exceptions: **p06** (beats 17-19): all three takes measure flatter (8.8-9.8 st); t1 is the liveliest, to re-take if
+  Leo hears it flat. Its first Whisper pass skipped a sentence (match 0.76); a second pass on the tail heard every
+  word, so the takes are complete.
+- **Pace:** she reads at ~150-170 wpm whatever the tags (adding "[unhurried]" changed nothing: 19.33 s vs 19.12 s);
+  W46 ran at her natural pace too. No stretching, so the film is 4:06, not the 4:35-4:45 the brief expected.
+- **Assembly** (`voiceover/build_vo.py`, `layout.json`): lead-in 0.6 s, chapter breath 3.0 s (so chapter cards hold
+  their titles, mistake #9), 0.6 s between passages, extra air after beats 2, 6, 14, 16, 22, 29, 31; silences over
+  1.1 s inside a passage shortened in their middle; 20 s end hold. Longest gap inside a section: 0.9 s.
+  Chain: HPF 70 Hz, de-esser, 2:1 compression, −15 LUFS.
+- **Whisper on the assembled voice:** `voiceover/vo_check.py` → `voiceover/whisper-report.md`.

@@ -141,3 +141,24 @@ Re-run Dec 8 from this session's server (curl, Verisign and MarkMonitor RDAP):
 | amzon/amazn/amaozn land home; amazon.cm lands home; relenteless.com doesn't exist | ✅ | traces Dec 8 (relenteless.com: no DNS answer) |
 
 All traces are re-run within 48 h of the final render, and the on-screen stamp takes that date.
+
+# Dec 9 · checks for the rough cut (Leo's Dec 9 brief)
+
+Live from this session's server, 2026-12-09 (curl; Verisign RDAP for .com).
+
+| Beat | Check | Result | Verdict |
+|---|---|---|---|
+| 29 | relenteless.com in WHOIS/RDAP | Verisign RDAP **404** (no record); no DNS answer, curl can't connect | ✅ "That domain doesn't exist" |
+| 30 | 3-4 typos of *relentless*: where do they go? | relentles.com: registered 2025-11-07 (DropCatch), for sale at HugeDomains · relentlss.com: 2018-02-01 (GoDaddy), parked page · relentlesss.com: 2013-07-27 (GoDaddy), parked page · relentess.com: 2018-08-09 (Media Elite Holdings), ad-parking redirect | ✅ none lands on Amazon: "Not the name it almost had" holds |
+| Locks | amazom.com (replaces amazon.cm on the lock card, Leo's note 3) | RDAP: registered 1997-09-22, MarkMonitor; lands on https://www.amazon.com/ (503 to curl: Amazon's bot wall, the redirect itself is Amazon's) | ✅ |
+| Targeted | the chart: Google, Microsoft, Amazon as plain words | Zscaler ThreatLabz 2024-09-10: 28.8 %, 23.6 %, 22.3 % | ✅ matches the frame |
+
+## Fact sheet rows superseded by v2.2
+
+The Dec 4 rows for beats 14 and 16 (❌ "earn money for someone else", ❌ "starts working for someone else") were
+about script v2.1. v2.2 says instead: beat 14 "We looked up who holds awake dot com… Amazon. The tag is on Amazon's
+own door. Why it's there… we couldn't find out." (✅ RDAP: Amazon Technologies, Inc.; why the tag is there is not
+public, which the line says), and beat 16 "A name you let go doesn't just disappear… someone else can pick it up."
+(✅ as a general statement, shown with relentless's typos: relentles.com was re-registered by a drop-catcher in 2025).
+Beat 9 now says "More than thirty years later" (✅ 32 years). Beat 20 names one researcher (✅ Krebs: Matthew
+Chambers). Beat 21 says "among the top three targeted brands" (✅ Zscaler wording).

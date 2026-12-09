@@ -235,14 +235,15 @@ def _ch3():
 
 @Fr('w50v3-Typos', 'Every typo lands home (17-18)')
 def _typos():
-    # the full bar -> card layout, 3 of 3 (each typo threads to the same card); the wink: thread 1 first misses
-    rows = [('amzon.com', 240), ('amazn.com', 470), ('amaozn.com', 700)]
+    # the full bar -> card layout, 3 of 3 (each typo threads to the same card); the wink: thread 1 first misses. Navy, like
+    # the Hook and Flip (the same trace language; Dec 9: rooms split was 9 % navy)
+    rows = [('amzon.com', 310), ('amazn.com', 540), ('amaozn.com', 770)]
     out = ''
     for k, (d, y) in enumerate(rows):
-        out += place(120, y - 62, address_bar(d, w=600, size=60, cursor=False), extra=f' data-o="c{k}"')
-        out += thread([(740, y), (1000, y), (1300, 470)], hook=f'ty{k}', end=None)
-    miss = thread([(740, 470), (1000, 470), (1200, 300)], hook='miss', width=7, color=SKY)
-    return frame('warm', miss + out + amz(1310, 340, 500, 270))
+        out += place(120, y - 62, address_bar(d, w=600, size=60, dark=True, cursor=False), extra=f' data-o="c{k}"')
+        out += thread([(740, y), (1000, y), (1300, 540)], hook=f'ty{k}', end=None)
+    miss = thread([(740, 540), (1000, 540), (1200, 370)], hook='miss', width=7, color=SKY)
+    return frame('navy', miss + out + amz(1310, 410, 500, 270))
 
 
 @Fr('w50v3-MissingO', 'amazon.cm: the o left out (19a)')
