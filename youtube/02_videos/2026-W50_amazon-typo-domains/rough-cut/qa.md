@@ -4,10 +4,10 @@ Render: `w50.mp4`
 
 | Check | Result | |
 |---|---|---|
-| Stream | h264 1920×1080 yuv420p, 60/1 fps; audio aac 48000 Hz; 1511 kb/s | ✅ |
+| Stream | h264 1920×1080 yuv420p, 60/1 fps; audio aac 48000 Hz; 1513 kb/s | ✅ |
 | Constant 60 fps | r = avg = 60/1; 14760 frames for 246.00 s (expected 14760) | ✅ |
-| Frozen picture (freezedetect, 0.6 s) | 74 hold(s): 0.3–1.0 s, 1.0–1.9 s, 1.9–2.6 s, 2.6–3.2 s, 3.2–3.9 s, 5.9–6.7 s, 30.8–31.6 s, 32.5–33.4 s, 33.4–34.0 s, 37.2–37.8 s, 38.3–39.1 s, 40.1–40.9 s, 49.5–50.7 s, 50.7–51.4 s, 51.4–52.0 s, 56.1–56.9 s, 67.1–68.2 s, 74.4–75.5 s, 75.5–76.2 s, 79.5–80.7 s, 81.2–81.9 s, 86.2–87.0 s, 98.8–100.1 s, 100.1–101.0 s, 101.0–101.8 s, 102.3–103.0 s, 103.0–103.7 s, 105.7–106.5 s, 106.5–107.5 s, 107.5–108.5 s, 108.5–109.3 s, 109.3–110.0 s, 115.0–116.3 s, 116.5–118.0 s, 118.0–119.2 s, 125.6–126.5 s, 126.9–128.1 s, 128.1–128.7 s, 128.7–129.3 s, 132.9–133.6 s, 134.7–135.3 s, 152.9–153.9 s, 153.9–154.5 s, 164.9–165.6 s, 165.6–166.3 s, 196.9–197.7 s, 198.0–199.2 s, 199.2–200.2 s, 200.2–201.1 s, 201.1–201.8 s, 201.8–202.6 s, 202.6–203.4 s, 205.3–206.3 s, 207.2–208.1 s, 217.2–217.8 s, 218.1–218.7 s, 219.0–220.1 s, 220.1–221.6 s, 221.6–222.9 s, 222.9–224.1 s, 224.1–225.0 s, 225.0–226.0 s, 226.0–227.0 s, 227.0–227.8 s, 228.3–229.1 s, 229.5–230.2 s, 230.2–230.9 s, 230.9–231.7 s, 237.2–238.1 s, 238.1–238.8 s, 238.8–239.7 s, 240.1–241.4 s, 241.4–242.7 s, 242.7–244.2 s | see below |
-| Duplicate frames (mpdecimate) | 3410 of 14760 frames dropped as near-duplicates | info |
+| Motion (10 fps, mean frame difference) | no visible motion ≥ 1 s before the end screen: 67.2–68.2 s, 98.8–100.4 s, 105.9–107.4 s, 115.2–117.4 s, 117.5–119.6 s, 198.0–199.1 s; longest wait between scene-level changes: 11.6 s at 1:54.9, 10.5 s at 2:21.9, 8.5 s at 2:06.7 | see report |
+| Duplicate frames (mpdecimate) | 3481 of 14760 frames dropped as near-duplicates | info |
 | A/V offset | +0.0 ms (1 frame = 16.7 ms) | ✅ |
 | Loudness | -15.5 LUFS integrated, true peak -2.2 dBTP (final target −14 / −1, §7) | ✅ |
 
