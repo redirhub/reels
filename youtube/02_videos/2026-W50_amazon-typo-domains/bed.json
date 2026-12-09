@@ -1,0 +1,9 @@
+{
+  "_doc": "Rough-cut bed: the generated pad (src/remotion/reels/where-does-it-go-1/music.json, npm run audio), a placeholder until Leo picks one of the three Pixabay candidates (open-questions.md M). Swap 'source' for the licensed file in youtube/01_library/audio/music/ and rebuild.",
+  "source": "generated",
+  "start": 0,
+  "speech": -29,
+  "gaps": -25,
+  "fadeIn": 1.5,
+  "fadeOut": 3.0
+}

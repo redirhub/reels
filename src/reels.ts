@@ -20,6 +20,7 @@ import { ChangeDomain, CHANGE_DOMAIN_SECONDS } from './remotion/reels/change-dom
 import { changeDomainDefaults } from './remotion/reels/change-domain/props';
 import { BulkRedirects, BULK_REDIRECTS_SECONDS } from './remotion/reels/bulk-redirects/BulkRedirects';
 import { bulkRedirectsDefaults } from './remotion/reels/bulk-redirects/props';
+import { WhereDoesItGo1, WHERE_DOES_IT_GO_1_SECONDS } from './remotion/reels/where-does-it-go-1/WhereDoesItGo1';
 
 export type Reel = {
     /** Composition id and output filename (`out/<id>.mp4`). Letters, numbers, dashes. */
@@ -108,6 +109,16 @@ export const reels: Reel[] = [
         component: BulkRedirects,
         defaultProps: bulkRedirectsDefaults,
         durationInSeconds: BULK_REDIRECTS_SECONDS,
+        ...LANDSCAPE,
+        fps: 60,
+    },
+    {
+        id: 'where-does-it-go-1',
+        title: 'Where Does It Go? #1 · relentless.com (YouTube, W50, rough cut)',
+        description: 'A 16:9 trace with voiceover: type relentless.com and you land on Amazon. The names Amazon kept, the ones it let go, the typos it guards (amazon.cm, the Cameroon typo), then the viewer\'s own old names: point each one home with a 301.',
+        component: WhereDoesItGo1,
+        defaultProps: {},
+        durationInSeconds: WHERE_DOES_IT_GO_1_SECONDS,
         ...LANDSCAPE,
         fps: 60,
     },

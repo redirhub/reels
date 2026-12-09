@@ -223,29 +223,29 @@ def rh_logo(w=220):
 
 
 # ---------------------------------------------------------------- Leo's picks, built from scratch
-def name_tag(name, w=620, strike=None, scribble=False, written2=None, hook=''):
-    """D1 · the HELLO sticker: a Berry band, a white write-in field. strike: a single line through the name;
-    scribble: the aggressive scribble after "cadaver"; written2: the next name written in below."""
-    h = int(w * 0.66)
-    band = (f'<div style="height: {h * 0.36:.0f}px; border-radius: {w * 0.05:.0f}px {w * 0.05:.0f}px 0 0; background: {SHEEN}, {BERRY}; display: flex; flex-direction: column; '
+def name_tag(lines, w=680, hook=''):
+    """D1 · the HELLO sticker: a Berry band, a white write-in field holding up to three names, one under the other.
+    lines: [(name, state)] with state '' (written), 'x' (crossed out: one clean red pen line through the word) or
+    'off' (not written yet: kept in the layout, hidden, so every frame of the tag has the same size). Hooks for the
+    film: each name writes in left to right (data-clipx="n<i>"), each cross-out draws (data-draw="x<i>")."""
+    band_h = int(w * 0.26)
+    row = int(w * 0.17)
+    body_h = row * len(lines) + int(w * 0.08)
+    band = (f'<div style="height: {band_h}px; border-radius: {w * 0.05:.0f}px {w * 0.05:.0f}px 0 0; background: {SHEEN}, {BERRY}; display: flex; flex-direction: column; '
             f'align-items: center; justify-content: center"><span style="font-size: {w * 0.11:.0f}px; font-weight: 900; letter-spacing: 0.06em; color: {WHITE}; line-height: 1">HELLO</span>'
             f'<span style="font-size: {w * 0.042:.0f}px; font-weight: 600; letter-spacing: 0.04em; color: {WHITE}; margin-top: {w * 0.012:.0f}px">my name is</span></div>')
-    nm = f'<span style="font-size: {w * 0.12:.0f}px; font-weight: 600; letter-spacing: -0.02em; color: {CHAR}">{name}</span>'
-    marks = ''
-    fw, fh = w, h * 0.64
-    if strike:
-        marks += (f'<svg data-draw="strike" style="position: absolute; left: 0; top: 0" width="{fw:.0f}" height="{fh:.0f}" aria-hidden="true" fill="none">'
-                  f'<path d="M{fw * 0.2:.0f} {fh * 0.52:.0f} L{fw * 0.8:.0f} {fh * 0.46:.0f}" stroke="{strike}" stroke-width="{w * 0.014:.1f}" stroke-linecap="round"></path></svg>')
-    if scribble:
-        zz = ' '.join(f'L{fw * (0.18 + 0.64 * k / 13):.0f} {fh * (0.34 if k % 2 else 0.66):.0f}' for k in range(1, 14))
-        marks += (f'<svg data-draw="scribble" style="position: absolute; left: 0; top: 0" width="{fw:.0f}" height="{fh:.0f}" aria-hidden="true" fill="none">'
-                  f'<path d="M{fw * 0.18:.0f} {fh * 0.5:.0f} {zz}" stroke="{CHAR}" stroke-width="{w * 0.016:.1f}" stroke-linecap="round" stroke-linejoin="round"></path></svg>')
-    body = (f'<div style="position: relative; height: {fh:.0f}px; display: flex; align-items: center; justify-content: center">{nm}{marks}</div>')
-    tag = slab(w, h, WHITE, w * 0.05, inner=band + body, hook=hook)
-    if written2:
-        tag += (f'<div data-o="next" style="margin-top: {w * 0.05:.0f}px; text-align: center; font-size: {w * 0.12:.0f}px; font-weight: 600; letter-spacing: -0.02em; '
-                f'color: {CHAR}">{written2}</div>')
-    return f'<div style="width: {w}px">{tag}</div>'
+    rows = ''
+    for i, (name, state) in enumerate(lines):
+        vis = 'visibility: hidden; ' if state == 'off' else ''
+        fs = w * 0.105
+        tw = len(name) * fs * 0.56
+        x0, x1 = (w - tw) / 2 - 14, (w + tw) / 2 + 14
+        cross = (f'<svg style="position: absolute; left: 0; top: 0; overflow: visible" width="{w}" height="{row}" aria-hidden="true" fill="none">'
+                 f'<path data-draw="x{i}" d="M{x0:.0f} {row * 0.54:.0f} L{x1:.0f} {row * 0.5:.0f}" stroke="{RED}" stroke-width="{w * 0.012:.1f}" stroke-linecap="round"></path></svg>') if state == 'x' else ''
+        rows += (f'<div style="{vis}position: relative; height: {row}px; display: flex; align-items: center; justify-content: center">'
+                 f'<span data-clipx="n{i}" style="display: inline-block; font-size: {fs:.0f}px; font-weight: 600; letter-spacing: -0.02em; color: {CHAR}">{name}</span>{cross}</div>')
+    body = f'<div style="padding: {w * 0.04:.0f}px 0">{rows}</div>'
+    return slab(w, band_h + body_h, WHITE, w * 0.05, inner=band + body, hook=hook)
 
 
 def dictionary(w=1100):
@@ -293,20 +293,27 @@ def swing_tag(text, w=430, color=ORANGE):
     return f'<div style="position: relative; width: {w}px; height: {h}px">{shape}{txt}</div>'
 
 
-def receipt(lines, hi=None, w=520, extra_line=None, hook=''):
-    """C2 · a receipt with a torn (zigzag) foot; one line highlighted in Sand. extra_line: printed a little too long."""
+def receipt(lines, hi=None, w=520, extra_line=0, hook=''):
+    """C2 · a receipt with a torn (zigzag) foot. lines: (label, value) rows or None for a printed grey bar (no invented
+    items or prices); hi: the highlighted row (Sand). extra_line: n more grey bars, printed "a little too long"."""
+    def bar(k, wide):
+        return (f'<div data-o="r{k}" style="padding: 16px 0"><div style="height: {w * 0.03:.0f}px; width: {wide:.0f}%; border-radius: 8px; background: {MIST}"></div></div>')
     rows = ''
-    for k, (a, b) in enumerate(lines):
-        bg = f' background: {SAND}; border-radius: 8px; padding: 8px 14px; margin: 0 -14px;' if hi == k else ''
-        rows += (f'<div data-o="r{k}" style="display: flex; justify-content: space-between; gap: 20px; padding: 10px 0;{bg} font-size: {w * 0.055:.0f}px; '
-                 f'font-weight: {700 if hi == k else 500}; color: {CHAR}; font-variant-numeric: tabular-nums"><span>{a}</span><span>{b}</span></div>')
+    for k, ln in enumerate(lines):
+        if ln is None:
+            rows += bar(k, 92 - (k * 17) % 40)
+            continue
+        a, b = ln
+        bg = f' background: {SAND}; border-radius: 8px; padding: 10px 16px; margin: 0 -16px;' if hi == k else ''
+        rows += (f'<div data-o="r{k}" style="display: flex; justify-content: space-between; gap: 20px; padding: 12px 0;{bg} font-size: {w * 0.06:.0f}px; '
+                 f'font-weight: {700 if hi == k else 500}; color: {CHAR}"><span>{a}</span><span>{b}</span></div>')
     if extra_line:
-        rows += f'<div data-o="extra" style="padding: 18px 0 0; font-size: {w * 0.05:.0f}px; font-weight: 500; color: {GRAPH}; opacity: 0.7">{extra_line}</div>'
+        rows += '<div data-o="extra">' + ''.join(bar(90 + k, 80 - k * 15) for k in range(extra_line)) + '</div>'
     head = (f'<div style="text-align: center; font-size: {w * 0.06:.0f}px; font-weight: 800; letter-spacing: 0.18em; color: {CHAR}; padding-bottom: 18px; '
             f'border-bottom: 3px solid {MIST}; margin-bottom: 10px">RECEIPT</div>')
     teeth = ' '.join(f'L{w * (k + 0.5) / 16:.0f} 22 L{w * (k + 1) / 16:.0f} 0' for k in range(16))
     foot = (f'<svg width="{w}" height="22" viewBox="0 0 {w} 22" aria-hidden="true" style="display: block"><path d="M0 0 {teeth} Z" fill="{WHITE}"></path></svg>')
-    return (f'<div{hook} style="width: {w}px; filter: drop-shadow(0 26px 26px rgba(0,0,0,0.22))"><div style="background: {SHEEN.replace("0.42", "0.0")}, {WHITE}; '
+    return (f'<div{hook} style="width: {w}px; filter: drop-shadow(0 26px 26px rgba(0,0,0,0.22))"><div style="background: {WHITE}; '
             f'border-radius: 16px 16px 0 0; padding: 40px 48px 26px">{head}{rows}</div>{foot}</div>')
 
 
@@ -350,7 +357,7 @@ def stamp(code, label, color, w=250, mark=False, hook=''):
             f'<span style="font-size: {w * 0.085:.0f}px; font-weight: 700; letter-spacing: 0.08em; color: {WHITE}">{label}</span></div>')
     pm = ''
     if mark:
-        pm = (f'<div data-o="postmark" style="position: absolute; left: {w * 0.4:.0f}px; top: {-w * 0.12:.0f}px; width: {w * 0.86:.0f}px; height: {w * 0.86:.0f}px; '
+        pm = (f'<div data-o="postmark" style="position: absolute; left: {w * 0.52:.0f}px; top: {-w * 0.34:.0f}px; width: {w * 0.8:.0f}px; height: {w * 0.8:.0f}px; '
               f'border-radius: 50%; box-shadow: inset 0 0 0 6px {CHAR}; display: flex; align-items: center; justify-content: center; opacity: 0.85">'
               f'<span style="font-size: {w * 0.09:.0f}px; font-weight: 800; letter-spacing: 0.1em; color: {CHAR}">CAMEROON</span></div>')
     return f'<div{hook} style="position: relative; width: {w}px; height: {h}px">{shape}{face}{pm}</div>'

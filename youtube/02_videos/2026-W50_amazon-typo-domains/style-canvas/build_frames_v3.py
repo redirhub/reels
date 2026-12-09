@@ -69,22 +69,27 @@ def _series():
 # ================================================================ chapter 1 (beats 5-10)
 @Fr('w50v3-Ch1', 'Chapter 1 · The name that almost was')
 def _ch1():
-    ghost = f'<div data-bg style="position: absolute; left: 1150px; top: 620px; opacity: 0.08">{name_tag("Cadabra", w=560)}</div>'
+    ghost = f'<div data-bg style="position: absolute; left: 1180px; top: 560px; opacity: 0.08">{name_tag([("Cadabra", "")], w=520)}</div>'
     return chapter_card(1, 'The name that almost was', motif=ghost)
+
+
+TAG = (200, 170)   # the name tag sits in the same place in every frame of beats 5-8 (one object, written on)
+
+
+def _tag(states):
+    return place(*TAG, name_tag(list(zip(('Cadabra', 'Relentless', 'Amazon'), states)), w=680), extra=' data-o="tag"')
 
 
 @Fr('w50v3-Cadabra', '1994: Cadabra (5)')
 def _cadabra():
-    pc = place(160, 160, computer(720))
-    tag = place(960, 260, name_tag('Cadabra', w=640), extra=' data-o="tag"')
-    return frame('paper', chip('1994', 120, 100, fg=INK, bg='rgba(255,255,255,0.75)') + contact(220, 830, 600, 40, 0.18) + pc + tag)
+    return frame('paper', chip('1994', 1040, 110, fg=INK, bg='rgba(255,255,255,0.75)') + contact(1040, 860, 640, 40, 0.18)
+                 + place(1000, 160, computer(720), extra=' data-o="pc"') + _tag(('', 'off', 'off')))
 
 
-@Fr('w50v3-Cadaver', '"…cadaver?" (6) · the scribble')
+@Fr('w50v3-Cadaver', '"…cadaver?" (6) · the red line')
 def _cadaver():
-    tag = place(560, 240, name_tag('Cadabra', w=760, scribble=True), extra=' data-o="tag"')
-    return frame('paper', place(170, 380, emoji('telephone', 260), extra=' data-o="phone"') + tag
-                 + word('Cadaver?', 1360, 640, size=96, color=INK, w=440, hook='heard'))
+    return frame('paper', _tag(('x', 'off', 'off')) + place(1090, 230, emoji('telephone', 240), extra=' data-o="phone"')
+                 + word('Cadaver?', 1060, 560, size=110, color=INK, w=700, hook='heard'))
 
 
 @Fr('w50v3-Dictionary', 'relentless: not stopping (7, insert)')
@@ -94,39 +99,40 @@ def _dict():
 
 @Fr('w50v3-Relentless', 'Relentless, registered (7)')
 def _relentless():
-    tag = place(200, 230, name_tag('<s style="text-decoration-thickness: 5px">Cadabra</s>', w=620, written2='Relentless'), extra=' data-o="tag"')
-    reg = place(1020, 340, slab(760, 300, INK, 26, inner=(
+    reg = place(1020, 330, slab(760, 300, INK, 26, inner=(
         f'<div style="padding: 44px 48px"><div style="font-size: 26px; font-weight: 700; letter-spacing: 0.18em; color: {SAND}">REGISTERED</div>'
         f'<div style="font-size: 66px; font-weight: 600; letter-spacing: -0.02em; color: {WHITE}; margin-top: 14px">relentless.com</div>'
         f'<div style="font-size: 34px; font-weight: 600; color: {SAND}; margin-top: 10px; font-variant-numeric: tabular-nums">Sep 25, 1994</div></div>')), extra=' data-o="reg"')
-    return frame('paper', tag + reg)
+    return frame('paper', _tag(('x', '', 'off')) + reg)
 
 
 @Fr('w50v3-Chose', 'He chose Amazon (8)')
 def _chose():
-    tag = place(640, 170, name_tag('<s style="text-decoration-thickness: 5px">Relentless</s>', w=640, written2='Amazon'), extra=' data-o="tag"')
-    return frame('paper', tag)
+    return frame('paper', _tag(('x', 'x', '')) + amz(1100, 380, 560, 300))
 
 
-def _mini_trace(scale=1.0):
-    """The photo's picture: the address bar, the thread, Amazon's card (a still of the trace)."""
-    return (f'<div style="position: absolute; left: 0; top: 0; width: 1600px; height: 1480px; transform: scale({0.29 * scale}); transform-origin: 0 0; background: {NAVY}">'
-            + place(80, 620, address_bar('relentless.com', w=620, size=56, dark=True, cursor=False))
-            + thread([(720, 676), (900, 660), (1040, 676)], hook='pt', end='arrive')
-            + place(1050, 560, amazon_card(460, 240)) + '</div>')
+def _photo_1994(pw):
+    """The 1994 photo's picture: the address on a 1994 page, sized to the photo."""
+    return (f'<div style="position: absolute; inset: 0; background: {PAPER}; display: flex; align-items: center; justify-content: center">'
+            f'<div style="width: {pw * 0.84:.0f}px; height: {pw * 0.17:.0f}px; border-radius: {pw * 0.085:.0f}px; background: {WHITE}; box-shadow: 0 8px 18px rgba(0,0,0,0.12); '
+            f'display: flex; align-items: center; justify-content: center; font-size: {pw * 0.075:.0f}px; font-weight: 500; color: {CHAR}">relentless.com</div></div>')
 
 
-def _photo_1994():
-    return (f'<div style="position: absolute; inset: 0; background: {PAPER}">'
-            f'<div style="position: absolute; left: 40px; top: 170px; width: 384px; height: 74px; border-radius: 37px; background: {WHITE}; box-shadow: 0 8px 18px rgba(0,0,0,0.12); '
-            f'display: flex; align-items: center; padding-left: 28px; box-sizing: border-box; font-size: 34px; font-weight: 500; color: {CHAR}">relentless.com</div></div>')
+def _photo_2026(pw):
+    """The 2026 photo: one big, simple thing, Amazon's card on its own (Leo, Dec 9: the tiny trace couldn't be read)."""
+    return (f'<div style="position: absolute; inset: 0; background: {NAVY}; display: flex; align-items: center; justify-content: center">'
+            f'{amazon_card(int(pw * 0.78), int(pw * 0.42))}</div>')
+
+
+def _photos(x1, y1, x2, y2, w, develop=1.0):
+    pw = w - 56
+    return (place(x1, y1, instant_photo('1994 · registered', _photo_1994(pw), w=w), extra=' data-o="p1"')
+            + place(x2, y2, instant_photo('2026 · still Amazon', _photo_2026(pw), w=w, develop=develop), extra=' data-o="p2"'))
 
 
 @Fr('w50v3-ThenNow', 'Then and now (8-9)')
 def _thennow():
-    p1 = place(260, 200, instant_photo('1994 · registered', _photo_1994(), w=520), extra=' data-o="p1"')
-    p2 = place(1060, 230, instant_photo('2026 · still Amazon', _mini_trace(), w=520, develop=0.85), extra=' data-o="p2"')
-    return frame('warm', contact(270, 900, 520, 40, 0.2) + contact(1070, 930, 520, 40, 0.2) + p1 + p2)
+    return frame('warm', contact(270, 930, 520, 40, 0.2) + contact(1070, 950, 520, 40, 0.2) + _photos(260, 180, 1060, 210, 520, develop=0.85))
 
 
 @Fr('w50v3-Plane', 'The shop is over there (9)')
@@ -174,8 +180,8 @@ def _swing():
 
 @Fr('w50v3-Receipt', 'A tag earns a commission (13)')
 def _receipt():
-    r = receipt([('Book', '$14.99'), ('Shipping', '$0.00'), ('Tag', 'awake.com-20'), ('Commission', 'paid')], hi=2, w=620, extra_line='Thank you for shopping…')
-    return frame('mist', place(150, 120, r, extra=' data-o="receipt"') + word('A cut.', 1060, 440, size=150, color=CHAR, w=700))
+    r = receipt([None, None, ('Referred by:', 'awake.com'), None], hi=2, w=660, extra_line=3)
+    return frame('mist', place(160, 190, r, extra=' data-o="receipt"') + word('A cut.', 1060, 440, size=150, color=CHAR, w=700))
 
 
 @Fr('w50v3-Collecting', 'So who is collecting? (14a)')
@@ -215,24 +221,28 @@ def _bookmall():
 
 @Fr('w50v3-PickUp', 'A name let go can be picked up (16)')
 def _pickup():
-    t = place(640, 260, name_tag('your old name', w=640), extra=' data-o="tag"')
+    t = place(640, 300, name_tag([('your old name', '')], w=640), extra=' data-o="tag"')
     return frame('mist', t + contact(650, 760, 640, 50, 0.2) + word('Up for grabs.', 120, 820, size=110, color=CHAR, w=1680, align='center'))
 
 
 # ================================================================ chapter 3 (beats 17-22)
 @Fr('w50v3-Ch3', 'Chapter 3 · What Amazon holds on to')
 def _ch3():
-    ghost = f'<div data-bg style="position: absolute; left: 1250px; top: 600px; opacity: 0.08">{funnel(400, WHITE)}</div>'
-    return chapter_card(3, 'What Amazon holds on to', motif=ghost)
+    ghosts = ''.join(f'<div data-bg style="position: absolute; left: {x}px; top: {y}px; font-size: 110px; font-weight: 600; color: rgba(124,183,232,0.09); white-space: nowrap">{t}</div>'
+                     for x, y, t in ((1100, 110, 'amzon'), (1280, 780, 'amazn'), (150, 800, 'amaozn')))
+    return chapter_card(3, 'What Amazon holds on to', motif=ghosts)
 
 
-@Fr('w50v3-Funnel', 'Every typo lands home (17-18)')
-def _funnel():
-    # the full bar -> card layout, 3 of 3 (the typos in, one address out)
-    chips = (place(250, 130, pill('amzon.com', size=40), extra=' data-o="c0"') + place(520, 60, pill('amazn.com', size=40), extra=' data-o="c1"')
-             + place(700, 190, pill('amaozn.com', size=40), extra=' data-o="c2"'))
-    return frame('warm', chips + place(330, 270, funnel(540)) + place(320, 820, address_bar('amazon.com', w=580, size=44, cursor=False), extra=' data-o="out"')
-                 + thread([(930, 864), (1150, 850), (1300, 700)], hook='tf', end='arrive') + amz(1310, 520, 480, 260))
+@Fr('w50v3-Typos', 'Every typo lands home (17-18)')
+def _typos():
+    # the full bar -> card layout, 3 of 3 (each typo threads to the same card); the wink: thread 1 first misses
+    rows = [('amzon.com', 240), ('amazn.com', 470), ('amaozn.com', 700)]
+    out = ''
+    for k, (d, y) in enumerate(rows):
+        out += place(120, y - 62, address_bar(d, w=600, size=60, cursor=False), extra=f' data-o="c{k}"')
+        out += thread([(740, y), (1000, y), (1300, 470)], hook=f'ty{k}', end=None)
+    miss = thread([(740, 470), (1000, 470), (1200, 300)], hook='miss', width=7, color=SKY)
+    return frame('warm', miss + out + amz(1310, 340, 500, 270))
 
 
 @Fr('w50v3-MissingO', 'amazon.cm: the o left out (19a)')
@@ -245,10 +255,10 @@ def _missingo():
 
 @Fr('w50v3-Stamps', '.cm is Cameroon (19b)')
 def _stamps():
-    sheet = slab(1260, 560, WHITE, 24, depth=0.6)
-    st = ''.join(place(240 + k * 300, 230, stamp(c, l, col, w=240, mark=(c == '.cm')), extra=f' data-o="s{k}"')
-                 for k, (c, l, col) in enumerate(((' .uk', 'UNITED KINGDOM', SKY), ('.de', 'GERMANY', SAGE), ('.fr', 'FRANCE', VIOLET), ('.cm', 'CAMEROON', BERRY))))
-    return frame('mist', place(180, 180, sheet) + st + word('Cameroon.', 120, 800, size=110, color=CHAR, w=1680))
+    sheet = slab(1260, 500, WHITE, 24, depth=0.6)
+    st = ''.join(place(400 + k * 290, 290, stamp(c, l, col, w=240, mark=(c == '.cm')), extra=f' data-o="s{k}"')
+                 for k, (c, l, col) in enumerate((('.uk', 'UK', SKY), ('.de', 'GERMANY', SAGE), ('.fr', 'FRANCE', VIOLET), ('.cm', 'CAMEROON', BERRY))))
+    return frame('mist', place(330, 210, sheet) + st + word('Cameroon.', 120, 820, size=110, color=CHAR, w=1680, align='center'))
 
 
 @Fr('w50v3-Map', 'Cameroon on the map (19c)')
@@ -266,7 +276,7 @@ def _map():
         cities += (f'<div style="position: absolute; left: {x - r}px; top: {y - r}px; width: {2 * r}px; height: {2 * r}px; border-radius: 50%; background: {WHITE}; '
                    f'box-shadow: 0 0 0 4px {NAVY}"></div>')
         if c['name'] == 'Douala':
-            cities += f'<div style="position: absolute; left: {x - 236}px; top: {y - 24}px; width: 200px; text-align: right; font-size: 38px; font-weight: 700; color: {WHITE}; {sh}">Douala</div>'
+            cities += f'<div style="position: absolute; left: {x - 250}px; top: {y - 92}px; width: 200px; text-align: right; font-size: 38px; font-weight: 700; color: {WHITE}; {sh}">Douala</div>'
         else:
             cities += f'<div style="position: absolute; left: {x + 26}px; top: {y - 24}px; font-size: 38px; font-weight: 700; color: {WHITE}; {sh}">Yaoundé</div>'
     title = f'<div style="position: absolute; left: 120px; top: 110px; font-size: 92px; font-weight: 800; letter-spacing: -0.04em; color: {WHITE}; {sh}">Cameroon</div>'
@@ -287,7 +297,7 @@ def _clipping():
         f'<span style="font-size: 26px; font-weight: 800; color: {WHITE}">WARNING</span>'
         f'<span style="padding: 4px 10px; border-radius: 6px; background: {CHAR}; color: {WHITE}; font-size: 20px; font-weight: 700; letter-spacing: 0.1em">ILLUSTRATION</span></div>'
         f'<div style="padding: 24px 26px; font-size: 34px; font-weight: 800; line-height: 1.1; color: {CHAR}">Malware alert!</div>'))
-    return frame('warm', place(1300, 560, warn, extra=' data-o="warn"') + place(120, 190, clip, extra=' data-o="clip"'))
+    return frame('warm', place(1300, 620, warn, extra=' data-o="warn"') + place(220, 260, clip, extra=' data-o="clip"'))
 
 
 @Fr('w50v3-Targeted', '2024: top three targeted (21)')
@@ -297,7 +307,7 @@ def _targeted():
     for k, (n, v, a) in enumerate(rows):
         y = 320 + k * 160
         bw = v / 28.8 * 900
-        out += (small(n, 120, y + 14, size=50, color=WHITE, w=340, weight=700) if not a else place(120, y - 10, amazon_card(300, 110)))
+        out += small(n, 120, y + 14, size=50, color=WHITE, w=340, weight=700)
         out += place(480, y + 18, slab(int(bw), 64, ORANGE if a else SKY, 14, depth=0.6), extra=f' data-o="b{k}"')
         out += small(f'{v}%', 480 + bw + 28, y + 22, size=46, color=WHITE, w=220, weight=800)
     return frame('char', chip('2024', 120, 110, fg=WHITE, bg='rgba(255,255,255,0.10)') + word('Top three.', 120, 190, size=96, color=WHITE) + out
@@ -306,7 +316,7 @@ def _targeted():
 
 @Fr('w50v3-Locks', 'Locked before anyone else (22)')
 def _locks():
-    names = ['amzon.com', 'amazn.com', 'amaozn.com', 'amazon.cm']
+    names = ['amzon.com', 'amazn.com', 'amaozn.com', 'amazom.com']
     cards = ''.join(place(120 + (k % 2) * 520, 220 + (k // 2) * 220, slab(480, 160, WHITE, 18, inner=(
         f'<div style="position: absolute; left: 0; top: 0; bottom: 0; width: 12px; border-radius: 18px 0 0 18px; background: {TEAL}"></div>'
         f'<div style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 48px; font-weight: 600; color: {CHAR}">{n}</div>')), extra=f' data-o="k{k}"')
@@ -407,9 +417,7 @@ def _extrae():
 
 @Fr('w50v3-Callback', 'Still the address (30) · the photos return')
 def _callback():
-    p1 = place(900, 130, instant_photo('1994 · registered', _photo_1994(), w=420), extra=' data-o="p1"')
-    p2 = place(1360, 170, instant_photo('2026 · still Amazon', _mini_trace(0.81), w=420), extra=' data-o="p2"')
-    return frame('warm', p1 + p2 + word('Still the<br>address.', 120, 360, size=130, color=CHAR, w=820, lh=0.98))
+    return frame('warm', _photos(900, 150, 1360, 190, 420) + word('Still the<br>address.', 120, 380, size=130, color=CHAR, w=760, lh=0.98))
 
 
 @Fr('w50v3-SignOff', 'Sign-off + end-screen hold (31-32)')

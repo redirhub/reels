@@ -21,7 +21,8 @@ NUM = {'1994': 'nineteen ninety four', '2018': 'twenty eighteen', '2024': 'twent
 
 
 def norm(s):
-    s = s.lower().replace('redirhub', 'redir hub').replace('c-m', 'c m').replace('-', ' ')
+    s = re.sub(r'(\w)\.(com|cm)\b', r'\1 dot \2', s)
+    s = s.lower().replace('redirhub', 'redir hub').replace('redirect hub', 'redir hub').replace('c-m', 'c m').replace('-', ' ')
     s = re.sub(r"[^a-z0-9' ]", ' ', s)
     out = []
     for w in s.split():

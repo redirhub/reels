@@ -21,7 +21,7 @@ w50v3-OwnDoor
 w50v3-Bookmall
 w50v3-PickUp
 w50v3-Ch3
-w50v3-Funnel
+w50v3-Typos
 w50v3-MissingO
 w50v3-Stamps
 w50v3-Map
