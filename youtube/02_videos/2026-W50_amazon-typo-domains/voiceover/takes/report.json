@@ -582,5 +582,44 @@
   "peak": 0.647,
   "heard": "This  was  Where  Does  It  Go?  We're  Redir  Hub,  and  we  follow  domains  for  a  living.  Which  one  should  we  follow  next?  Tell  us  in  the  comments!",
   "diff": []
+ },
+ "p09-t4": {
+  "match": 1.0,
+  "spread_st": 12.36,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 13.68,
+  "wpm": 171.1,
+  "max_gap": 0.72,
+  "peak": 0.619,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  names,  Redir  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": []
+ },
+ "p09-t5": {
+  "match": 0.974,
+  "spread_st": 10.91,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 13.52,
+  "wpm": 173.1,
+  "max_gap": 0.72,
+  "peak": 0.75,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  names,  Reader  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": [
+   "- redir",
+   "+ reader"
+  ]
+ },
+ "p09-t6": {
+  "match": 1.0,
+  "spread_st": 11.8,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 13.52,
+  "wpm": 173.1,
+  "max_gap": 0.68,
+  "peak": 0.612,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  names,  Redir  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": []
  }
 }

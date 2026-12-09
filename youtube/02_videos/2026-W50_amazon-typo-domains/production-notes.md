@@ -35,9 +35,11 @@
   Sign-off (p11) taken 3 more times (seeds 3042-5042) with two pause tags added (`make_passages.py` PACE), because
   takes 1-3 ran at ~195 wpm and were flat. Every take is committed in `voiceover/takes/` (mp3 + alignment JSON);
   scores in `takes/report.json`.
-- **Picks** (`voiceover/picks.json`): p01 t2 · p02 t3 · p03 t3 · p04 t1 · p05 t3 · p06 t1 · p07 t3 · p08 t2 · p09 t2 ·
+- **Picks** (`voiceover/picks.json`): p01 t2 · p02 t3 · p03 t3 · p04 t1 · p05 t3 · p06 t1 · p07 t3 · p08 t2 · p09 t4 ·
   p10 t3 · p11 t4. Rule: pitch spread not flatter than W46 (13.6 st), then the slower and livelier take.
-  Exceptions: **p06** (beats 17-19): all three takes measure flatter (8.8-9.8 st); t1 is the liveliest, to re-take if
+  Exceptions: **p09** (beats 26-27, the CTA): Whisper heard t2's "dozens of names" as "dozens of memes" and t1/t3's
+  "Redir Hub" as "reader"; re-taken (seeds 3042-5042), t4 is word-perfect and only slightly flatter (12.4 st).
+  **p06** (beats 17-19): all three takes measure flatter (8.8-9.8 st); t1 is the liveliest, to re-take if
   Leo hears it flat. Its first Whisper pass skipped a sentence (match 0.76); a second pass on the tail heard every
   word, so the takes are complete.
 - **Pace:** she reads at ~150-170 wpm whatever the tags (adding "[unhurried]" changed nothing: 19.33 s vs 19.12 s);
