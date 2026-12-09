@@ -40,3 +40,12 @@ looked at but not used (newspaper, desert) were deleted.
 
 Not used: the Magnific reference images Leo circled (licence for commercial use unresolved; Leo prefers no credit
 line). They were shape references only; nothing was downloaded.
+
+## Rough cut (2026-12-09)
+
+| File | What | Source | Licence | Credit? |
+|---|---|---|---|---|
+| `public/audio/where-does-it-go-1-vo.mp3` | Narration | ElevenLabs, RedirHub's paid account, voice "Sarah" `GkP5h0UAcZQ2i4aDPipF`, `eleven_v4` | ElevenLabs paid plan: commercial use | No |
+| `public/audio/where-does-it-go-1/` | Four one-shots (pop, stamp, denied, chime) | Pixabay (2), Mixkit (1), generated (1): `youtube/01_library/audio/audio-library.md`, W50 section | Pixabay Content License, Mixkit Free License, ours | No |
+| `public/audio/where-does-it-go-1-bed.mp3` | Placeholder music bed | Generated pad (`scripts/audio/pad.py`) | Ours | No; replaced by Leo's pick |
+| The Typos frame now sits on navy (rooms split) | — | Ours | Ours | No |

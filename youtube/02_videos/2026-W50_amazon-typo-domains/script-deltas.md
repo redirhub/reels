@@ -108,3 +108,14 @@ still belongs to Amazon. It never left. [pause] Why it carries a tag… we don't
 | Targeted | The three most targeted brands in lookalike domains · 28.8 / 23.6 / 22.3 % · Source | Zscaler's own ranking |
 | Guards | typos of the name it chose · typos of the name it almost had · nobody holds it | relenteless.com: NXDOMAIN, no registry record |
 | SignOff | RedirHub isn't affiliated with Amazon. | Required |
+
+## Rough cut (2026-12-09): what changed from v2 to the cut
+
+| Where | Change | Why |
+|---|---|---|
+| Voice | Generated on the paid account by passage (11 passages, 2-4 beats each, stitched); no line-by-line takes | Leo: per-line takes sounded reset (mistake #1) |
+| Words | None changed from v2.2. Sent text only: "301" → "three-oh-one", "RedirHub" → "Redir Hub", two pause tags in the sign-off | Pronunciation (production-notes.md) |
+| Beat 19 → 20 | The Cameroon map now plays on beat 20's "a thousand dot C-M domains"; the clipping on "People heading for Walmart…" | Beat 19 ends on "Cameroon" with no room for the map after the stamp |
+| Chapter cards | Held 3.0 s (breath between chapters) | Text-hold rule (#9): "Chapter 1 · The name that almost was" needs ≥ 3.3 s |
+| Typos frame | Navy instead of warm, nudged down 70 px | Rooms split was 9 % navy; balance (Leo's note 8) |
+| Length | 4:06 with the 20 s end screen (Leo expected 4:35-4:45) | Her natural pace, never stretched (open-questions V-3) |
