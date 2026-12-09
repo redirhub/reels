@@ -250,7 +250,7 @@ def _typos():
 def _missingo():
     w = (f'<div style="position: absolute; left: 0; top: 400px; width: 1920px; text-align: center; font-size: 200px; font-weight: 600; letter-spacing: -0.03em; color: {WHITE}">'
          f'amazon.c<span style="display: inline-block; width: 0.6em"></span>m</div>'
-         f'<div data-o="o" style="position: absolute; left: 1218px; top: 190px; font-size: 200px; font-weight: 600; color: {ORANGE}">o</div>')
+         f'<div data-o="o" style="position: absolute; left: 1262px; top: 190px; font-size: 200px; font-weight: 600; color: {ORANGE}">o</div>')
     return frame('char', w)
 
 

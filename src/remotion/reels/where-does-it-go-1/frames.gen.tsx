@@ -205,7 +205,7 @@ const Typos: Layer[] = [
 /** w50v3-MissingO · room char. Layers: [0] amazon.c m | [1] o */
 const MissingO: Layer[] = [
     () => (<><div style={{ position: 'absolute', left: '0', top: 400, width: 1920, textAlign: 'center', fontSize: 200, fontWeight: 600, letterSpacing: '-0.03em', color: '#FFFFFF' }}>amazon.c<span style={{ display: 'inline-block', width: '0.6em' }}></span>m</div></>),
-    () => (<><div data-o="o" style={{opacity: 'var(--o-o, 1)', translate: '0 var(--y-o, 0px)', willChange: 'opacity, translate',  position: 'absolute', left: 1218, top: 190, fontSize: 200, fontWeight: 600, color: '#EB6C20' }}>o</div></>),
+    () => (<><div data-o="o" style={{opacity: 'var(--o-o, 1)', translate: '0 var(--y-o, 0px)', willChange: 'opacity, translate',  position: 'absolute', left: 1262, top: 190, fontSize: 200, fontWeight: 600, color: '#EB6C20' }}>o</div></>),
 ];
 
 /** w50v3-Stamps · room mist. Layers: [0]  | [1] .uk UK | [2] .de GERMANY | [3] .fr FRANCE | [4] .cm CAMEROON CAMEROON | [5] Cameroon. */

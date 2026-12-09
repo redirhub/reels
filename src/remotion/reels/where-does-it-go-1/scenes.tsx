@@ -212,7 +212,7 @@ export function MissingO() {
     const t = useTime(); const L = local('MissingO');
     const o = L.W(19, 'o') - 0.15;
     const k = out(prog(t, o, o + 0.7));
-    return <Frame k="MissingO" t={t} push={0.04} moves={{ 0: enter(t, 0.05, 0.5) }} vars={{ '--o-o': 1, '--y-o': `${(195 * (1 - k)).toFixed(1)}px` }} />;
+    return <Frame k="MissingO" t={t} push={0.04} moves={{ 0: enter(t, 0.05, 0.5) }} vars={{ '--o-o': 1, '--y-o': `${(208 * (1 - k)).toFixed(1)}px` }} />;
 }
 /** The stamp sheet; the .cm stamp is postmarked exactly on "Cameroon" (the wink). */
 export function Stamps() {
@@ -232,12 +232,13 @@ export function Clipping() {
     const t = useTime(); const L = local('Clipping');
     return <Frame k="Clipping" t={t} vars={{ ...hookIn(t, 'clip', 0.1, 0.6, 20), ...hookIn(t, 'warn', L.W(20, 'bombarded') - 0.1, 0.45) }} />;
 }
+/** The chart builds while she sets it up: Google and Microsoft on "study", Amazon's bar (the orange one) on "Amazon". */
 export function Targeted() {
     const t = useTime(); const L = local('Targeted');
-    const a = L.W(21, 'top') - 0.3;
-    const grow = (i: number): CSSProperties => ({ transform: `scaleX(${out(prog(t, a + i * 0.45, a + i * 0.45 + 0.5)).toFixed(4)})`, transformOrigin: '480px 0px', willChange: 'transform' });
-    return <Frame k="Targeted" t={t} moves={{ 0: enter(t, 0.05, 0.4), 2: enter(t, a - 0.2, 0.4), 3: grow(0), 4: enter(t, a + 0.4, 0.3), 5: enter(t, a + 0.25, 0.4), 6: grow(1), 7: enter(t, a + 0.85, 0.3),
-        8: enter(t, a + 0.7, 0.4), 9: grow(2), 10: enter(t, a + 1.3, 0.3), 11: enter(t, a + 1.6, 0.4, 0) }}
+    const g = [L.W(21, 'study') - 0.1, L.W(21, 'study') + 0.5, L.W(21, 'amazon') - 0.1];
+    const grow = (i: number): CSSProperties => ({ transform: `scaleX(${out(prog(t, g[i], g[i] + 0.6)).toFixed(4)})`, transformOrigin: '480px 0px', willChange: 'transform' });
+    return <Frame k="Targeted" t={t} moves={{ 0: enter(t, 0.05, 0.4), 2: enter(t, g[0] - 0.2, 0.4), 3: grow(0), 4: enter(t, g[0] + 0.45, 0.3), 5: enter(t, g[1] - 0.15, 0.4), 6: grow(1), 7: enter(t, g[1] + 0.45, 0.3),
+        8: enter(t, g[2] - 0.15, 0.4), 9: grow(2), 10: enter(t, g[2] + 0.45, 0.3), 11: enter(t, L.W(21, 'top') + 0.3, 0.4, 0) }}
         vars={{ ...hookIn(t, 'cap', 0.15, 0.45), '--o-b0': 1, '--o-b1': 1, '--o-b2': 1 }} />;
 }
 export function Locks() {
