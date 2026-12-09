@@ -12,10 +12,10 @@ type FK = keyof typeof F;
 type Vars = Record<string, number | string>;
 
 /** A frame's layers, each with an optional move; vars drive the data-o / data-draw / data-clipx hooks. */
-function Frame({ k, t, moves = {}, vars = {}, push, origin, hide = [] }: {
-    k: FK; t: number; moves?: Record<number, CSSProperties>; vars?: Vars; push?: number; origin?: string; hide?: number[];
+function Frame({ k, t, moves = {}, vars = {}, push, origin, hide = [], scene }: {
+    k: FK; t: number; moves?: Record<number, CSSProperties>; vars?: Vars; push?: number; origin?: string; hide?: number[]; scene?: string;
 }) {
-    const s = sceneOf(k);
+    const s = sceneOf(scene ?? k);
     return (
         <Stage t={t} dur={s.to - s.from} room={ROOM[k]} push={push} origin={origin} vars={vars}>
             {F[k].map((L, i) => (hide.includes(i) ? null : <AbsoluteFill key={i} style={moves[i]}>{L()}</AbsoluteFill>))}
@@ -29,13 +29,14 @@ const local = (k: string) => {
 };
 
 /* ---------------------------------------------------------------- cold open */
+/** The bar arrives, she says "Type relentless dot com": the domain types in on her words; Enter on "Press enter";
+    the thread draws and Amazon's card lands on "Amazon". */
 export function Hook() {
     const t = useTime(); const L = local('Hook');
-    const typed = ease(t, 0.15, 1.1);
     const go = L.W(1, 'press');
     return <Frame k="Hook" t={t} push={0.035} moves={{ 0: enter(t, 0.05, 0.5) }}
-        vars={{ '--clipx-bar': '0%', ...hookIn(t, 'caret', 0, 0.2), ...draw(t, 't1', go + 0.25, 0.7), ...hookIn(t, 't1end', go + 0.85, 0.3, 0),
-            ...hookIn(t, 'amz', L.W(2, 'amazon') - 0.35, 0.55), '--o-bar': smooth(typed * 3) }} />;
+        vars={{ ...write(t, 'url', L.W(1, 'relentless') - 0.05, L.WE(1, 'com') - L.W(1, 'relentless') + 0.1), '--o-caret': smooth(prog(t, L.WE(1, 'com'), L.WE(1, 'com') + 0.15)),
+            ...draw(t, 't1', go + 0.25, 0.7), ...hookIn(t, 't1end', go + 0.85, 0.3, 0), ...hookIn(t, 'amz', L.W(2, 'amazon') - 0.35, 0.55) }} />;
 }
 
 /** The fake-out: the address bar torn into three slices (the approved frame) for 0.1 s, then the slices snap back
@@ -120,7 +121,7 @@ export function Chose() {
 function Photos({ k, t, a, b }: { k: FK; t: number; a: number; b: number }) {
     const dev = smooth(prog(t, b + 0.4, b + 3.2));
     // develop: the photo's grey veil (the last element of each photo's picture) thins as the photo develops
-    return <Frame k={k} t={t} vars={{ ...hookIn(t, 'p1', a, 0.55, 16), ...hookIn(t, 'p2', b, 0.55, 16), '--dev': dev }} />;
+    return <Frame k={k} t={t} moves={{ 0: { opacity: ease(t, a, 0.55) }, 1: { opacity: ease(t, b, 0.55) } }} vars={{ ...hookIn(t, 'p1', a, 0.55, 16), ...hookIn(t, 'p2', b, 0.55, 16), '--dev': dev }} />;
 }
 export function ThenNow() {
     const t = useTime(); const L = local('ThenNow');
@@ -154,7 +155,7 @@ export function SwingTag() {
     const a = L.W(12, 'tag') - 0.2;
     const spin = out(prog(t, a + 0.35, a + 1.25)) * 360;
     const settle = Math.sin((t - a - 1.25) * 7) * 9 * Math.exp(-(t - a - 1.25) * 2.2) * (t > a + 1.25 ? 1 : 0);
-    return <Frame k="SwingTag" t={t} moves={{ 0: enter(t, 0.05, 0.5), 2: { ...fx(smooth(prog(t, a + 0.25, a + 0.5)), 0, 0, 1, spin + settle), transformOrigin: '1056px 588px' } }}
+    return <Frame k="SwingTag" t={t} moves={{ 0: enter(t, 0.05, 0.5), 2: { ...fx(smooth(prog(t, a + 0.25, a + 0.5)), 0, 0, 1, spin + settle), transformOrigin: '1056px 588px' }, 3: { opacity: smooth(prog(t, a + 0.25, a + 0.6)) } }}
         vars={{ ...draw(t, 'string', a, 0.45) }} />;
 }
 /** The receipt prints line by line; the "Referred by" line highlights; then it keeps printing a little too long. */
@@ -174,7 +175,8 @@ export function Collecting() {
 export function Holder() {
     const t = useTime(); const L = local('Holder');
     const amz = L.W(14, 'amazon') - 0.1;
-    return <Frame k="Holder" t={t} vars={{ ...hookIn(t, 'rec', 0.1, 0.55), ...draw(t, 'th', amz, 0.4), ...hookIn(t, 'thend', amz + 0.35, 0.2, 0), ...hookIn(t, 'stamp', amz + 0.15, 0.45) }} />;
+    const k = smooth(prog(t, amz + 0.15, amz + 0.33));
+    return <Frame k="Holder" t={t} moves={{ 2: { transform: `scale(${(1.18 - 0.18 * k).toFixed(4)})`, transformOrigin: '1490px 490px' } }} vars={{ ...hookIn(t, 'rec', 0.1, 0.55), ...draw(t, 'th', amz, 0.4), ...hookIn(t, 'thend', amz + 0.35, 0.2, 0), ...hookIn(t, 'stamp', amz + 0.15, 0.45) }} />;
 }
 export function OwnDoor() {
     const t = useTime(); const L = local('OwnDoor');
@@ -192,7 +194,7 @@ export function PickUp() {
     const t = useTime(); const L = local('PickUp');
     const up = out(prog(t, L.W(16, 'pick') - 0.2, L.W(16, 'pick') + 0.6));
     return <Frame k="PickUp" t={t} moves={{ 0: fx(1, 0, -24 * up) }}
-        vars={{ ...hookIn(t, 'tag', 0.1, 0.5), ...write(t, 'n0', 0.3, 0.6), ...hookIn(t, 'cap', L.W(16, 'someone') - 0.15, 0.45) }} />;
+        vars={{ ...hookIn(t, 'tag', 0.1, 0.5), ...write(t, 'n0', 0.3, 0.6), ...hookIn(t, 'cap', L.WE(16, 'disappear') + 0.1, 0.45) }} />;
 }
 
 /* ---------------------------------------------------------------- chapter 3 */
@@ -202,7 +204,7 @@ export function Typos() {
     const c = [L.W(18, 'missing') - 0.2, L.W(18, 'missing', 1) - 0.2, L.W(18, 'swapped') - 0.4];
     const miss = draw(t, 'miss', c[0] + 0.15, 0.45);
     const missO = (1 - smooth(prog(t, c[0] + 0.65, c[0] + 0.95)));
-    const v: Vars = { ...hookIn(t, 'amz', L.W(17, 'keep') - 0.2, 0.5), ...miss, '--o-miss': missO,
+    const v: Vars = { ...hookIn(t, 'amz', 0.1, 0.5), ...miss, '--o-miss': missO,
         ...hookIn(t, 'c0', c[0], 0.45), ...draw(t, 'ty0', c[0] + 0.85, 0.5), ...hookIn(t, 'c1', c[1], 0.45), ...draw(t, 'ty1', c[1] + 0.25, 0.5),
         ...hookIn(t, 'c2', c[2], 0.45), ...draw(t, 'ty2', c[2] + 0.25, 0.5) };
     return <Frame k="Typos" t={t} moves={{ 0: { opacity: missO } }} vars={v} />;
@@ -220,7 +222,7 @@ export function Stamps() {
     const v: Vars = {};
     ['s0', 's1', 's2', 's3'].forEach((h, i) => Object.assign(v, hookIn(t, h, 0.1 + i * 0.12, 0.45)));
     const pm = L.W(19, 'cameroon');
-    Object.assign(v, { '--o-postmark': smooth(prog(t, pm, pm + 0.08)), '--y-postmark': '0px' }, hookIn(t, 'cap', pm + 0.1, 0.4));
+    Object.assign(v, { '--o-postmark': smooth(prog(t, pm, pm + 0.08)), '--y-postmark': '0px' }, hookIn(t, 'cap', L.W(19, 'country') - 0.1, 0.4));
     return <Frame k="Stamps" t={t} moves={{ 0: enter(t, 0.0, 0.5) }} vars={v} />;
 }
 export function MapScene() {
@@ -238,7 +240,7 @@ export function Targeted() {
     const g = [L.W(21, 'study') - 0.1, L.W(21, 'study') + 0.5, L.W(21, 'amazon') - 0.1];
     const grow = (i: number): CSSProperties => ({ transform: `scaleX(${out(prog(t, g[i], g[i] + 0.6)).toFixed(4)})`, transformOrigin: '480px 0px', willChange: 'transform' });
     return <Frame k="Targeted" t={t} moves={{ 0: enter(t, 0.05, 0.4), 2: enter(t, g[0] - 0.2, 0.4), 3: grow(0), 4: enter(t, g[0] + 0.45, 0.3), 5: enter(t, g[1] - 0.15, 0.4), 6: grow(1), 7: enter(t, g[1] + 0.45, 0.3),
-        8: enter(t, g[2] - 0.15, 0.4), 9: grow(2), 10: enter(t, g[2] + 0.45, 0.3), 11: enter(t, L.W(21, 'top') + 0.3, 0.4, 0) }}
+        8: enter(t, g[2] - 0.15, 0.4), 9: grow(2), 10: enter(t, g[2] + 0.45, 0.3), 11: enter(t, g[0] + 0.6, 0.4, 0) }}
         vars={{ ...hookIn(t, 'cap', 0.15, 0.45), '--o-b0': 1, '--o-b1': 1, '--o-b2': 1 }} />;
 }
 export function Locks() {
@@ -247,17 +249,18 @@ export function Locks() {
     ['k0', 'k1', 'k2', 'k3'].forEach((h, i) => Object.assign(v, hookIn(t, h, 0.1 + i * 0.18, 0.45)));
     const lock = L.W(22, 'locks') - 0.15;
     Object.assign(v, hookIn(t, 'lock', lock, 0.4, 30), hookIn(t, 'cap', lock + 0.3, 0.45));
-    return <Frame k="Locks" t={t} vars={v} />;
+    return <Frame k="Locks" t={t} moves={{ 5: { opacity: ease(t, lock, 0.4) } }} vars={v} />;
 }
 
 /* ---------------------------------------------------------------- your names */
 export function Boxes() {
     const t = useTime(); const L = local('Boxes');
-    const cues = [L.W(23, 'old') - 0.2, L.W(23, 'retired') - 0.25, L.W(23, 'retired') + 0.35, L.W(23, 'typos') - 0.2];
+    const cues = [L.W(23, 'old') - 0.2, L.W(23, 'retired') - 0.25, L.W(23, 'product') + 0.1, L.W(23, 'your') - 0.1];
     const v: Vars = { ...hookIn(t, 'cap', 0.1, 0.45) };
     cues.forEach((c, i) => Object.assign(v, hookIn(t, `b${i}`, c, 0.45, 20)));
     Object.assign(v, hookIn(t, 'web', cues[1] + 0.9, 0.6, 0));
     const lbl: Record<number, CSSProperties> = { 3: enter(t, cues[0] + 0.2, 0.4), 6: enter(t, cues[1] + 0.2, 0.4), 9: enter(t, cues[2] + 0.2, 0.4), 12: enter(t, cues[3] + 0.2, 0.4) };
+    [1, 4, 7, 10].forEach((i, j) => { lbl[i] = { opacity: ease(t, cues[j], 0.45) }; });
     return <Frame k="Boxes" t={t} moves={lbl} vars={v} />;
 }
 /** The trip: the cab drives the route; at the junction the route bends somewhere else; "Recalculating…". */
@@ -281,7 +284,7 @@ export function Checker() {
 }
 export function Dashboard() {
     const t = useTime(); const L = local('Dashboard');
-    return <Frame k="Dashboard" t={t} moves={{ 1: enter(t, 0.8, 0.4) }} vars={{ ...hookIn(t, 'card', 0.1, 0.55, 16), ...hookIn(t, 'cap', L.W(27, 'type') - 0.3, 0.45) }} />;
+    return <Frame k="Dashboard" t={t} moves={{ 1: enter(t, 0.8, 0.4) }} vars={{ ...hookIn(t, 'card', 0.1, 0.55, 16), ...hookIn(t, 'cap', L.W(27, 'shows') - 0.2, 0.45) }} />;
 }
 
 /* ---------------------------------------------------------------- epilogue + sign-off */
@@ -289,14 +292,22 @@ export function Dashboard() {
 export function ExtraE() {
     const t = useTime(); const L = local('ExtraE');
     const nothing = L.W(29, 'nothing');
-    const press = L.VE(29) + 0.45;
+    const press = L.WE(29, 'nothing') + 0.7;
     const down = smooth(prog(t, press, press + 0.08)) * (1 - smooth(prog(t, press + 0.12, press + 0.3)));
     return <Frame k="ExtraE" t={t} moves={{ 1: { ...fx(smooth(prog(t, nothing + 0.1, nothing + 0.45)), 0, 10 * down, 1 - 0.03 * down), transformOrigin: '1450px 670px' } }}
         vars={{ ...hookIn(t, 'bar', 0.05, 0.5), ...hookIn(t, 'caret', 0, 0.2), ...hookIn(t, 'cap', nothing - 0.05, 0.4), '--o-x': 1 }} />;
 }
+/** "Amazon guards the typos of the name it chose": the locked typo cards come back (the Locks frame, already built). */
+export function Guards() {
+    const t = useTime();
+    const v: Vars = {};
+    ['k0', 'k1', 'k2', 'k3'].forEach((h, i) => Object.assign(v, hookIn(t, h, 0.1 + i * 0.12, 0.4)));
+    Object.assign(v, hookIn(t, 'lock', 0.7, 0.4, 30), { '--o-cap': 0 });
+    return <Frame k="Locks" scene="Guards" t={t} moves={{ 5: { opacity: ease(t, 0.7, 0.4) } }} vars={v} />;
+}
 export function Callback() {
     const t = useTime(); const L = local('Callback');
-    return <Frame k="Callback" t={t} vars={{ ...hookIn(t, 'p1', 0.1, 0.55, 16), ...hookIn(t, 'p2', 0.45, 0.55, 16), ...hookIn(t, 'cap', L.W(30, 'still') - 0.2, 0.5) }} />;
+    return <Frame k="Callback" t={t} vars={{ ...hookIn(t, 'p1', 0.1, 0.55, 16), ...hookIn(t, 'p2', 0.45, 0.55, 16), ...hookIn(t, 'cap', L.W(30, 'relentless') - 0.1, 0.5) }} />;
 }
 export function SignOff() {
     const t = useTime();
@@ -307,6 +318,6 @@ export function SignOff() {
 export const SCENE_COMPONENTS: Record<string, () => ReactElement> = {
     Hook, Glitch, Since, SeriesTitle, Ch1, Cadabra, Cadaver, Relentless, Chose, ThenNow, Plane, FaceDown, Ch2, Flip, SwingTag, Receipt, Collecting,
     Holder, OwnDoor, Bookmall, PickUp, Ch3, Typos, MissingO, Stamps, Map: MapScene, Clipping, Targeted, Locks, Boxes, Taxi, Home301, Checker, Dashboard,
-    Epilogue, ExtraE, Callback, SignOff,
+    Epilogue, ExtraE, Guards, Callback, SignOff,
 };
 

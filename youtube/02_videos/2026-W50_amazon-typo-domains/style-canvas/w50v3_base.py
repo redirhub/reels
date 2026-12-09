@@ -155,15 +155,16 @@ def computer(w=720):
 
 
 # ---------------------------------------------------------------- series devices
-def address_bar(text, w=900, size=56, dark=False, cursor=True, hook='', tail=''):
-    """Minimal and unbranded; the domain in Inter Medium; a trace-blue caret. tail: extra text after the domain."""
+def address_bar(text, w=900, size=56, dark=False, cursor=True, hook='', tail='', clip=''):
+    """Minimal and unbranded; the domain in Inter Medium; a trace-blue caret. tail: extra text after the domain.
+    clip: a write-in hook on the text (data-clipx), so the film can type it."""
     bg = GRAPH if dark else WHITE
     fg = WHITE if dark else CHAR
     cur = (f'<span data-o="caret" style="display: inline-block; width: 4px; height: {size * 1.1:.0f}px; margin-left: 8px; background: {BLUE}; '
            f'vertical-align: -0.2em"></span>') if cursor else ''
     return (f'<div{hook} style="width: {w}px; height: {size * 2:.0f}px; box-sizing: border-box; padding: 0 {size * 0.75:.0f}px; border-radius: {size:.0f}px; '
             f'background: {SHEEN}, {bg}; {lift(0.8)}; display: flex; align-items: center; overflow: hidden">'
-            f'<span style="font-size: {size}px; font-weight: 500; letter-spacing: -0.01em; color: {fg}; white-space: nowrap">{text}{tail}</span>{cur}</div>')
+            f'<span{f" data-clipx=\"{clip}\"" if clip else ""} style="display: inline-block; font-size: {size}px; font-weight: 500; letter-spacing: -0.01em; color: {fg}; white-space: nowrap">{text}{tail}</span>{cur}</div>')
 
 
 def thread(pts, hook='t', width=7, end=None, color=BLUE, x_bleed=False):

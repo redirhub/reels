@@ -55,8 +55,8 @@ const STARTS: [string, number][] = [
     ['Typos', at(17)],
     ['MissingO', at(19)],
     ['Stamps', word(19, 'dot', 2) - 0.15],
-    ['Map', at(20)],                          // "…a thousand dot C-M domains": the map of Cameroon
-    ['Clipping', word(20, 'people') - 0.15],  // "People heading for Walmart…": the researcher's clipping
+    ['Map', wordEnd(19, 'cameroon') + 0.35],  // Cameroon on the map, into "In 2018,"
+    ['Clipping', word(20, 'found') - 0.2],    // the researcher's clipping on "…found more than a thousand dot C-M domains"
     ['Targeted', at(21)],
     ['Locks', at(22)],
     ['Boxes', at(23)],
@@ -66,11 +66,13 @@ const STARTS: [string, number][] = [
     ['Dashboard', at(27)],
     ['Epilogue', card(28)[0]],
     ['ExtraE', at(28)],
-    ['Callback', at(30)],
+    ['Guards', at(30)],
+    ['Callback', word(30, 'not') - 0.15],
     ['SignOff', at(31)],
 ];
 export type SceneKey = (typeof STARTS)[number][0];
 export const SCENES: { key: string; from: number; to: number }[] = STARTS.map(([key, from], i) => ({ key, from, to: i + 1 < STARTS.length ? STARTS[i + 1][1] : TOTAL }));
 export const sceneOf = (key: string) => SCENES.find((s) => s.key === key)!;
 /** The Dictionary insert inside the Relentless scene: from "Relentless" to just before "registered" (2-3 s). */
-export const dictWindow = (): [number, number] => [word(7, 'relentless') - 0.1, word(7, 'registered') - 0.25];
+/** The dictionary insert: from "Relentless", held 2.4 s (text-hold rule), over the start of "He registered…". */
+export const dictWindow = (): [number, number] => [word(7, 'relentless') - 0.1, word(7, 'relentless') + 2.3];

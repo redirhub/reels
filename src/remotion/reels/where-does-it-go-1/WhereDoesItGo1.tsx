@@ -9,7 +9,7 @@ import { loadFont } from '@remotion/fonts';
 import { AbsoluteFill, Html5Audio, Sequence, staticFile, useVideoConfig } from 'remotion';
 import { Sfx, type SfxCue, type SfxSample } from '../../components/Sfx';
 import { SCENE_COMPONENTS } from './scenes';
-import { SCENES, TOTAL, voEnd, word } from './timeline';
+import { SCENES, TOTAL, word, wordEnd } from './timeline';
 
 // Inter (OFL), the film's only face.
 if (typeof document !== 'undefined') loadFont({ family: 'Inter', url: staticFile('fonts/inter-latin-wght-normal.woff2'), weight: '100 900', format: 'woff2' });
@@ -31,7 +31,7 @@ export const CUES: readonly SfxCue[] = [
     [word(15, 'error') - 0.15, SOUND.dead, 0.3],        // bookmall.com ends on an error page
     [word(19, 'cameroon'), SOUND.stamp, 0.4],           // the .cm postmark lands on "Cameroon"
     [word(25, 'three-oh-one') - 0.1, SOUND.home, 0.42], // every name points home with a 301
-    [voEnd(29) + 0.45, SOUND.dead, 0.32],               // the red X presses itself, a beat late
+    [wordEnd(29, 'nothing') + 0.7, SOUND.dead, 0.32],  // the red X presses itself, a beat after "Nothing."
 ];
 
 export function WhereDoesItGo1() {

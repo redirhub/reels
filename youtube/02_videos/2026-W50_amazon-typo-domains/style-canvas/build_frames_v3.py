@@ -35,7 +35,7 @@ def amz(x, y, w=440, h=240, hook='amz'):
 def _hook():
     # the full bar -> card layout, 1 of 3
     return frame('navy',
-                 place(120, 440, address_bar('relentless.com', w=820, size=60, dark=True), extra=' data-o="bar"')
+                 place(120, 440, address_bar('relentless.com', w=820, size=60, dark=True, clip='url'), extra=' data-o="bar"')
                  + thread([(960, 500), (1150, 480), (1330, 500)], hook='t1', end='arrive')
                  + amz(1320, 370, 480, 260))
 
