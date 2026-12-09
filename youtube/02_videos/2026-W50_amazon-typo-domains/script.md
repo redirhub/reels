@@ -1,84 +1,80 @@
 # W50 · Where Does It Go? #1 · "Type relentless.com and You Land on Amazon. Why?"
 
-Script **v2.2, 2026-12-08**: v2.1 (Leo, 2026-12-03) with Leo's pass-3 lines (beats 3, 14, 16, 27) and the fact fixes
-from the key-frame passes; every change is logged in `script-deltas.md` (pass 3), and v2.1 is kept there word for word. Words in [brackets] are ElevenLabs v4 delivery tags (performed, not spoken);
-"…" marks a breath; [pause] marks a held beat of about 0.8 s. Narrator: a warm, curious documentary voice at
-about 140 words a minute.
+Script **v3 · DRAFT for Leo, 2026-12-09**, rewritten after Leo's notes on the rough cut (5.2/10): the story
+now runs root → question → how it happened → twist → your names → reward, each part ending on the question the next one
+answers. RedirHub appears only in the last part, as the reward for watching to the end; no disclaimer; no chapter
+cards. v2.2 is kept word for word in `script-v2.2.md`. Words in [brackets] are ElevenLabs v4 delivery tags (performed,
+not spoken); "…" marks a breath. Target ≈ 3:00 at her natural pace (~165 wpm), pauses kept short.
 
-## A · The address
+## A · The trick (show it happening)
 
-**1.** [intrigued, softly] Type relentless dot com into your browser… [pause] Press enter.
+**1.** [playful, curious] Open a new tab. Type relentless dot com… and hit enter.
 
-**2.** [quietly amused] You're on Amazon.
+**2.** [surprised, amused] You're on Amazon.
 
-**3.** [matter-of-fact] Not a glitch. Not a hack. Somebody set that up on purpose… and hasn't let this name go since 1994.
+**3.** [knowing] Not a glitch. Amazon owns this name… and has pointed it at its own front door for more than thirty years.
 
-**4.** [warm, curious] We follow domains for a living. So we followed this one… and it led somewhere stranger than we expected.
+**4.** [intrigued, leaning in] So why would the biggest store on earth hang on to a word it never used?
 
-## B · The name that almost was
+## B · The root: the name it almost had
 
-**5.** [storytelling, slow] In 1994, Amazon wasn't called Amazon. It was called Cadabra… as in, abracadabra.
+**5.** [storytelling] Because in 1994, Amazon wasn't Amazon. Jeff Bezos called it Cadabra… as in abracadabra.
 
-**6.** [lightly amused] Then the company's lawyer pointed out a problem. Over the phone, Cadabra sounds a lot like… [pause] "cadaver."
+**6.** [amused] Until his lawyer heard it over the phone as "cadaver."
 
-**7.** [storytelling] So Jeff Bezos went looking for a new name. One on his list was Relentless. He registered relentless dot com.
+**7.** [storytelling] So Bezos wrote a list of new names. One of them was Relentless. That September, he registered relentless dot com.
 
-**8.** [thoughtful] He chose Amazon instead. But he never let the other name go.
+**8.** [thoughtful] He picked Amazon instead. But he never let relentless go. Or awake dot com, or browse dot com, two more names from that year. All three still lead to Amazon.
 
-**9.** [warm] More than thirty years later, relentless dot com still points to Amazon, through a redirect… a note on the door that says, "the shop is over there."
+**9.** [intrigued] Which raises the real question: why keep a name you don't use?
 
-**10.** [intrigued, lowering voice] And relentless wasn't the only name he kept.
+## C · Why you keep it
 
-## C · The other names
+**10.** [knowing] Because people still type it. A name doesn't stop working when you stop using it… and whoever holds it decides where those people end up.
 
-**11.** [curious] Awake dot com. Browse dot com. Two more early names… and they land on Amazon too.
+**11.** [playful] Amazon knows this better than anyone. Type Amazon with a letter missing. Two letters swapped. Every one lands back home, because Amazon owns them.
 
-**12.** [slow, suspicious] But look at the address they land on. There's a tag at the end… [pause] "awake dot com, dash twenty."
+**12.** [serious, low] Here's why it bothers. Drop the O from dot com and you get dot C-M: the internet ending of Cameroon.
 
-**13.** [matter-of-fact] That's an Amazon affiliate tag. It's the code a website uses to earn a commission on what you buy.
+**13.** [serious] In 2018, a security researcher found more than a thousand dot C-M lookalikes of Walmart, Chase and Costco. People who slipped landed on fake virus alerts.
 
-**14.** [dry, knowing] So who's collecting? [pause] We looked up who holds awake dot com… [beat] Amazon. [lightly] The tag is on Amazon's own door. Why it's there… we couldn't find out.
+**14.** [matter-of-fact] And in 2024, Amazon was among the three brands copied most. So it holds those doors first. Even amazon dot C-M takes you home.
 
-**15.** [softly] And a third early name, bookmall dot com, now goes nowhere. It ends on an error page.
+## D · The twist
 
-**16.** [quiet, reflective] That's the part nobody thinks about. A name you let go doesn't just disappear… [pause] someone else can pick it up.
+**15.** [setting up] So Amazon guards every way you could mistype its name. We wondered… does it guard the name it almost had?
 
-## D · What Amazon holds on to
+**16.** [deadpan] We typed relentless one S short.
 
-**17.** [curious, picking up] So what does Amazon keep? [pause] Its own mistakes.
+**17.** [beat] Not Amazon. A for-sale page. Somebody registered relentles dot com last year, and it's on the market. The other typos we tried? Parked pages. Not one leads to Amazon.
 
-**18.** [playful] Type Amazon missing the A. Missing the O. Two letters swapped. Every one of them… lands back home.
-
-**19.** [intrigued, slow] And one more. Amazon dot C-M. [pause] That's not a typo of Amazon. It's a typo of dot com, with the O left out… Dot C-M is the country ending for Cameroon.
-
-**20.** [serious, low] In 2018, a security researcher found more than a thousand dot C-M domains, waiting for exactly that slip. People heading for Walmart, Chase or Costco… were bombarded with malware alerts instead.
-
-**21.** [matter-of-fact] And in a 2024 study of lookalike domains, Amazon was among the top three targeted brands.
-
-**22.** [thoughtful] So Amazon locks those doors… before someone else can hang a fake sign on them.
+**18.** [wry] Relentless never became the name. It's still the address… just not every spelling of it.
 
 ## E · Your names
 
-**23.** [warm, turning to the viewer] You're not Amazon. But you have names like these. An old brand. A retired product. Your typos.
+**19.** [warm, turning to the viewer] You're not Amazon. But you have names like these. An old brand. A product you retired. The typos of your own name.
 
-**24.** [thoughtful] Someone types each one, someday. [pause] Where does it take them?
+**20.** [thoughtful] Someone still types them. The only question is… where do they go?
 
-**25.** [friendly, clear] Point each one home, with a permanent redirect… a 301.
+## F · The reward
 
-**26.** [reassuring] If your registrar's forwarding does that, you're set. Check any domain in our free Redirect Checker.
+**21.** [warm] That's the question we follow for a living. We're RedirHub. Every trace in this video, you can run yourself, free, in our Redirect Checker.
 
-**27.** [warm, confident] And if you hold dozens of names, RedirHub points them all home, padlock on… and shows you which ones people still type.
+**22.** [confident] And when a name leads nowhere, RedirHub points it home, padlock on.
 
-## F · Close
+**23.** [friendly] Which domain should we follow next? Tell us in the comments.
 
-**28.** [lightly, setting up a joke] One last trace. We typed relentless with an extra E. [pause] An easy slip to make.
+---
 
-**29.** [deadpan] Nothing. That domain doesn't exist.
+### Facts behind v3 (fact-check-claude.md, live checks Dec 8-9)
 
-**30.** [warm, slow] Amazon guards the typos of the name it chose. Not the name it almost had… [pause] Relentless never became the name. But it's still the address.
-
-## Sign-off
-
-**31.** [warm, signing off] This was Where Does It Go. We're RedirHub, and we follow domains for a living.
-
-**32.** [friendly, inviting] Which one should we follow next? Tell us in the comments.
+| Beat | Claim | Source |
+|---|---|---|
+| 1-3 | relentless.com → Amazon; held by Amazon Technologies since 1994-09-25 ("more than thirty years") | trace + RDAP, Dec 8-9 |
+| 5-7 | Cadabra; the lawyer (Todd Tarbert) heard "cadaver"; Relentless on the list; registered Sept 1994 | Stone, *The Everything Store*, ch. 2; CNBC 2019 |
+| 8 | awake.com, browse.com: 1994 names, both lead to Amazon | Stone ch. 2; RDAP 1994-09-20; trace |
+| 11 | amzon / amazn / amaozn / amazom → amazon.com, held by Amazon Technologies | RDAP + trace |
+| 12-13 | .cm = Cameroon; 2018: 1,000+ .cm lookalikes of Walmart, Chase, Costco…, visitors "bombarded with malware alerts" | IANA; KrebsOnSecurity 2018-03-29 (researcher Matthew Chambers) |
+| 14 | 2024: Amazon among the top three targeted brands; amazon.cm forwards to amazon.com (holder not public, so we don't say Amazon owns it) | Zscaler ThreatLabz 2024-09-10; trace |
+| 16-17 | relentles.com: registered 2025-11-07 (DropCatch), lands on a HugeDomains for-sale page; relentlss.com, relentlesss.com: parked; relentess.com: ad parking; none → Amazon | RDAP + trace, Dec 9 |
+| 21-22 | free Redirect Checker; RedirHub points names home with HTTPS | Approved claims (checked for v2.2) |

@@ -7,11 +7,11 @@
    3,
    4
   ],
-  "text": "[intrigued, gently] Type relentless dot com into your browser… [pause] Press enter. [gently amused] You're on Amazon. [matter-of-fact] Not a glitch. Not a hack. Somebody set that up on purpose… and hasn't let this name go since 1994. [warm, curious] We follow domains for a living. So we followed this one… and it led somewhere stranger than we expected.",
+  "text": "[playful, curious] Open a new tab. Type relentless dot com… and hit enter. [surprised, amused] You're on Amazon. [knowing] Not a glitch. Amazon owns this name… and has pointed it at its own front door for more than thirty years. [intrigued, leaning in] So why would the biggest store on earth hang on to a word it never used?",
   "script": [
    {
     "beat": 1,
-    "text": "Type relentless dot com into your browser… Press enter."
+    "text": "Open a new tab. Type relentless dot com… and hit enter."
    },
    {
     "beat": 2,
@@ -19,11 +19,11 @@
    },
    {
     "beat": 3,
-    "text": "Not a glitch. Not a hack. Somebody set that up on purpose… and hasn't let this name go since 1994."
+    "text": "Not a glitch. Amazon owns this name… and has pointed it at its own front door for more than thirty years."
    },
    {
     "beat": 4,
-    "text": "We follow domains for a living. So we followed this one… and it led somewhere stranger than we expected."
+    "text": "So why would the biggest store on earth hang on to a word it never used?"
    }
   ],
   "words": 51
@@ -33,229 +33,139 @@
   "beats": [
    5,
    6,
-   7
+   7,
+   8,
+   9
   ],
-  "text": "[storytelling, slow] In 1994, Amazon wasn't called Amazon. It was called Cadabra… as in, abracadabra. [lightly amused] Then the company's lawyer pointed out a problem. Over the phone, Cadabra sounds a lot like… [pause] \"cadaver.\" [storytelling] So Jeff Bezos went looking for a new name. One on his list was Relentless. He registered relentless dot com.",
+  "text": "[storytelling] Because in 1994, Amazon wasn't Amazon. Jeff Bezos called it Cadabra… as in abracadabra. [amused] Until his lawyer heard it over the phone as \"cadaver.\" [storytelling] So Bezos wrote a list of new names. One of them was Relentless. That September, he registered relentless dot com. [thoughtful] He picked Amazon instead. But he never let relentless go. Or awake dot com, or browse dot com, two more names from that year. All three still lead to Amazon. [intrigued] Which raises the real question: why keep a name you don't use?",
   "script": [
    {
     "beat": 5,
-    "text": "In 1994, Amazon wasn't called Amazon. It was called Cadabra… as in, abracadabra."
+    "text": "Because in 1994, Amazon wasn't Amazon. Jeff Bezos called it Cadabra… as in abracadabra."
    },
    {
     "beat": 6,
-    "text": "Then the company's lawyer pointed out a problem. Over the phone, Cadabra sounds a lot like… \"cadaver.\""
+    "text": "Until his lawyer heard it over the phone as \"cadaver.\""
    },
    {
     "beat": 7,
-    "text": "So Jeff Bezos went looking for a new name. One on his list was Relentless. He registered relentless dot com."
+    "text": "So Bezos wrote a list of new names. One of them was Relentless. That September, he registered relentless dot com."
+   },
+   {
+    "beat": 8,
+    "text": "He picked Amazon instead. But he never let relentless go. Or awake dot com, or browse dot com, two more names from that year. All three still lead to Amazon."
+   },
+   {
+    "beat": 9,
+    "text": "Which raises the real question: why keep a name you don't use?"
    }
   ],
-  "words": 50
+  "words": 86
  },
  {
   "id": "p03",
   "beats": [
-   8,
-   9,
-   10
+   10,
+   11,
+   12,
+   13,
+   14
   ],
-  "text": "[thoughtful] He chose Amazon instead. But he never let the other name go. [warm] More than thirty years later, relentless dot com still points to Amazon, through a redirect… a note on the door that says, \"the shop is over there.\" [intrigued, lowering voice] And relentless wasn't the only name he kept.",
+  "text": "[knowing] Because people still type it. A name doesn't stop working when you stop using it… and whoever holds it decides where those people end up. [playful] Amazon knows this better than anyone. Type Amazon with a letter missing. Two letters swapped. Every one lands back home, because Amazon owns them. [serious, low] Here's why it bothers. Drop the O from dot com and you get dot C-M: the internet ending of Cameroon. [serious] In 2018, a security researcher found more than a thousand dot C-M lookalikes of Walmart, Chase and Costco. People who slipped landed on fake virus alerts. [matter-of-fact] And in 2024, Amazon was among the three brands copied most. So it holds those doors first. Even amazon dot C-M takes you home.",
   "script": [
    {
-    "beat": 8,
-    "text": "He chose Amazon instead. But he never let the other name go."
-   },
-   {
-    "beat": 9,
-    "text": "More than thirty years later, relentless dot com still points to Amazon, through a redirect… a note on the door that says, \"the shop is over there.\""
-   },
-   {
     "beat": 10,
-    "text": "And relentless wasn't the only name he kept."
+    "text": "Because people still type it. A name doesn't stop working when you stop using it… and whoever holds it decides where those people end up."
+   },
+   {
+    "beat": 11,
+    "text": "Amazon knows this better than anyone. Type Amazon with a letter missing. Two letters swapped. Every one lands back home, because Amazon owns them."
+   },
+   {
+    "beat": 12,
+    "text": "Here's why it bothers. Drop the O from dot com and you get dot C-M: the internet ending of Cameroon."
+   },
+   {
+    "beat": 13,
+    "text": "In 2018, a security researcher found more than a thousand dot C-M lookalikes of Walmart, Chase and Costco. People who slipped landed on fake virus alerts."
+   },
+   {
+    "beat": 14,
+    "text": "And in 2024, Amazon was among the three brands copied most. So it holds those doors first. Even amazon dot C-M takes you home."
    }
   ],
-  "words": 47
+  "words": 119
  },
  {
   "id": "p04",
   "beats": [
-   11,
-   12,
-   13
+   15,
+   16,
+   17,
+   18
   ],
-  "text": "[curious] Awake dot com. Browse dot com. Two more early names… and they land on Amazon too. [slow, suspicious] But look at the address they land on. There's a tag at the end… [pause] \"awake dot com, dash twenty.\" [matter-of-fact] That's an Amazon affiliate tag. It's the code a website uses to earn a commission on what you buy.",
+  "text": "[setting up] So Amazon guards every way you could mistype its name. We wondered… does it guard the name it almost had? [deadpan] We typed relentless one S short. [short pause] Not Amazon. A for-sale page. Somebody registered relentles dot com last year, and it's on the market. The other typos we tried? Parked pages. Not one leads to Amazon. [wry] Relentless never became the name. It's still the address… just not every spelling of it.",
   "script": [
    {
-    "beat": 11,
-    "text": "Awake dot com. Browse dot com. Two more early names… and they land on Amazon too."
+    "beat": 15,
+    "text": "So Amazon guards every way you could mistype its name. We wondered… does it guard the name it almost had?"
    },
    {
-    "beat": 12,
-    "text": "But look at the address they land on. There's a tag at the end… \"awake dot com, dash twenty.\""
+    "beat": 16,
+    "text": "We typed relentless one S short."
    },
    {
-    "beat": 13,
-    "text": "That's an Amazon affiliate tag. It's the code a website uses to earn a commission on what you buy."
+    "beat": 17,
+    "text": "Not Amazon. A for-sale page. Somebody registered relentles dot com last year, and it's on the market. The other typos we tried? Parked pages. Not one leads to Amazon."
+   },
+   {
+    "beat": 18,
+    "text": "Relentless never became the name. It's still the address… just not every spelling of it."
    }
   ],
-  "words": 54
+  "words": 70
  },
  {
   "id": "p05",
   "beats": [
-   14,
-   15,
-   16
+   19,
+   20
   ],
-  "text": "[dry, knowing] So who's collecting? [pause] We looked up who holds awake dot com… [short pause] Amazon. [lightly] The tag is on Amazon's own door. Why it's there… we couldn't find out. [gently] And a third early name, bookmall dot com, now goes nowhere. It ends on an error page. [calm, reflective] That's the part nobody thinks about. A name you let go doesn't just disappear… [pause] someone else can pick it up.",
+  "text": "[warm, turning to the viewer] You're not Amazon. But you have names like these. An old brand. A product you retired. The typos of your own name. [thoughtful] Someone still types them. The only question is… where do they go?",
   "script": [
    {
-    "beat": 14,
-    "text": "So who's collecting? We looked up who holds awake dot com… Amazon. The tag is on Amazon's own door. Why it's there… we couldn't find out."
+    "beat": 19,
+    "text": "You're not Amazon. But you have names like these. An old brand. A product you retired. The typos of your own name."
    },
    {
-    "beat": 15,
-    "text": "And a third early name, bookmall dot com, now goes nowhere. It ends on an error page."
-   },
-   {
-    "beat": 16,
-    "text": "That's the part nobody thinks about. A name you let go doesn't just disappear… someone else can pick it up."
+    "beat": 20,
+    "text": "Someone still types them. The only question is… where do they go?"
    }
   ],
-  "words": 63
+  "words": 34
  },
  {
   "id": "p06",
   "beats": [
-   17,
-   18,
-   19
-  ],
-  "text": "[curious, picking up] So what does Amazon keep? [pause] Its own mistakes. [playful] Type Amazon missing the A. Missing the O. Two letters swapped. Every one of them… lands back home. [intrigued, slow] And one more. Amazon dot C-M. [pause] That's not a typo of Amazon. It's a typo of dot com, with the O left out… Dot C-M is the country ending for Cameroon.",
-  "script": [
-   {
-    "beat": 17,
-    "text": "So what does Amazon keep? Its own mistakes."
-   },
-   {
-    "beat": 18,
-    "text": "Type Amazon missing the A. Missing the O. Two letters swapped. Every one of them… lands back home."
-   },
-   {
-    "beat": 19,
-    "text": "And one more. Amazon dot C-M. That's not a typo of Amazon. It's a typo of dot com, with the O left out… Dot C-M is the country ending for Cameroon."
-   }
-  ],
-  "words": 57
- },
- {
-  "id": "p07",
-  "beats": [
-   20,
    21,
-   22
+   22,
+   23
   ],
-  "text": "[serious, low] In 2018, a security researcher found more than a thousand dot C-M domains, waiting for exactly that slip. People heading for Walmart, Chase or Costco… were bombarded with malware alerts instead. [matter-of-fact] And in a 2024 study of lookalike domains, Amazon was among the top three targeted brands. [thoughtful] So Amazon locks those doors… before someone else can hang a fake sign on them.",
+  "text": "[warm] That's the question we follow for a living. We're Redir Hub. Every trace in this video, you can run yourself, free, in our Redirect Checker. [confident] And when a name leads nowhere, Redir Hub points it home, padlock on. [friendly] Which domain should we follow next? Tell us in the comments.",
   "script": [
-   {
-    "beat": 20,
-    "text": "In 2018, a security researcher found more than a thousand dot C-M domains, waiting for exactly that slip. People heading for Walmart, Chase or Costco… were bombarded with malware alerts instead."
-   },
    {
     "beat": 21,
-    "text": "And in a 2024 study of lookalike domains, Amazon was among the top three targeted brands."
+    "text": "That's the question we follow for a living. We're RedirHub. Every trace in this video, you can run yourself, free, in our Redirect Checker."
    },
    {
     "beat": 22,
-    "text": "So Amazon locks those doors… before someone else can hang a fake sign on them."
-   }
-  ],
-  "words": 62
- },
- {
-  "id": "p08",
-  "beats": [
-   23,
-   24,
-   25
-  ],
-  "text": "[warm, turning to the viewer] You're not Amazon. But you have names like these. An old brand. A retired product. Your typos. [thoughtful] Someone types each one, someday. [pause] Where does it take them? [friendly, clear] Point each one home, with a permanent redirect… a three-oh-one.",
-  "script": [
+    "text": "And when a name leads nowhere, RedirHub points it home, padlock on."
+   },
    {
     "beat": 23,
-    "text": "You're not Amazon. But you have names like these. An old brand. A retired product. Your typos."
-   },
-   {
-    "beat": 24,
-    "text": "Someone types each one, someday. Where does it take them?"
-   },
-   {
-    "beat": 25,
-    "text": "Point each one home, with a permanent redirect… a 301."
+    "text": "Which domain should we follow next? Tell us in the comments."
    }
   ],
-  "words": 37
- },
- {
-  "id": "p09",
-  "beats": [
-   26,
-   27
-  ],
-  "text": "[reassuring] If your registrar's forwarding does that, you're set. Check any domain in our free Redirect Checker. [warm, confident] And if you hold dozens of names, Redir Hub points them all home, padlock on… and shows you which ones people still type.",
-  "script": [
-   {
-    "beat": 26,
-    "text": "If your registrar's forwarding does that, you're set. Check any domain in our free Redirect Checker."
-   },
-   {
-    "beat": 27,
-    "text": "And if you hold dozens of names, RedirHub points them all home, padlock on… and shows you which ones people still type."
-   }
-  ],
-  "words": 38
- },
- {
-  "id": "p10",
-  "beats": [
-   28,
-   29,
-   30
-  ],
-  "text": "[lightly, setting up a joke] One last trace. We typed relentless with an extra E. [pause] An easy slip to make. [deadpan] Nothing. That domain doesn't exist. [warm, slow] Amazon guards the typos of the name it chose. Not the name it almost had… [pause] Relentless never became the name. But it's still the address.",
-  "script": [
-   {
-    "beat": 28,
-    "text": "One last trace. We typed relentless with an extra E. An easy slip to make."
-   },
-   {
-    "beat": 29,
-    "text": "Nothing. That domain doesn't exist."
-   },
-   {
-    "beat": 30,
-    "text": "Amazon guards the typos of the name it chose. Not the name it almost had… Relentless never became the name. But it's still the address."
-   }
-  ],
-  "words": 45
- },
- {
-  "id": "p11",
-  "beats": [
-   31,
-   32
-  ],
-  "text": "[warm, signing off] This was… Where Does It Go. [short pause] We're Redir Hub, and we follow domains for a living. [pause] [friendly, inviting] Which one should we follow next? Tell us in the comments.",
-  "script": [
-   {
-    "beat": 31,
-    "text": "This was Where Does It Go. We're RedirHub, and we follow domains for a living."
-   },
-   {
-    "beat": 32,
-    "text": "Which one should we follow next? Tell us in the comments."
-   }
-  ],
-  "words": 26
+  "words": 47
  }
 ]

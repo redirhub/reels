@@ -24,8 +24,9 @@ SR = 44100
 sys.path.insert(0, HERE)
 from make_passages import beats as SCRIPT, tagfix, SAY, plain  # noqa: E402
 
-P = json.load(open(os.path.join(HERE, 'passages.json')))
 PICKS = json.load(open(os.path.join(HERE, 'picks.json')))
+# passages with a pick, in order (a partial build, e.g. the opening alone, covers the passages picked so far)
+P = [p for p in json.load(open(os.path.join(HERE, 'passages.json'))) if p['id'] in PICKS]
 LAYOUT = json.load(open(os.path.join(HERE, 'layout.json')))
 
 
@@ -72,9 +73,11 @@ def room_tone(clips):
             r = float(np.sqrt(np.mean(y[i:i + n] ** 2)))
             if 0 < r < best:
                 best, seg = r, y[i:i + n].copy()
-    if seg is None or best < 1e-6:   # digital silence in every take: a floor at -78 dBFS keeps joins from going dead
+    # digital silence in every take, or no silent stretch at all (the quietest 0.4 s is still speech): a floor at -78 dBFS
+    if seg is None or best < 1e-6 or 20 * np.log10(best) > -65:
         rng = np.random.default_rng(50)
         seg = (rng.standard_normal(int(0.4 * SR)) * 10 ** (-78 / 20)).astype(np.float32)
+        return seg, -78.0
     return seg, 20 * np.log10(max(best, 1e-9))
 
 
@@ -119,7 +122,7 @@ def cap_gaps(y, W, cap):
 
 def main():
     extra = {int(k): v for k, v in LAYOUT['extraAfter'].items()}
-    card = LAYOUT['chapterBreath']
+    breath = {int(k): v for k, v in LAYOUT.get('breathBefore', {}).items()}
     lead = LAYOUT['leadIn']
     hold = LAYOUT['endHold']
     clips, aligned = {}, {}
@@ -149,8 +152,8 @@ def main():
                     g[i0:i1] = 0.5; g[i0:i0 + r] = np.linspace(1, 0.5, r); g[i1 - r:i1] = np.linspace(0.5, 1, r)
         y = y * g
         # chapter-card breath before this passage
-        if p['beats'][0] in (5, 11, 17, 28):
-            out = xjoin(out, tone(seg, card))
+        if p['beats'][0] in breath:
+            out = xjoin(out, tone(seg, breath[p['beats'][0]]))
         # cut the passage at the beats that get extra air, inside the silence between their words
         cuts = [0.0]
         for (n, ws), (_, nxt) in zip(per, per[1:]):
@@ -187,7 +190,7 @@ def main():
     gaps = []
     allw = [(b['n'], w) for b in beats for w in b['words']]
     for (n1, a), (n2, b2) in zip(allw, allw[1:]):
-        if n2 not in (5, 11, 17, 28) or n1 == n2:
+        if n2 not in breath or n1 == n2:
             gaps.append((round(b2['s'] - a['e'], 3), n1, n2))
     gaps.sort(reverse=True)
     wav = os.path.join('/tmp', 'w50-vo-raw.wav')

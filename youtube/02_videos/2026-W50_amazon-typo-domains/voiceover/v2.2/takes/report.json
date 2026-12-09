@@ -1,0 +1,625 @@
+{
+ "p01-t1": {
+  "match": 0.99,
+  "spread_st": 13.5,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 19.12,
+  "wpm": 166.3,
+  "max_gap": 1.12,
+  "peak": 0.649,
+  "heard": "Type  relentless .com  into  your  browser,  press  enter,  you're  on  amazon.  Not  a  glitch,  not  a  hack.  Somebody  set  that  up  on  purpose  and  hasn't  let  this  name  go  since  1994.  We  follow  domains  for  a  living,  so  we  followed  this  one  and  it  led  somewhere  stranger  than  we  expected.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p01-t2": {
+  "match": 0.99,
+  "spread_st": 16.16,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 19.12,
+  "wpm": 166.3,
+  "max_gap": 1.04,
+  "peak": 0.716,
+  "heard": "Type  relentless .com  into  your  browser,  press  enter.  You're  on  amazon.  Not  a  glitch,  not  a  hack.  Somebody  set  that  up  on  purpose  and  hasn't  let  this  name  go  since  1994.  We  follow  domains  for  a  living,  so  we  followed  this  one  and  it  led  somewhere  stranger  than  we  expected.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p01-t3": {
+  "match": 0.99,
+  "spread_st": 12.67,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 19.36,
+  "wpm": 164.3,
+  "max_gap": 1.1,
+  "peak": 0.746,
+  "heard": "Type  relentless .com  into  your  browser,  press  enter,  you're  on  amazon.  Not  a  glitch,  not  a  hack.  Somebody  set  that  up  on  purpose  and  hasn't  let  this  name  go  since  1994.  We  follow  domains  for  a  living,  so  we  followed  this  one  and  it  led  somewhere  stranger  than  we  expected.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p02-t1": {
+  "match": 0.99,
+  "spread_st": 12.17,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 22.88,
+  "wpm": 136.4,
+  "max_gap": 0.9,
+  "peak": 0.676,
+  "heard": "In  1994,  Amazon  wasn't  called  Amazon.  It  was  called  Cadabra,  as  in  Abracadabra.  Then  the  company's  lawyer  pointed  out  a  problem.  Over  the  phone,  Cadabra  sounds  a  lot  like  cadaver.  So,  Jeff  Bezos  went  looking  for  a  new  name.  One  on  his  list  was  Relentless.  He  registered  relentless .com.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p02-t2": {
+  "match": 0.99,
+  "spread_st": 12.74,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 23.12,
+  "wpm": 134.9,
+  "max_gap": 0.96,
+  "peak": 0.643,
+  "heard": "In  1994,  Amazon  wasn't  called  Amazon.  It  was  called  Cadabra,  as  in  abracadabra.  Then  the  company's  lawyer  pointed  out  a  problem.  Over  the  phone,  Cadabra  sounds  a  lot  like  cadaver.  So  Jeff  Bezos  went  looking  for  a  new  name.  One  on  his  list  was  relentless.  He  registered  relentless .com.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p02-t3": {
+  "match": 0.99,
+  "spread_st": 13.84,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 22.72,
+  "wpm": 137.3,
+  "max_gap": 0.86,
+  "peak": 0.576,
+  "heard": "In  1994,  Amazon  wasn't  called  Amazon.  It  was  called  Cadabra,  as  in  abracadabra.  Then  the  company's  lawyer  pointed  out  a  problem.  Over  the  phone,  Cadabra  sounds  a  lot  like  cadaver.  So  Jeff  Bezos  went  looking  for  a  new  name.  One  on  his  list  was  Relentless.  He  registered  relentless .com.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p03-t1": {
+  "match": 0.968,
+  "spread_st": 18.69,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 16.64,
+  "wpm": 169.5,
+  "max_gap": 0.72,
+  "peak": 0.635,
+  "heard": "He  chose  Amazon  instead,  but  he  never  let  the  other  name  go.  More  than  30  years  later,  relentless .com  still  points  to  Amazon  through  a  redirect,  a  note  on  the  door  that  says,  the  shop  is  over  there.  And  relentless  wasn't  the  only  name  he  kept.",
+  "diff": [
+   "- thirty",
+   "+ 30",
+   "- dot"
+  ]
+ },
+ "p03-t2": {
+  "match": 0.968,
+  "spread_st": 13.84,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 16.56,
+  "wpm": 170.3,
+  "max_gap": 0.8,
+  "peak": 0.573,
+  "heard": "He  chose  Amazon  instead,  but  he  never  let  the  other  name  go.  More  than  30  years  later,  relentless .com  still  points  to  Amazon  through  a  redirect,  a  note  on  the  door  that  says,  the  shop  is  over  there.  And  relentless  wasn't  the  only  name  he  kept.",
+  "diff": [
+   "- thirty",
+   "+ 30",
+   "- dot"
+  ]
+ },
+ "p03-t3": {
+  "match": 0.968,
+  "spread_st": 17.58,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 16.32,
+  "wpm": 172.8,
+  "max_gap": 0.74,
+  "peak": 0.575,
+  "heard": "He  chose  Amazon  instead,  but  he  never  let  the  other  name  go.  More  than  30  years  later,  relentless .com  still  points  to  Amazon  through  a  redirect,  a  note  on  the  door  that  says,  the  shop  is  over  there.  And  relentless  wasn't  the  only  name  he  kept.",
+  "diff": [
+   "- thirty",
+   "+ 30",
+   "- dot"
+  ]
+ },
+ "p04-t1": {
+  "match": 0.962,
+  "spread_st": 17.88,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 19.6,
+  "wpm": 165.3,
+  "max_gap": 0.82,
+  "peak": 0.547,
+  "heard": "awake .com,  browse .com,  two  more  early  names  and  they  land  on  amazon  too.  But  look  at  the  address  they  land  on.  There's  a  tag  at  the  end.  awake .com -20.  That's  an  amazon  affiliate  tag.  It's  the  code  a  website  uses  to  earn  a  commission  on  what  you  buy.",
+  "diff": [
+   "- dot",
+   "- dot",
+   "- dot",
+   "- dash"
+  ]
+ },
+ "p04-t2": {
+  "match": 0.962,
+  "spread_st": 18.09,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 18.64,
+  "wpm": 173.8,
+  "max_gap": 0.74,
+  "peak": 0.594,
+  "heard": "awake .com,  browse .com,  two  more  early  names,  and  they  land  on  amazon  too,  but  look  at  the  address  they  land  on.  There's  a  tag  at  the  end,  awake .com -20.  That's  an  amazon  affiliate  tag.  It's  the  code  a  website  uses  to  earn  a  commission  on  what  you  buy.",
+  "diff": [
+   "- dot",
+   "- dot",
+   "- dot",
+   "- dash"
+  ]
+ },
+ "p04-t3": {
+  "match": 0.962,
+  "spread_st": 24.0,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 18.8,
+  "wpm": 172.3,
+  "max_gap": 0.72,
+  "peak": 0.574,
+  "heard": "awake .com,  browse .com,  two  more  early  names,  and  they  land  on  amazon  too,  but  look  at  the  address  they  land  on,  there's  a  tag  at  the  end,  awake .com -20,  that's  an  amazon  affiliate  tag,  it's  the  code  a  website  uses  to  earn  a  commission  on  what  you  buy.",
+  "diff": [
+   "- dot",
+   "- dot",
+   "- dot",
+   "- dash"
+  ]
+ },
+ "p05-t1": {
+  "match": 0.984,
+  "spread_st": 11.02,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 24.16,
+  "wpm": 156.5,
+  "max_gap": 1.22,
+  "peak": 0.554,
+  "heard": "So  who's  collecting?  We  looked  up  who  holds  awake .com.  Amazon.  The  tag  is  on  amazon's  own  door.  Why  it's  there,  we  couldn't  find  out.  And  a  third  early  name,  bookmall .com,  now  goes  nowhere.  It  ends  on  an  error  page.  That's  the  part  nobody  thinks  about.  A  name  you  let  go  doesn't  just  disappear.  Someone  else  can  pick  it  up.",
+  "diff": [
+   "- dot",
+   "- dot"
+  ]
+ },
+ "p05-t2": {
+  "match": 0.951,
+  "spread_st": 10.25,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 24.56,
+  "wpm": 153.9,
+  "max_gap": 1.32,
+  "peak": 0.66,
+  "heard": "So  who's  collecting?  We  looked  up  whoholdsawake .com.  Amazon.  The  tag  is  on  Amazon's  own  door.  Why  it's  there,  we  couldn't  find  out.  And  a  third  early  name,  bookmall .com,  now  goes  nowhere.  It  ends  on  an  error  page.  That's  the  part  nobody  thinks  about.  A  name  you  let  go  doesn't  just  disappear.  Someone  else  can  pick  it  up.",
+  "diff": [
+   "+ whoholdsawake",
+   "- who",
+   "- holds",
+   "- awake",
+   "- dot",
+   "- dot"
+  ]
+ },
+ "p05-t3": {
+  "match": 0.951,
+  "spread_st": 13.31,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 24.24,
+  "wpm": 155.9,
+  "max_gap": 1.36,
+  "peak": 0.535,
+  "heard": "So,  who's  collecting?  We  looked  up  whoholdsawake .com,  Amazon.  The  tag  is  on  Amazon's  own  door.  Why  it's  there,  we  couldn't  find  out.  And  a  third  early  name,  bookmall .com,  now  goes  nowhere.  It  ends  on  an  error  page.  That's  the  part  nobody  thinks  about.  A  name  you  let  go  doesn't  just  disappear.  Someone  else  can  pick  it  up.",
+  "diff": [
+   "+ whoholdsawake",
+   "- who",
+   "- holds",
+   "- awake",
+   "- dot",
+   "- dot"
+  ]
+ },
+ "p06-t1": {
+  "match": 0.763,
+  "spread_st": 9.8,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 23.92,
+  "wpm": 148.0,
+  "max_gap": 8.66,
+  "peak": 0.61,
+  "heard": "So  what  does  Amazon  keep?  Its  own  mistakes.  Type  Amazon  missing  the  A.  Missing  the  O.  Two  letters  swapped.  Every  one  of  them  lands  back  home.  And  one  more.  Amazon .cm.  That's  not  a  country  ending  for  Cameroon.",
+  "diff": [
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "- typo",
+   "- of",
+   "- amazon",
+   "- it's",
+   "- a",
+   "- typo",
+   "- of",
+   "- dot",
+   "- com",
+   "- with",
+   "- the",
+   "- o",
+   "- left",
+   "- out",
+   "- dot",
+   "- c"
+  ]
+ },
+ "p06-t2": {
+  "match": 0.75,
+  "spread_st": 8.18,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 23.44,
+  "wpm": 151.0,
+  "max_gap": 9.26,
+  "peak": 0.679,
+  "heard": "So  what  does  Amazon  keep?  Its  own  mistakes.  Type  Amazon  missing  the  A.  Missing  the  O.  Two  letters  swapped.  Every  one  of  them  lands  back  home.  And  one  more.  Amazon .cm.  That's  not  the  ending  for  Cameroon.",
+  "diff": [
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "- a",
+   "- typo",
+   "- of",
+   "- amazon",
+   "- it's",
+   "- a",
+   "- typo",
+   "- of",
+   "- dot",
+   "- com",
+   "- with",
+   "- o",
+   "- left",
+   "- out",
+   "- dot",
+   "- c"
+  ]
+ },
+ "p06-t3": {
+  "match": 0.763,
+  "spread_st": 8.8,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 23.84,
+  "wpm": 148.5,
+  "max_gap": 8.7,
+  "peak": 0.727,
+  "heard": "So  what  does  Amazon  keep?  Its  own  mistakes.  Type  Amazon  missing  the  A.  Missing  the  O.  Two  letters  swapped.  Every  one  of  them  lands  back  home.  And  one  more.  Amazon .cm.  That's  not  a  country  ending  for  Cameroon.",
+  "diff": [
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "- typo",
+   "- of",
+   "- amazon",
+   "- it's",
+   "- a",
+   "- typo",
+   "- of",
+   "- dot",
+   "- com",
+   "- with",
+   "- the",
+   "- o",
+   "- left",
+   "- out",
+   "- dot",
+   "- c"
+  ]
+ },
+ "p07-t1": {
+  "match": 0.947,
+  "spread_st": 19.98,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 24.48,
+  "wpm": 161.8,
+  "max_gap": 0.84,
+  "peak": 0.557,
+  "heard": "In  2018,  a  security  researcher  found  more  than  a  thousand  .cm  domains,  waiting  for  exactly  that  slip.  People  heading  for  Walmart,  Chase,  or  Costco  were  bombarded  with  malware  alerts  instead.  And  in  a  2024  study  of  look -alike  domains,  Amazon  was  among  the  top  three  targeted  brands.  So  Amazon  locks  those  doors  before  someone  else  can  hang  a  fake  sign  on  them.",
+  "diff": [
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "- lookalike",
+   "+ look",
+   "+ alike"
+  ]
+ },
+ "p07-t2": {
+  "match": 0.947,
+  "spread_st": 19.25,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 24.72,
+  "wpm": 160.2,
+  "max_gap": 0.82,
+  "peak": 0.596,
+  "heard": "In  2018,  a  security  researcher  found  more  than  a  thousand  .cm  domains  waiting  for  exactly  that  slip.  People  heading  for  Walmart,  Chase,  or  Costco  were  bombarded  with  malware  alerts  instead.  And  in  a  2024  study  of  look -alike  domains,  Amazon  was  among  the  top  three  targeted  brands.  So  Amazon  locks  those  doors  before  someone  else  can  hang  a  fake  sign  on  them.",
+  "diff": [
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "- lookalike",
+   "+ look",
+   "+ alike"
+  ]
+ },
+ "p07-t3": {
+  "match": 0.947,
+  "spread_st": 15.66,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 24.64,
+  "wpm": 160.7,
+  "max_gap": 0.78,
+  "peak": 0.615,
+  "heard": "In  2018,  a  security  researcher  found  more  than  a  thousand  .cm  domains  waiting  for  exactly  that  slip.  People  heading  for  Walmart,  Chase,  or  Costco  were  bombarded  with  malware  alerts  instead.  And  in  a  2024  study  of  look -alike  domains,  Amazon  was  among  the  top  three  targeted  brands.  So  Amazon  locks  those  doors  before  someone  else  can  hang  a  fake  sign  on  them.",
+  "diff": [
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "- lookalike",
+   "+ look",
+   "+ alike"
+  ]
+ },
+ "p08-t1": {
+  "match": 1.0,
+  "spread_st": 13.81,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 15.44,
+  "wpm": 151.6,
+  "max_gap": 0.88,
+  "peak": 0.596,
+  "heard": "You're  not  Amazon,  but  you  have  names  like  these.  An  old  brand,  a  retired  product,  your  typos.  Someone  types  each  one  someday.  Where  does  it  take  them?  Point  each  one  home  with  a  permanent  redirect,  a  301.",
+  "diff": []
+ },
+ "p08-t2": {
+  "match": 1.0,
+  "spread_st": 15.47,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 15.6,
+  "wpm": 150.0,
+  "max_gap": 0.86,
+  "peak": 0.506,
+  "heard": "You're  not  Amazon,  but  you  have  names  like  these.  An  old  brand,  a  retired  product,  your  typos.  Someone  types  each  one  someday.  Where  does  it  take  them?  Point  each  one  home  with  a  permanent  redirect,  a  301.",
+  "diff": []
+ },
+ "p08-t3": {
+  "match": 1.0,
+  "spread_st": 10.54,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 16.16,
+  "wpm": 144.8,
+  "max_gap": 0.98,
+  "peak": 0.523,
+  "heard": "You're  not  Amazon.  But  you  have  names  like  these.  An  old  brand.  A  retired  product.  Your  typos.  Someone  types  each  one  someday.  Where  does  it  take  them?  Point  each  one  home  with  a  permanent  redirect.  A  301.",
+  "diff": []
+ },
+ "p09-t1": {
+  "match": 0.974,
+  "spread_st": 16.32,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 13.52,
+  "wpm": 173.1,
+  "max_gap": 0.72,
+  "peak": 0.697,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  names,  Reader  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": [
+   "- redir",
+   "+ reader"
+  ]
+ },
+ "p09-t2": {
+  "match": 0.974,
+  "spread_st": 14.85,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 13.52,
+  "wpm": 173.1,
+  "max_gap": 0.66,
+  "peak": 0.626,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  memes,  Redir  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": [
+   "- names",
+   "+ memes"
+  ]
+ },
+ "p09-t3": {
+  "match": 0.974,
+  "spread_st": 11.77,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 13.76,
+  "wpm": 170.1,
+  "max_gap": 0.68,
+  "peak": 0.613,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  names,  Reader  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": [
+   "- redir",
+   "+ reader"
+  ]
+ },
+ "p10-t1": {
+  "match": 1.0,
+  "spread_st": 8.24,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.76,
+  "wpm": 152.0,
+  "max_gap": 0.84,
+  "peak": 0.636,
+  "heard": "One  last  trace.  We  typed  relentless  with  an  extra  e,  an  easy  slip  to  make.  Nothing.  That  domain  doesn't  exist.  Amazon  guards  the  typos  of  the  name  it  chose,  not  the  name  it  almost  had.  Relentless  never  became  the  name,  but  it's  still  the  address.",
+  "diff": []
+ },
+ "p10-t2": {
+  "match": 1.0,
+  "spread_st": 10.86,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.84,
+  "wpm": 151.3,
+  "max_gap": 0.86,
+  "peak": 0.611,
+  "heard": "One  last  trace.  We  typed  relentless  with  an  extra  e,  an  easy  slip  to  make.  Nothing.  That  domain  doesn't  exist.  Amazon  guards  the  typos  of  the  name  it  chose,  not  the  name  it  almost  had.  Relentless  never  became  the  name,  but  it's  still  the  address.",
+  "diff": []
+ },
+ "p10-t3": {
+  "match": 1.0,
+  "spread_st": 13.97,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 18.24,
+  "wpm": 148.0,
+  "max_gap": 0.88,
+  "peak": 0.604,
+  "heard": "One  last  trace.  We  typed  relentless  with  an  extra  e,  an  easy  slip  to  make.  Nothing.  That  domain  doesn't  exist.  Amazon  guards  the  typos  of  the  name  it  chose,  not  the  name  it  almost  had.  Relentless  never  became  the  name,  but  it's  still  the  address.",
+  "diff": []
+ },
+ "p11-t1": {
+  "match": 1.0,
+  "spread_st": 9.8,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 8.32,
+  "wpm": 194.7,
+  "max_gap": 0.8,
+  "peak": 0.547,
+  "heard": "This  was  Where  Does  It  Go.  We're  Redir  Hub,  and  we  follow  domains  for  a  living.  Which  one  should  we  follow  next?  Tell  us  in  the  comments.",
+  "diff": []
+ },
+ "p11-t2": {
+  "match": 1.0,
+  "spread_st": 10.28,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 8.4,
+  "wpm": 192.9,
+  "max_gap": 0.74,
+  "peak": 0.542,
+  "heard": "This  was  Where  Does  It  Go?  We're  Redir  Hub,  and  we  follow  domains  for  a  living.  Which  one  should  we  follow  next?  Tell  us  in  the  comments!",
+  "diff": []
+ },
+ "p11-t3": {
+  "match": 1.0,
+  "spread_st": 10.62,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 8.4,
+  "wpm": 192.9,
+  "max_gap": 0.8,
+  "peak": 0.541,
+  "heard": "This  was  Where  Does  It  Go?  We're  Redir  Hub,  and  we  follow  domains  for  a  living.  Which  one  should  we  follow  next?  Tell  us  in  the  comments!",
+  "diff": []
+ },
+ "p11-t4": {
+  "match": 1.0,
+  "spread_st": 14.29,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 8.72,
+  "wpm": 185.8,
+  "max_gap": 0.8,
+  "peak": 0.586,
+  "heard": "This  was  Where  Does  It  Go?  We're  Redir  Hub,  and  we  follow  domains  for  a  living.  Which  one  should  we  follow  next?  Tell  us  in  the  comments!",
+  "diff": []
+ },
+ "p11-t5": {
+  "match": 1.0,
+  "spread_st": 10.23,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 8.8,
+  "wpm": 184.1,
+  "max_gap": 0.72,
+  "peak": 0.551,
+  "heard": "This  was,  Where  Does  It  Go?  We're  Redir  Hub,  and  we  follow  domains  for  a  living.  Which  one  should  we  follow  next?  Tell  us  in  the  comments!",
+  "diff": []
+ },
+ "p11-t6": {
+  "match": 1.0,
+  "spread_st": 13.29,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 8.88,
+  "wpm": 182.4,
+  "max_gap": 0.88,
+  "peak": 0.647,
+  "heard": "This  was  Where  Does  It  Go?  We're  Redir  Hub,  and  we  follow  domains  for  a  living.  Which  one  should  we  follow  next?  Tell  us  in  the  comments!",
+  "diff": []
+ },
+ "p09-t4": {
+  "match": 1.0,
+  "spread_st": 12.36,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 13.68,
+  "wpm": 171.1,
+  "max_gap": 0.72,
+  "peak": 0.619,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  names,  Redir  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": []
+ },
+ "p09-t5": {
+  "match": 0.974,
+  "spread_st": 10.91,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 13.52,
+  "wpm": 173.1,
+  "max_gap": 0.72,
+  "peak": 0.75,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  names,  Reader  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": [
+   "- redir",
+   "+ reader"
+  ]
+ },
+ "p09-t6": {
+  "match": 1.0,
+  "spread_st": 11.8,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 13.52,
+  "wpm": 173.1,
+  "max_gap": 0.68,
+  "peak": 0.612,
+  "heard": "If  your  registrar's  forwarding  does  that,  you're  set.  Check  any  domain  in  our  free  redirect  checker.  And  if  you  hold  dozens  of  names,  Redir  Hub  points  them  all  home,  padlock  on,  and  shows  you  which  ones  people  still  type.",
+  "diff": []
+ }
+}
