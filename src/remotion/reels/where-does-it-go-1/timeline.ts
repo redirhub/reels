@@ -32,7 +32,7 @@ const card = (n: number): [number, number] => [voEnd(n - 1) + 0.35, voStart(n) -
 const STARTS: [string, number][] = [
     ['Hook', 0],
     ['Glitch', at(3)],
-    ['Since', word(3, 'somebody') - 0.15],
+    ['Since', word(3, 'somebody') + 0.1],
     ['SeriesTitle', at(4)],
     ['Ch1', card(5)[0]],
     ['Cadabra', at(5)],

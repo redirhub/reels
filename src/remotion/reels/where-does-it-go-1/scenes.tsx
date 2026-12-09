@@ -59,10 +59,10 @@ export function SeriesTitle() {
     return <Frame k="SeriesTitle" t={t} moves={{ 0: enter(t, 0.05, 0.5) }} vars={v} />;
 }
 
-/** A chapter card: the thread ties at the knot, the title rises. 1.2-1.6 s. */
+/** A chapter card: the thread ties at the knot, the title rises; held ≥ words ÷ 3 + 1 s (2.6 s breath). */
 function Chapter({ k }: { k: FK }) {
     const t = useTime();
-    return <Frame k={k} t={t} push={0.02} vars={{ ...draw(t, 'ct', 0.05, 0.55), ...hookIn(t, 'ctitle', 0.35, 0.5) }} />;
+    return <Frame k={k} t={t} push={0.02} vars={{ ...draw(t, 'ct', 0.05, 0.55), ...hookIn(t, 'ctitle', 0.15, 0.45) }} />;
 }
 export const Ch1 = () => <Chapter k="Ch1" />;
 export const Ch2 = () => <Chapter k="Ch2" />;

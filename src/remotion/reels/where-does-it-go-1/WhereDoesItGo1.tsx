@@ -25,7 +25,7 @@ const SOUND = {
     dead: own('denied', 0.48, 0.023), // Pixabay vadim_makes_sound "UI Error Denied 4" (library)
     home: own('fixed', 0.98, 0.036),  // Mixkit 766 "Alert Quick Chime" (library)
 };
-const CUES: readonly SfxCue[] = [
+export const CUES: readonly SfxCue[] = [
     [word(2, 'amazon') - 0.3, SOUND.arrive, 0.35],      // relentless.com lands on Amazon
     [word(14, 'amazon'), SOUND.stamp, 0.4],             // "…Amazon." the holder's stamp
     [word(15, 'error') - 0.15, SOUND.dead, 0.3],        // bookmall.com ends on an error page
