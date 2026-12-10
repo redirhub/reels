@@ -114,8 +114,8 @@ export const reels: Reel[] = [
     },
     {
         id: 'where-does-it-go-1',
-        title: 'Where Does It Go? #1 · relentless.com (YouTube, W50, v3 opening)',
-        description: 'A 16:9 trace with voiceover, script v3: type relentless.com and you land on Amazon. Built as one continuous animated world; this build holds the opening (part A) for review.',
+        title: 'Where Does It Go? #1 · relentless.com (YouTube, W50, v3)',
+        description: 'A 16:9 trace with voiceover, script v3: type relentless.com and you land on Amazon. Built as one continuous animated world: the 1994 name, Amazon guarding its typos (and Cameroon\'s .cm), the twist (relentles.com is for sale), your own names, and the Redirect Checker.',
         component: WhereDoesItGo1,
         defaultProps: {},
         durationInSeconds: WHERE_DOES_IT_GO_1_SECONDS,

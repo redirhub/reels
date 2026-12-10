@@ -37,7 +37,7 @@
    8,
    9
   ],
-  "text": "[storytelling] Because in 1994, Amazon wasn't Amazon. Jeff Bezos called it Cadabra… as in abracadabra. [amused] Until his lawyer heard it over the phone as \"cadaver.\" [storytelling] So Bezos wrote a list of new names. One of them was Relentless. That September, he registered relentless dot com. [thoughtful] He picked Amazon instead. But he never let relentless go. Or awake dot com, or browse dot com, two more names from that year. All three still lead to Amazon. [intrigued] Which raises the real question: why keep a name you don't use?",
+  "text": "[storytelling, warm] Because in 1994, Amazon wasn't Amazon. Jeff Bezos called it Cadabra… as in abracadabra. [amused, playful] Until his lawyer heard it over the phone as \"cadaver.\" [storytelling] So Bezos wrote a list of new names. One of them was Relentless. That September, he registered relentless dot com. [thoughtful] He picked Amazon instead. But he never let relentless go. [intrigued] That's how Amazon got the name. It isn't why it never let go.",
   "script": [
    {
     "beat": 5,
@@ -53,25 +53,22 @@
    },
    {
     "beat": 8,
-    "text": "He picked Amazon instead. But he never let relentless go. Or awake dot com, or browse dot com, two more names from that year. All three still lead to Amazon."
+    "text": "He picked Amazon instead. But he never let relentless go."
    },
    {
     "beat": 9,
-    "text": "Which raises the real question: why keep a name you don't use?"
+    "text": "That's how Amazon got the name. It isn't why it never let go."
    }
   ],
-  "words": 86
+  "words": 67
  },
  {
   "id": "p03",
   "beats": [
    10,
-   11,
-   12,
-   13,
-   14
+   11
   ],
-  "text": "[knowing] Because people still type it. A name doesn't stop working when you stop using it… and whoever holds it decides where those people end up. [playful] Amazon knows this better than anyone. Type Amazon with a letter missing. Two letters swapped. Every one lands back home, because Amazon owns them. [serious, low] Here's why it bothers. Drop the O from dot com and you get dot C-M: the internet ending of Cameroon. [serious] In 2018, a security researcher found more than a thousand dot C-M lookalikes of Walmart, Chase and Costco. People who slipped landed on fake virus alerts. [matter-of-fact] And in 2024, Amazon was among the three brands copied most. So it holds those doors first. Even amazon dot C-M takes you home.",
+  "text": "[knowing, warm, a little playful] Because people still type it. A name doesn't stop working when you stop using it… and whoever holds it decides where those people end up. [delighted, quick] Amazon knows this better than anyone. Type Amazon with a letter missing. Two letters swapped. Every one lands back home, because Amazon owns them.",
   "script": [
    {
     "beat": 10,
@@ -80,7 +77,19 @@
    {
     "beat": 11,
     "text": "Amazon knows this better than anyone. Type Amazon with a letter missing. Two letters swapped. Every one lands back home, because Amazon owns them."
-   },
+   }
+  ],
+  "words": 49
+ },
+ {
+  "id": "p04",
+  "beats": [
+   12,
+   13,
+   14
+  ],
+  "text": "[serious, low] Here's why it bothers. Drop the O from dot com and you get dot C-M: the internet ending of Cameroon. [serious] In 2018, a security researcher found more than a thousand dot C-M lookalikes of Walmart, Chase and Costco. People who slipped landed on fake virus alerts. [matter-of-fact] And in 2024, Amazon was among the three brands copied most. So it holds those doors first. Even amazon dot C-M takes you home.",
+  "script": [
    {
     "beat": 12,
     "text": "Here's why it bothers. Drop the O from dot com and you get dot C-M: the internet ending of Cameroon."
@@ -94,17 +103,17 @@
     "text": "And in 2024, Amazon was among the three brands copied most. So it holds those doors first. Even amazon dot C-M takes you home."
    }
   ],
-  "words": 119
+  "words": 70
  },
  {
-  "id": "p04",
+  "id": "p05",
   "beats": [
    15,
    16,
    17,
    18
   ],
-  "text": "[setting up] So Amazon guards every way you could mistype its name. We wondered… does it guard the name it almost had? [deadpan] We typed relentless one S short. [short pause] Not Amazon. A for-sale page. Somebody registered relentles dot com last year, and it's on the market. The other typos we tried? Parked pages. Not one leads to Amazon. [wry] Relentless never became the name. It's still the address… just not every spelling of it.",
+  "text": "[setting up] So Amazon guards every way you could mistype its name. We wondered… does it guard the name it almost had? [curious, quick] We typed relentless one S short. [surprised] Not Amazon. A for-sale page. Somebody registered relentles dot com last year, and it's on the market. The other typos we tried? Parked pages. Not one leads to Amazon. [wry] Relentless never became the name. It's still the address… just not every spelling of it.",
   "script": [
    {
     "beat": 15,
@@ -126,7 +135,7 @@
   "words": 70
  },
  {
-  "id": "p05",
+  "id": "p06",
   "beats": [
    19,
    20
@@ -145,7 +154,7 @@
   "words": 34
  },
  {
-  "id": "p06",
+  "id": "p07",
   "beats": [
    21,
    22,

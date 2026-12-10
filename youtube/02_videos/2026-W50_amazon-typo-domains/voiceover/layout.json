@@ -1,2 +1,2 @@
-{"leadIn": 0.5, "betweenPassages": 0.35, "breathBefore": {}, "endHold": 3, "maxGap": 0.9, "voLufs": -15,
- "extraAfter": {"1": 0.6}}
+{"leadIn": 0.5, "betweenPassages": 0.35, "breathBefore": {"5": 2.4, "15": 0.7, "19": 0.8, "21": 0.6}, "endHold": 12, "maxGap": 0.9, "voLufs": -15,
+ "extraAfter": {"1": 0.6, "11": 0.3, "16": 1.1, "18": 0.4}}

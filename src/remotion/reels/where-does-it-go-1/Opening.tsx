@@ -9,7 +9,7 @@ import type { CSSProperties } from 'react';
 import { AbsoluteFill } from 'remotion';
 import { prog, useTime } from '../../lib/anim';
 import { voEnd, word, wordEnd } from './timeline';
-import { AmazonLogo, back, bez, bezPath, C, CHECKED, ease, FONT, Floor, inOut, jit, lerp, out, out3, Pill, smooth, type P } from './world';
+import { AmazonLogo, back, bez, bezPath, C, CHECKED, ease, FONT, inOut, jit, lerp, out, out3, Pill, smooth, type P } from './world';
 
 // ---------------------------------------------------------------- timing, from her words
 const T = {
@@ -53,7 +53,7 @@ const typedCount = (t: number) => {
 };
 
 // ---------------------------------------------------------------- the browser (local coords: 1600 x 900)
-const BW = 1600, BH = 900, TOP = 52, BAR = 56;
+export const BW = 1600, BH = 900, TOP = 52, BAR = 56;
 
 function Chrome({ t }: { t: number }) {
     const tabIn = ease(t, T.tab, 0.45);
@@ -100,12 +100,12 @@ function Omnibox({ t }: { t: number }) {
         </div>
     );
 }
-const Icon = ({ kind }: { kind: string }) => (
+export const Icon = ({ kind }: { kind: string }) => (
     <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#8A94A3" strokeWidth="2">
         {kind === 'globe' ? <><circle cx="10" cy="10" r="8" /><path d="M2 10h16M10 2c3 3 3 13 0 16M10 2c-3 3-3 13 0 16" /></> : <><circle cx="8.5" cy="8.5" r="6" /><path d="M13 13l5 5" strokeLinecap="round" /></>}
     </svg>
 );
-const Lock = () => (
+export const Lock = () => (
     <svg width="14" height="18" viewBox="0 0 14 18" aria-hidden="true"><rect x="1" y="7" width="12" height="10" rx="2.5" fill="#6B7280" /><path d="M4 7V5a3 3 0 0 1 6 0v2" stroke="#6B7280" strokeWidth="2" fill="none" /></svg>
 );
 
@@ -300,8 +300,8 @@ export function Opening() {
     const ttl = (i: number) => ease(t, PAN + 0.9 + i * 0.035, 0.5, out);
     const reveal = smooth(prog(t, PB + 0.3, PB + PB_D));
     return (
-        <AbsoluteFill style={{ fontFamily: FONT, color: C.white, overflow: 'hidden' }}>
-            <Floor lx={0.62 - pan / 1920 * 0.25} />
+        <AbsoluteFill style={{ fontFamily: FONT, color: C.white, overflow: 'visible' }}>
+
             {/* far names, revealed by the pull-back, drifting at their depth */}
             {FAR.map(([name, x, y, d], i) => (
                 <div key={i} style={{ position: 'absolute', left: x + pan * d + (1 - reveal) * (x - 960) * 0.4, top: y + (1 - reveal) * (y - 540) * 0.4, fontSize: 18 + d * 16, fontWeight: 500,
@@ -373,7 +373,7 @@ export function Opening() {
             </div>
 
             {/* the series title, waiting on the thread */}
-            <div style={{ position: 'absolute', left: -760 + pan, top: 300 }}>
+            <div style={{ position: 'absolute', left: -760 + pan, top: 300, opacity: 1 - ease(t, word(5, 'cadabra'), 0.6) }}>
                 <div style={{ fontSize: 22, fontWeight: 700, letterSpacing: '0.2em', color: C.lblue, opacity: ttl(0) }}>A SERIES ABOUT FAMOUS DOMAINS</div>
                 <div style={{ marginTop: 14, fontSize: 128, fontWeight: 800, letterSpacing: '-0.045em', lineHeight: 1, whiteSpace: 'nowrap' }}>
                     {'Where Does It Go?'.split('').map((ch, i) => (

@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 md = open(os.path.join(HERE, '..', 'script.md'), encoding='utf8').read()
 beats = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r'^\*\*(\d+)\.\*\*\s+(.*)$', md, re.M)}
 assert sorted(beats) == list(range(1, 24)), sorted(beats)
-PASSAGES = [(1, 4), (5, 9), (10, 14), (15, 18), (19, 20), (21, 23)]  # script v3: one passage per part (A-F)
+PASSAGES = [(1, 4), (5, 9), (10, 11), (12, 14), (15, 18), (19, 20), (21, 23)]  # script v3: parts A-F, C in two (2-5 beats each)
 SAY = [('a 301.', 'a three-oh-one.'), ('RedirHub', 'Redir Hub')]
 TAG = [('softly', 'gently'), ('quiet,', 'calm,'), ('quietly amused', 'gently amused'), ('[beat]', '[short pause]')]
 

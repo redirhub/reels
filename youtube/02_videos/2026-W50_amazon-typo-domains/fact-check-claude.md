@@ -192,3 +192,13 @@ Verisign RDAP: created 1994-09-25, expires 2027-04-16; MarkMonitor RDAP: registr
 On screen (Leo, Dec 10): the record card carries the side note "Still held today · registry checked Dec 10, 2026",
 so "owned it for more than thirty years, and still does" is dated. The date is one constant (`CHECKED` in
 `src/remotion/reels/where-does-it-go-1/world.tsx`): re-run these checks within 48 h of the final render and move it.
+
+## Dec 10 · the twist and the demo names (script v3.1, beats 16-20)
+
+| Domain | RDAP (Verisign) | Lands on | Used for |
+|---|---|---|---|
+| relentles.com | registered 2025-11-07, DropCatch.com 1494 LLC | https://www.hugedomains.com/domain_profile.cfm?d=relentles.com (a for-sale listing) | beat 17: "registered last year, on the market" ✅ |
+| relentlss.com | 2018-02-01, GoDaddy | stays on relentlss.com (parked) | beat 17: "parked pages" ✅ |
+| relentlesss.com | 2013-07-27, GoDaddy | stays on relentlesss.com (parked) | ✅ |
+| relentess.com | 2018-08-09, Media Elite Holdings | ad-parking redirect (ww547.relentess.com) | ✅ |
+| myoldbrand.com, myretiredproduct.com, mybarnd.com, mybrandv1.com | 404: not registered | — | part E demo names (Leo: demo domains unregistered) ✅ |

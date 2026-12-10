@@ -97,5 +97,359 @@
    "- thirty",
    "+ 30"
   ]
+ },
+ "p02-t1": {
+  "match": 0.993,
+  "spread_st": 13.47,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 27.04,
+  "wpm": 153.1,
+  "max_gap": 0.78,
+  "peak": 0.681,
+  "heard": "Because  in  1994,  Amazon  wasn't  Amazon.  Jeff  Bezos  called  it  Cadabra,  as  in  abracadabra,  until  his  lawyer  heard  it  over  the  phone  as  cadaver.  So  Bezos  wrote  a  list  of  new  names.  One  of  them  was  Relentless.  That  September,  he  registered  relentless .com.  He  picked  Amazon  instead,  but  he  never  let  Relentless  go.  That's  how  Amazon  got  the  name.  It  isn't  why  it  never  let  go.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p02-t2": {
+  "match": 0.993,
+  "spread_st": 12.35,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 26.96,
+  "wpm": 153.6,
+  "max_gap": 0.76,
+  "peak": 0.703,
+  "heard": "Because  in  1994,  Amazon  wasn't  Amazon.  Jeff  Bezos  called  it  Cadabra,  as  in  abracadabra,  until  his  lawyer  heard  it  over  the  phone  as  cadaver.  So  Bezos  wrote  a  list  of  new  names.  One  of  them  was  Relentless.  That  September,  he  registered  relentless .com.  He  picked  Amazon  instead,  but  he  never  let  Relentless  go.  That's  how  Amazon  got  the  name.  It  isn't  why  it  never  let  go.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p02-t3": {
+  "match": 0.993,
+  "spread_st": 12.98,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 26.8,
+  "wpm": 154.5,
+  "max_gap": 0.78,
+  "peak": 0.665,
+  "heard": "Because  in  1994,  Amazon  wasn't  Amazon.  Jeff  Bezos  called  it  Cadabra,  as  in  abracadabra,  until  his  lawyer  heard  it  over  the  phone  as  cadaver.  So  Bezos  wrote  a  list  of  new  names.  One  of  them  was  Relentless.  That  September,  he  registered  relentless .com.  He  picked  Amazon  instead,  but  he  never  let  Relentless  go.  That's  how  Amazon  got  the  name.  It  isn't  why  it  never  let  go.",
+  "diff": [
+   "- dot"
+  ]
+ },
+ "p03-t1": {
+  "match": 0.969,
+  "spread_st": 10.35,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.36,
+  "wpm": 169.4,
+  "max_gap": 0.78,
+  "peak": 0.691,
+  "heard": "because  people  still  type  it.  A  name  doesn't  stop  working  when  you  stop  using  it,  and  whoever  holds  it  decides  where  those  people  end  up.  Amazon  knows  this  better  than  anyone.  Type  Amazon  with  a  letter  missing.  Two  letters  swapped.  Everyone  lands  back  home  because  Amazon  owns  them.",
+  "diff": [
+   "- every",
+   "+ everyone",
+   "- one"
+  ]
+ },
+ "p03-t2": {
+  "match": 0.969,
+  "spread_st": 10.03,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.2,
+  "wpm": 170.9,
+  "max_gap": 1.02,
+  "peak": 0.77,
+  "heard": "because  people  still  type  it.  A  name  doesn't  stop  working  when  you  stop  using  it,  and  whoever  holds  it  decides  where  those  people  end  up.  Amazon  knows  this  better  than  anyone.  Type  Amazon  with  a  letter  missing,  two  letters  swapped.  Everyone  lands  back  home,  because  Amazon  owns  them.",
+  "diff": [
+   "- every",
+   "+ everyone",
+   "- one"
+  ]
+ },
+ "p03-t3": {
+  "match": 0.969,
+  "spread_st": 10.21,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.44,
+  "wpm": 168.6,
+  "max_gap": 0.7,
+  "peak": 0.671,
+  "heard": "Because  people  still  type  it.  A  name  doesn't  stop  working  when  you  stop  using  it,  and  whoever  holds  it  decides  where  those  people  end  up.  Amazon  knows  this  better  than  anyone.  Type  Amazon  with  a  letter  missing,  two  letters  swapped.  Everyone  lands  back  home,  because  Amazon  owns  them.",
+  "diff": [
+   "- every",
+   "+ everyone",
+   "- one"
+  ]
+ },
+ "p04-t1": {
+  "match": 0.91,
+  "spread_st": 13.77,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 27.28,
+  "wpm": 167.2,
+  "max_gap": 1.12,
+  "peak": 0.671,
+  "heard": "Here's  why  it  bothers.  Drop  the  O  from  .com  and  you  get  .cm,  the  internet  ending  of  Cameroon.  In  2018,  a  security  researcher  found  more  than  a  thousand  .cm  lookalikes  of  Walmart,  Chase,  and  Costco.  People  who  slipped  landed  on  fake  virus  alerts.  And  in  2024,  Amazon  was  among  the  three  brands  copied  most,  so  it  holds  those  doors  first.  Even  amazon .cm  takes  you  home.",
+  "diff": [
+   "- dot",
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m"
+  ]
+ },
+ "p04-t2": {
+  "match": 0.91,
+  "spread_st": 11.12,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 27.36,
+  "wpm": 166.7,
+  "max_gap": 1.12,
+  "peak": 0.661,
+  "heard": "Here's  why  it  bothers.  Drop  the  O  from  .com  and  you  get  .cm,  the  internet  ending  of  Cameroon.  In  2018,  a  security  researcher  found  more  than  a  thousand  .cm  lookalikes  of  Walmart,  Chase,  and  Costco.  People  who  slipped  landed  on  fake  virus  alerts.  And  in  2024,  Amazon  was  among  the  three  brands  copied  most,  so  it  holds  those  doors  first.  Even  amazon .cm  takes  you  home.",
+  "diff": [
+   "- dot",
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m"
+  ]
+ },
+ "p04-t3": {
+  "match": 0.878,
+  "spread_st": 14.06,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 26.64,
+  "wpm": 171.2,
+  "max_gap": 1.06,
+  "peak": 0.587,
+  "heard": "Here's  why  it  bothers.  Drop  the  O  from  .com  and  you  get  .cm,  the  internet  ending  of  Cameroon.  In  2018,  a  security  researcher  found  more  than  a  thousand  .cm  lookalikes  of  Walmart,  Chase,  and  Costco.  People  who  slipped  landed  on  fake  virus  alerts.  And  in  2024,  Amazon  was  among  the  three  brands  copied  most,  so  it  holds  those  doors  first.",
+  "diff": [
+   "- dot",
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "+ cm",
+   "- dot",
+   "- c",
+   "- m",
+   "- even",
+   "- amazon",
+   "- dot",
+   "- c",
+   "- m",
+   "- takes",
+   "- you",
+   "- home"
+  ]
+ },
+ "p05-t1": {
+  "match": 0.943,
+  "spread_st": 11.05,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 26.48,
+  "wpm": 160.9,
+  "max_gap": 0.82,
+  "peak": 0.73,
+  "heard": "So  Amazon  guards  every  way  you  could  mistype  its  name.  We  wondered,  does  it  guard  the  name  it  almost  had?  We  typed  relentless  1s  short.  Not  Amazon.  A  for  sale  page.  Somebody  registered  relentless .com  last  year  and  it's  on  the  market.  The  other  typos  we  tried?  Parked  pages.  Not  one  weeds  to  Amazon.  Relentless  never  became  the  name.  It's  still  the  address,  just  not  every  spelling  of  it.",
+  "diff": [
+   "+ 1s",
+   "- one",
+   "- s",
+   "- relentles",
+   "+ relentless",
+   "- dot",
+   "- leads",
+   "+ weeds"
+  ]
+ },
+ "p05-t2": {
+  "match": 0.957,
+  "spread_st": 12.42,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 27.12,
+  "wpm": 157.1,
+  "max_gap": 0.82,
+  "peak": 0.664,
+  "heard": "So  Amazon  guards  every  way  you  could  mistype  its  name.  We  wondered,  does  it  guard  the  name  it  almost  had?  We  typed  relentless  1s  short.  Not  Amazon,  a  for  sale  page.  Somebody  registered  relentless .com  last  year  and  it's  on  the  market.  The  other  typos  we  tried?  Parked  pages.  Not  one  leads  to  Amazon.  Relentless  never  became  the  name.  It's  still  the  address,  just  not  every  spelling  of  it.",
+  "diff": [
+   "+ 1s",
+   "- one",
+   "- s",
+   "- relentles",
+   "+ relentless",
+   "- dot"
+  ]
+ },
+ "p05-t3": {
+  "match": 0.957,
+  "spread_st": 13.18,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 26.48,
+  "wpm": 160.9,
+  "max_gap": 0.84,
+  "peak": 0.734,
+  "heard": "So  Amazon  guards  every  way  you  could  mistype  its  name.  We  wondered,  does  it  guard  the  name  it  almost  had?  We  typed  relentless  1s  short.  Not  Amazon,  a  for  sale  page.  Somebody  registered  relentless .com  last  year  and  it's  on  the  market.  The  other  typos  we  tried?  Parked  pages.  Not  one  leads  to  Amazon.  Relentless  never  became  the  name.  It's  still  the  address,  just  not  every  spelling  of  it.",
+  "diff": [
+   "+ 1s",
+   "- one",
+   "- s",
+   "- relentles",
+   "+ relentless",
+   "- dot"
+  ]
+ },
+ "p06-t1": {
+  "match": 1.0,
+  "spread_st": 15.59,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 12.56,
+  "wpm": 162.4,
+  "max_gap": 0.8,
+  "peak": 0.514,
+  "heard": "You're  not  Amazon,  but  you  have  names  like  these.  An  old  brand.  A  product  you  retired.  The  typos  of  your  own  name.  Someone  still  types  them.  The  only  question  is,  where  do  they  go?",
+  "diff": []
+ },
+ "p06-t2": {
+  "match": 1.0,
+  "spread_st": 15.29,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 12.24,
+  "wpm": 166.7,
+  "max_gap": 0.76,
+  "peak": 0.581,
+  "heard": "You're  not  Amazon,  but  you  have  names  like  these.  An  old  brand.  A  product  you  retired.  The  typos  of  your  own  name.  Someone  still  types  them.  The  only  question  is,  where  do  they  go?",
+  "diff": []
+ },
+ "p06-t3": {
+  "match": 1.0,
+  "spread_st": 14.88,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 12.32,
+  "wpm": 165.6,
+  "max_gap": 0.84,
+  "peak": 0.658,
+  "heard": "You're  not  Amazon.  But  you  have  names  like  these.  An  old  brand,  a  product  you  retired,  the  typos  of  your  own  name.  Someone  still  types  them.  The  only  question  is,  where  do  they  go?",
+  "diff": []
+ },
+ "p07-t1": {
+  "match": 1.0,
+  "spread_st": 13.54,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 16.8,
+  "wpm": 175.0,
+  "max_gap": 0.8,
+  "peak": 0.696,
+  "heard": "That's  the  question  we  follow  for  a  living.  We're  Redir  Hub.  Every  trace  in  this  video,  you  can  run  yourself,  free,  in  our  redirect  checker.  And  when  a  name  leads  nowhere,  Redir  Hub  points  it  home,  padlock  on.  Which  domain  should  we  follow  next?  Tell  us  in  the  comments.",
+  "diff": []
+ },
+ "p07-t2": {
+  "match": 1.0,
+  "spread_st": 11.24,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 16.56,
+  "wpm": 177.5,
+  "max_gap": 0.8,
+  "peak": 0.562,
+  "heard": "That's  the  question  we  follow  for  a  living.  We're  Redir  Hub.  Every  trace  in  this  video,  you  can  run  yourself,  free,  in  our  Redirect  Checker.  And  when  a  name  leads  nowhere,  Redir  Hub  points  it  home,  padlock  on.  Which  domain  should  we  follow  next?  Tell  us  in  the  comments.",
+  "diff": []
+ },
+ "p07-t3": {
+  "match": 0.98,
+  "spread_st": 12.64,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 16.48,
+  "wpm": 178.4,
+  "max_gap": 0.82,
+  "peak": 0.691,
+  "heard": "That's  the  question  we  follow  for  a  living.  We're  Redir  Hub.  Every  trace  in  this  video,  you  can  run  yourself,  free,  in  our  redirect  checker.  And  when  a  name  leads  nowhere,  Redir  Hub  points  at  home,  padlock  on.  Which  domain  should  we  follow  next?  Tell  us  in  the  comments.",
+  "diff": [
+   "- it",
+   "+ at"
+  ]
+ },
+ "p03-t4": {
+  "match": 0.969,
+  "spread_st": 13.23,
+  "w46_spread_st": 13.58,
+  "pitch_ok": true,
+  "dur": 17.12,
+  "wpm": 171.7,
+  "max_gap": 1.14,
+  "peak": 0.609,
+  "heard": "Because  people  still  type  it.  A  name  doesn't  stop  working  when  you  stop  using  it,  and  whoever  holds  it  decides  where  those  people  end  up.  Amazon  knows  this  better  than  anyone.  Type  Amazon  with  a  letter  missing,  two  letters  swapped.  Everyone  lands  back  home,  because  Amazon  owns  them.",
+  "diff": [
+   "- every",
+   "+ everyone",
+   "- one"
+  ]
+ },
+ "p03-t5": {
+  "match": 0.969,
+  "spread_st": 11.21,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.52,
+  "wpm": 167.8,
+  "max_gap": 0.98,
+  "peak": 0.642,
+  "heard": "Because  people  still  type  it.  A  name  doesn't  stop  working  when  you  stop  using  it,  and  whoever  holds  it  decides  where  those  people  end  up.  Amazon  knows  this  better  than  anyone.  Type  Amazon  with  a  letter  missing.  Two  letters  swapped.  Everyone  lands  back  home.  Because  Amazon  owns  them.",
+  "diff": [
+   "- every",
+   "+ everyone",
+   "- one"
+  ]
+ },
+ "p03-t6": {
+  "match": 0.969,
+  "spread_st": 12.74,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.28,
+  "wpm": 170.1,
+  "max_gap": 0.96,
+  "peak": 0.737,
+  "heard": "because  people  still  type  it.  A  name  doesn't  stop  working  when  you  stop  using  it,  and  whoever  holds  it  decides  where  those  people  end  up.  Amazon  knows  this  better  than  anyone.  Type  Amazon  with  a  letter  missing,  two  letters  swapped.  Everyone  lands  back  home,  because  Amazon  owns  them.",
+  "diff": [
+   "- every",
+   "+ everyone",
+   "- one"
+  ]
  }
 }

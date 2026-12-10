@@ -73,3 +73,15 @@ export function Pill({ text, size = 34, style, children, tone = 'light' }: { tex
         </div>
     );
 }
+
+/** Where part A leaves things, in world coordinates (part A's last frame is the world's origin view: camera at
+    960, 540, zoom 1). Later parts place themselves around these. */
+export const A_END = {
+    pill: { left: 1480, right: 1790, y: 540 }, // relentless.com, lifted out of the address bar
+    browser: { cx: 2530, cy: 515, s: 0.34 * 1.07, w: 1600, h: 900 }, // the browser on Amazon, now a thing in the world
+    node1994: [330, 600] as P, // where part B begins
+};
+export const browserEdge = () => {
+    const b = A_END.browser;
+    return { left: b.cx - (b.w / 2) * b.s, right: b.cx + (b.w / 2) * b.s, top: b.cy - (b.h / 2) * b.s, bottom: b.cy + (b.h / 2) * b.s };
+};
