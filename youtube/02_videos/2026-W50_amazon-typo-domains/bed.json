@@ -1,9 +1,9 @@
 {
-  "_doc": "Rough-cut bed: the generated pad (src/remotion/reels/where-does-it-go-1/music.json, npm run audio), a placeholder until Leo picks one of the three Pixabay candidates (open-questions.md M). Swap 'source' for the licensed file in youtube/01_library/audio/music/ and rebuild.",
-  "source": "generated",
+  "_doc": "Music bed for this video, built by scripts/yt/bed-build.py. Leo's pick (Dec 10): 'Mysterious Electronic Pulse Beat Instrumental' by UniqueCreativeAudio (Pixabay 250411), whole film. Waiting for Leo's download and licence certificate; then set 'source' to its file in youtube/01_library/audio/music/ and rebuild.",
+  "source": "youtube/01_library/audio/music/pixabay-250411_uniquecreativeaudio_mysterious-electronic-pulse-beat.mp3",
   "start": 0,
   "speech": -29,
-  "gaps": -27,
-  "fadeIn": 1.5,
+  "gaps": -25,
+  "fadeIn": 0.5,
   "fadeOut": 3.0
 }

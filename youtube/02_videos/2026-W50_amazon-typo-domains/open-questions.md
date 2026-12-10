@@ -10,7 +10,18 @@
 - **V-4 · Beats 17-19 (p06) measure flat** in all three takes. Listen at 1:53-2:18; I can re-take that passage.
 - **V-5 · Hero takes:** all takes are in `voiceover/takes/` (p01 = beats 1-4, p02 = 5-7, p05 = 14-16, p10 = 28-30).
 
-## M · Music (pass 3) **[Leo]**
+## M · Music: decided Dec 10 **[Leo: picked]**
+
+Leo picked **"Mysterious Electronic Pulse Beat Instrumental" by UniqueCreativeAudio** (Pixabay,
+https://pixabay.com/music/upbeat-mysterious-electronic-pulse-beat-instrumental-250411/, 4:07) for the whole film.
+The page showed no Content ID label and no credit request on 2026-12-09. Pixabay refuses downloads from this
+session, so Leo downloads the MP3 **and its licence certificate** while signed in, and adds both to
+`youtube/01_library/audio/music/` (or sends them in the chat). Then: log it in audio-library.md and
+docs/audio-licenses.md, fit and duck it under the voice with `scripts/yt/bed-build.py`, and do an unlisted test
+upload before publishing to confirm no Content ID claim.
+Research behind the pick (what comparable channels use, other candidates): this session's music report, Dec 9.
+
+## M (pass 3, superseded)
 
 Pixabay blocks automated access from this session, so I couldn't download or audition. Three candidates whose pages
 showed **no Content ID notice** in search results (confirm on the page before downloading; save the licence
