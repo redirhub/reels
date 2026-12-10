@@ -3,7 +3,8 @@
    camera follows it (world.tsx). Built part by part; this build holds part A (Opening.tsx), for Leo to judge the
    direction before the rest is animated. Every visual is a function of time, keyed to her words (timeline.ts).
    Sound: Sarah's voiceover (public/audio/where-does-it-go-1-vo.mp3, voiceover/build_vo.py) and two effects on story
-   beats; music comes when Leo picks a track. */
+   beats, over Leo's track: "Mysterious Electronic Pulse Beat Instrumental" (UniqueCreativeAudio, Pixabay 250411), fitted
+   and ducked by scripts/yt/bed-build.py into public/audio/where-does-it-go-1-bed.mp3 (played at volume 1). */
 import { loadFont } from '@remotion/fonts';
 import { AbsoluteFill, Html5Audio, staticFile } from 'remotion';
 import { Sfx, type SfxCue, type SfxSample } from '../../components/Sfx';
@@ -27,6 +28,7 @@ export function WhereDoesItGo1() {
     return (
         <AbsoluteFill style={{ background: C.navy, fontFeatureSettings: "'tnum' 1, 'cv11' 1", WebkitFontSmoothing: 'antialiased' }}>
             <Html5Audio src={staticFile('audio/where-does-it-go-1-vo.mp3')} />
+            <Html5Audio src={staticFile('audio/where-does-it-go-1-bed.mp3')} />
             <Sfx cues={CUES} />
             <Opening />
         </AbsoluteFill>

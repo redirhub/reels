@@ -44,6 +44,12 @@ name, add its page URL to `docs/audio-licenses.md`, note any Content ID claim, a
 | `music/mixkit-1167-close-up.mp3` | Mixkit #1167 "Close Up" | Mixkit Stock Music Free License | `ezmarketing-story` |
 | `music/mixkit-744-house-02.mp3` | Mixkit #744 "House 02" (123 BPM tech-house, instrumental) | Mixkit Stock Music Free License (YouTube and social allowed; not CDs/DVDs/games/broadcast) | W44 `change-domain` bed (loops 46.86-93.69 s on its downbeat) |
 
+## W50 · Where Does It Go? #1 · music (v3, 2026-12-10)
+
+| File | Source | License / certificate | Content ID | Used in |
+|---|---|---|---|---|
+| `music/pixabay-250411_uniquecreativeaudio_mysterious-electronic-pulse-beat.mp3` (4:07, 103 BPM, 256 kbps, −13.6 LUFS) | Pixabay: UniqueCreativeAudio, ["Mysterious Electronic Pulse Beat Instrumental"](https://pixabay.com/music/upbeat-mysterious-electronic-pulse-beat-instrumental-250411/), downloaded by Leo 2026-12-10 | Pixabay Content License; **certificate not yet on file** (Leo to download it from the page while signed in) | none shown on the page (checked 2026-12-09); confirm with an unlisted test upload before publishing | W50 v3, whole film (Leo's pick): fitted and ducked by `scripts/yt/bed-build.py` → `public/audio/where-does-it-go-1-bed.mp3` |
+
 ## W50 · Where Does It Go? #1 (rough cut, 2026-12-09)
 
 Six effects on story beats (`src/remotion/reels/where-does-it-go-1/WhereDoesItGo1.tsx`, `CUES`), copied into the reel's
@@ -55,4 +61,4 @@ own folder `public/audio/where-does-it-go-1/`. No whooshes, clicks or typing.
 | stamp | `stamp.wav` (0.5 s) | generated (`sfx.py: snap`) | original | n/a | the holder's stamp on "Amazon" (14); the .cm postmark on "Cameroon" (19) |
 | dead | `denied.wav` (0.48 s) | Pixabay: vadim_makes_sound, "UI Error Denied 4" (`sfx/vadim_makes_sound-ui-error-denied-sound-4-547863.mp3`) | Pixabay Content License | none known | bookmall.com's error page (15); the red X presses itself (29) |
 | home | `fixed.wav` (0.98 s) | Mixkit #766 "Alert Quick Chime" (`sfx/mixkit-766-alert-quick-chime.wav`) | Mixkit Free License | none known | "a three-oh-one": every name points home (25), once |
-| bed (placeholder) | `public/audio/where-does-it-go-1-bed.mp3` | generated pad (`music.json` kind pad, `bed-build.py`) | original | n/a | whole rough cut, ≈ 16 LU under the voice; replaced by Leo's pick (W50 open-questions M) |
+| bed (placeholder, rough cut only) | — | generated pad | original | n/a | the Dec 9 rough cut; replaced |
