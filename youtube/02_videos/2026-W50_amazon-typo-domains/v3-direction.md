@@ -16,6 +16,8 @@ Leo scored the rough cut 5.2/10. What he said, and what v3 does about it:
 | Music didn't fit; research what similar videos use | A separate research pass (comparable channels, licensed candidates), reported to Leo. The opening build has no music. |
 | Keep the map; taxi and boxes don't represent the idea | The Cameroon map comes back as a place in the world (part C). No taxi, no boxes. |
 
-Built so far: part A (the opening, 0:00-0:22) with the new voice, for Leo's go/no-go before parts B-F.
+Dec 10: Leo approved the direction ("the right direction"); his notes: real Amazon typos in the background instead of
+awake/browse (done, all verified), and a dated side note that Amazon still holds relentless.com (done: "registry
+checked Dec 10, 2026", one constant). The full film (2:45) is built: parts B-F in the same world.
 Open question for Leo: the new tab shows a generic search box ("Search or type a URL"), not Google's logo or page,
 to avoid using Google's brand; switch to a Google-branded page if he wants that and Kris clears it.

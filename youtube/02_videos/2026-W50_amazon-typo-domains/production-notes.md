@@ -49,3 +49,14 @@
   1.1 s inside a passage shortened in their middle; 20 s end hold. Longest gap inside a section: 0.9 s.
   Chain: HPF 70 Hz, de-esser, 2:1 compression, −15 LUFS.
 - **Whisper on the assembled voice:** `voiceover/vo_check.py` → `voiceover/whisper-report.md`.
+
+## Voice (v3, Dec 10)
+
+- Script v3.1, 7 passages (A, B, C in two, D, E, F), 3 takes each on the paid account, same voice and settings as W46.
+  Takes for A (6 in all: the first 3 were flat, re-taken with livelier tags) and for beats 10-11 (re-taken). v2.2's
+  files are kept in `voiceover/v2.2/`.
+- Picks (`voiceover/picks.json`): p01 t5 · p02 t1 · p03 t4 · p04 t1 · p05 t3 · p06 t1 · p07 t1, all at or near W46's
+  pitch spread (13.6 st), Whisper word-complete (differences are spellings: ".cm", "relentless" for "relentles").
+- Assembly (`layout.json`): 0.35 s between passages; 2.4 s before part B (the series title holds), 0.7-0.8 s before
+  the twist and your names; 1.1 s after "one S short" (the typing and the page load); 12 s end screen. 2:45 in all.
+- "relentles" and "relentless" sound the same; the picture spells the difference (the missing s drops away in orange).
