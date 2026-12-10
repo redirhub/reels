@@ -14,7 +14,7 @@ import { AmazonLogo, back, bez, bezPath, C, CHECKED, ease, FONT, inOut, jit, ler
 // ---------------------------------------------------------------- timing, from her words
 const T = {
     tab: word(1, 'new') - 0.15,
-    typeA: word(1, 'relentless') - 0.05,
+    typeA: word(1, 'type') + 0.05, // the hook: typing starts on "Type"
     typeB: wordEnd(1, 'com') - 0.05,
     enter: word(1, 'enter'),
     amazon: word(2, 'amazon'),
@@ -36,7 +36,7 @@ const PAINT = T.enter + 1.0; // Amazon's page paints
 const PB = T.glitch + 0.35; // the camera starts to pull back
 const PB_D = 1.5;
 const SETTLED = PB + PB_D - 0.2; // the browser has become a thing in the world
-const PAN = T.qEnd + 0.1; // the camera tracks left to the title
+const PAN = T.qEnd + 0.15; // the camera tracks left to the title
 const PAN_D = 2.4;
 const PAN_X = 1150;
 
@@ -251,8 +251,8 @@ function Thread({ t, a, b, draw, opacity = 1 }: { t: number; a: P; b: P; draw: n
                 const k = ease(t, Math.max(T.owns - 0.1, SETTLED) + 0.15 + u0 * 0.8, 0.35, (x) => back(x, 1.4));
                 const [mx, my] = bez(a, p1, p2, b, u0);
                 return k > 0 ? (
-                    <div key={code} style={{ position: 'absolute', left: mx - 34, top: my - 20, width: 68, height: 40, borderRadius: 20, background: '#0F2A47', border: `2px solid ${C.blue}`,
-                        color: C.lblue, fontSize: 19, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: Math.min(1, k) * opacity,
+                    <div key={code} style={{ position: 'absolute', left: mx - 34, top: my - 20, width: 68, height: 40, borderRadius: 20, background: C.blue, border: '2px solid #4D93D6',
+                        color: '#FFFFFF', fontSize: 19, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: Math.min(1, k) * opacity,
                         transform: `scale(${k})` }}>{code}</div>
                 ) : null;
             })}
@@ -293,12 +293,13 @@ export function Opening() {
     const rec = ease(t, Math.max(T.owns + 0.05, SETTLED - 0.1), 0.45) * (1 - ease(t, T.why - 0.25, 0.35));
     // the question, word by word
     const q: [string, number][] = [['Why', T.why - 0.05], ['keep', T.hang - 0.05], ['a word', T.word - 0.08], ['it', T.never - 0.25], ['never used?', T.never - 0.12]];
-    const qO = 1 - ease(t, PAN + 0.3, 1.1);
+    const qO = 1 - ease(t, PAN + 1.0, 0.6); // the whole question holds ~2 s after its last word
     // part B's door: the thread runs on to the left, to 1994 and the series title
     const back1: P = [330 + pan, 540], back2: P = [-820 + pan, 600];
     const backDraw = ease(t, PAN + 0.05, PAN_D * 0.9, inOut);
     const ttl = (i: number) => ease(t, PAN + 0.9 + i * 0.035, 0.5, out);
     const reveal = smooth(prog(t, PB + 0.3, PB + PB_D));
+    const nodeO = 1 - ease(t, word(8, 'picked'), 0.6); // 1994 has served once the camera leaves part B
     return (
         <AbsoluteFill style={{ fontFamily: FONT, color: C.white, overflow: 'visible' }}>
 
@@ -329,12 +330,12 @@ export function Opening() {
                 </svg>
             )}
             {backDraw > 0.85 && (
-                <div style={{ position: 'absolute', left: back2[0] - 14, top: back2[1] - 14, width: 28, height: 28, borderRadius: 14, background: C.navy, border: `5px solid ${C.blue}`, boxSizing: 'border-box',
+                <div style={{ position: 'absolute', left: back2[0] - 14, top: back2[1] - 14, width: 28, height: 28, borderRadius: 14, background: C.navy, border: `5px solid ${C.blue}`, boxSizing: 'border-box', opacity: nodeO,
                     transform: `scale(${back(prog(t, PAN + PAN_D * 0.8, PAN + PAN_D * 0.8 + 0.35), 2)})` }} />
             )}
             {backDraw > 0.85 && (
                 <div style={{ position: 'absolute', left: back2[0] - 70, top: back2[1] + 30, width: 140, textAlign: 'center', fontSize: 30, fontWeight: 700, color: C.lblue,
-                    opacity: ease(t, PAN + PAN_D * 0.82, 0.3), letterSpacing: '0.04em' }}>1994</div>
+                    opacity: ease(t, PAN + PAN_D * 0.82, 0.3) * nodeO, letterSpacing: '0.04em' }}>1994</div>
             )}
 
             {/* the record: who holds relentless.com */}
@@ -358,7 +359,7 @@ export function Opening() {
             )}
 
             {/* the question */}
-            <div style={{ position: 'absolute', left: 330 + pan * 0.9, top: 150, width: 1300, fontSize: 92, fontWeight: 800, letterSpacing: '-0.035em', lineHeight: 1.04, opacity: qO }}>
+            <div style={{ position: 'absolute', left: 330 + pan * 0.45, top: 150, width: 1300, fontSize: 92, fontWeight: 800, letterSpacing: '-0.035em', lineHeight: 1.04, opacity: qO }}>
                 {[[0, 1, 2], [3, 4]].map((line, li) => (
                     <div key={li}>
                         {line.map((i) => {

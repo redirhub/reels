@@ -12,7 +12,7 @@ import { prog, useTime } from '../../lib/anim';
 import { curve, DomainPill, kicker, Padlock, pillW, pop, Pulses, rise, Thread, typed } from './bits';
 import { aThread } from './PartB';
 import { at, voEnd, word, wordEnd } from './timeline';
-import { A_END, browserEdge, C, CHECKED, ease, inOut, lerp, smooth, type P } from './world';
+import { A_END, bez, browserEdge, C, CHECKED, ease, inOut, lerp, smooth, type P } from './world';
 
 const T = {
     people: word(10, 'people'),
@@ -41,7 +41,7 @@ const T = {
     home14: wordEnd(14, 'home'),
     guards: word(15, 'guards'),
     gone: voEnd(17),
-    mapOff: wordEnd(14, 'home') + 1.2, // the camera has left Cameroon
+    mapOff: word(14, 'even') - 0.5, // the camera leaves Cameroon
 };
 
 // ---------------------------------------------------------------- beat 10: people type it
@@ -103,18 +103,17 @@ function TypoMoment({ t, x, y, a, kind }: { t: number; x: number; y: number; a: 
     return (
         <DomainPill x={x} y={y} text={<span style={{ display: 'inline-flex' }}>{ch.map((c, i) => {
             const s: CSSProperties = { display: 'inline-block', whiteSpace: 'pre' };
-            if (kind === 'missing' && i === 2) return <span key={i} style={{ ...s, maxWidth: em * (1 - k), opacity: 1 - k, transform: `translateY(${-k * 30}px)`, color: C.lblue }}>{c}</span>;
+            if (kind === 'missing' && i === 2) return <span key={i} style={{ ...s, maxWidth: em * (1 - k), opacity: 1 - k, transform: `translateY(${-k * 30}px)`, color: C.orange }}>{c}</span>;
             if (kind === 'swapped' && (i === 3 || i === 4)) {
                 const dir = i === 3 ? 1 : -1;
-                return <span key={i} style={{ ...s, transform: `translate(${dir * k * em * 0.95}px, ${-Math.sin(Math.PI * k) * 22 * dir}px)`, color: k > 0 && k < 1 ? C.lblue : undefined }}>{c}</span>;
+                return <span key={i} style={{ ...s, transform: `translate(${dir * k * em * 0.95}px, ${-Math.sin(Math.PI * k) * 22 * dir}px)`, color: k > 0 && k < 1.2 ? C.orange : undefined }}>{c}</span>;
             }
             return <span key={i} style={s}>{c}</span>;
         })}</span>} style={pop(t, a - 0.45, 0.35)} />
     );
 }
 function Typos({ t }: { t: number }) {
-    const be = browserEdge();
-    const owns = rise(t, T.owns - 0.1, 0.4, 10, T.c12 + 0.3);
+    const owns = rise(t, T.lands + 0.4, 0.4, 10, T.c12 - 0.2);
     return (
         <>
             {TYPOS.map((ty, i) => {
@@ -131,8 +130,8 @@ function Typos({ t }: { t: number }) {
                     </div>
                 );
             })}
-            <div style={{ position: 'absolute', left: be.left, top: be.bottom + 26, width: be.right - be.left, textAlign: 'center', fontSize: 20, fontWeight: 600, color: C.teal, ...owns }}>
-                All 11 held by Amazon<div style={{ fontSize: 15, fontWeight: 500, color: C.soft, marginTop: 4 }}>registry checked {CHECKED}</div>
+            <div style={{ position: 'absolute', left: 1440, top: 676, fontSize: 28, fontWeight: 700, color: C.teal, whiteSpace: 'nowrap', ...owns }}>
+                All 11 held by Amazon<div style={{ fontSize: 17, fontWeight: 500, color: C.soft, marginTop: 4 }}>registry checked {CHECKED}</div>
             </div>
         </>
     );
@@ -166,12 +165,14 @@ function CameroonMap({ t }: { t: number }) {
     const label = rise(t, T.cameroon - 0.1, 0.45, 14);
     const sh = '0 2px 10px rgba(11,18,32,0.9)';
     return (
-        <div style={{ position: 'absolute', left: MAP.x, top: MAP.y, width: 1920, height: 1080, opacity: inK * (1 - ease(t, T.mapOff, 0.6)) }}>
+        <div style={{ position: 'absolute', left: MAP.x, top: MAP.y, width: 1920, height: 1080, opacity: inK * (1 - ease(t, T.mapOff, 0.8)) * (1 - 0.6 * ease(t, T.c14 - 0.3, 0.6)) }}>
             <Img src={staticFile('audio/where-does-it-go-1/img/cameroon-relief.png')} style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080 }} />
             <svg style={{ position: 'absolute', left: 0, top: 0 }} width="1920" height="1080" aria-hidden="true" fill="none">
                 <path d={map.others} stroke="rgba(255,255,255,0.16)" strokeWidth={1.5} />
                 <path d={map.border} stroke="#FFFFFF" strokeWidth={3.5} strokeLinejoin="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - border} />
             </svg>
+            {/* feathered edges: the map melts into the navy instead of ending in a rectangle */}
+            <div style={{ position: 'absolute', inset: 0, boxShadow: `inset 0 0 140px 90px ${C.navy}` }} />
             {map.cities.map((c) => (
                 <div key={c.name} style={{ opacity: ease(t, T.cameroon + 0.4, 0.4) }}>
                     <div style={{ position: 'absolute', left: c.x - (c.capital ? 12 : 9), top: c.y - (c.capital ? 12 : 9), width: c.capital ? 24 : 18, height: c.capital ? 24 : 18, borderRadius: '50%', background: '#FFFFFF', boxShadow: `0 0 0 4px ${C.navy}` }} />
@@ -187,7 +188,7 @@ function CameroonMap({ t }: { t: number }) {
 }
 /** 2018: the lookalikes (KrebsOnSecurity, 2018-03-29); 2024: the three most-copied brands (Zscaler ThreatLabz, 2024-09-10). */
 function Research({ t }: { t: number }) {
-    const card = rise(t, T.y2018 - 0.2, 0.5, 24, T.mapOff, 0.6);
+    const card = rise(t, T.y2018 - 0.2, 0.5, 24, T.mapOff, 0.8);
     if (Number(card.opacity) <= 0) return null;
     const n = Math.round(1000 * out2(prog(t, T.thousand - 0.15, T.thousand + 0.7)));
     const p2018 = 1 - smooth(prog(t, T.c14 - 0.3, T.c14 + 0.1));
@@ -200,7 +201,7 @@ function Research({ t }: { t: number }) {
             {p2018 > 0 && (
                 <div style={{ position: 'absolute', left: 44, top: 40, right: 44, opacity: p2018 }}>
                     <div style={kicker}>2018 · A SECURITY RESEARCHER FOUND</div>
-                    <div style={{ marginTop: 14, fontSize: 120, fontWeight: 800, letterSpacing: '-0.04em', fontVariantNumeric: 'tabular-nums' }}>{n.toLocaleString('en-US')}{n >= 1000 ? '+' : ''}</div>
+                    <div style={{ marginTop: 14, height: 140, fontSize: 120, fontWeight: 800, letterSpacing: '-0.04em', fontVariantNumeric: 'tabular-nums', opacity: ease(t, T.thousand - 0.2, 0.25) }}>{n.toLocaleString('en-US')}{n >= 1000 ? '+' : ''}</div>
                     <div style={{ fontSize: 30, fontWeight: 600, color: C.soft, marginTop: -6 }}>.cm lookalike domains</div>
                     {pills.map(([d, a], i) => {
                         const alert = pop(t, T.fake - 0.1 + i * 0.12, 0.35);
@@ -215,14 +216,14 @@ function Research({ t }: { t: number }) {
                             </div>
                         );
                     })}
-                    <div style={{ position: 'absolute', left: 300, top: 600, fontSize: 13, fontWeight: 700, letterSpacing: '0.14em', color: C.soft, opacity: ease(t, T.fake, 0.4) }}>FAKE ALERTS · ILLUSTRATION</div>
-                    <div style={{ position: 'absolute', left: 0, top: 630, fontSize: 15, color: C.soft }}>Source: KrebsOnSecurity, Mar 29, 2018</div>
+                    <div style={{ position: 'absolute', left: 300, top: 600, fontSize: 16, fontWeight: 700, letterSpacing: '0.12em', color: C.soft, opacity: ease(t, T.fake, 0.4) }}>FAKE ALERTS · ILLUSTRATION</div>
+                    <div style={{ position: 'absolute', left: 0, top: 632, fontSize: 17, color: C.soft }}>Source: KrebsOnSecurity, Mar 29, 2018</div>
                 </div>
             )}
             {p2024 > 0 && (
                 <div style={{ position: 'absolute', left: 44, top: 40, right: 44, opacity: p2024 }}>
                     <div style={kicker}>2024 · THE MOST-COPIED BRANDS</div>
-                    <div style={{ marginTop: 10, fontSize: 22, color: C.soft }}>in lookalike and typo domains</div>
+                    <div style={{ marginTop: 10, fontSize: 22, color: C.soft }}>share of typosquatting and brand-impersonation cases</div>
                     {bars.map(([b, v, col], i) => {
                         const g = ease(t, T.amazon14 - 0.9 + i * 0.35, 0.6);
                         return (
@@ -234,7 +235,7 @@ function Research({ t }: { t: number }) {
                             </div>
                         );
                     })}
-                    <div style={{ marginTop: 40, fontSize: 15, color: C.soft }}>Share of typosquatting and brand-impersonation cases. Source: Zscaler ThreatLabz, Sept 2024</div>
+                    <div style={{ marginTop: 40, fontSize: 17, color: C.soft }}>Source: Zscaler ThreatLabz, Sept 2024</div>
                 </div>
             )}
         </div>
@@ -252,10 +253,13 @@ function CmHome({ t }: { t: number }) {
     const ex = be.right - 46;
     const pts: [P, P, P, P] = [[x + pillW('amazon.cm', 30) / 2, y - 32], [x + 120, 900], [ex, be.bottom + 520], [ex, be.bottom + 6]];
     const draw = ease(t, T.even - 0.2, 1.7, inOut);
+    const ride = 0.82 * ease(t, T.even - 0.1, 1.7, inOut);
+    const [rx, ry] = bez(...pts, ride);
+    const w = pillW('amazon.cm', 30);
     return (
         <>
             <Thread pts={pts} draw={draw} color={C.teal} width={6} end="home" />
-            <DomainPill x={x} y={y} text="amazon.cm" style={pill} />
+            <DomainPill x={lerp(x, rx - w / 2, Math.min(1, ride * 4))} y={lerp(y, ry + 32, Math.min(1, ride * 4))} text="amazon.cm" style={pill} />
             <Pulses pts={pts} t={t} from={T.home14 - 0.2} to={T.home14} every={1} dur={1.1} />
         </>
     );
@@ -264,8 +268,8 @@ function CmHome({ t }: { t: number }) {
 export function PartC() {
     const t = useTime();
     if (t < at(10) - 1 || t > T.gone + 1) return null;
-    const cap = rise(t, T.whoever - 0.1, 0.45, 16, T.type - 0.4);
-    const fadeAll = 1 - ease(t, T.gone - 0.4, 0.7); // the typos make way for the wide shot
+    const cap = rise(t, T.whoever - 0.1, 0.45, 16, at(11) - 0.45, 0.3);
+    const fadeAll = 1 - ease(t, word(17, 'other') - 0.45, 0.7); // the typos make way for the three rows
     return (
         <div style={{ position: 'absolute', left: 0, top: 0, opacity: fadeAll }}>
             <Bubbles t={t} />
@@ -273,7 +277,7 @@ export function PartC() {
                 ...(cap.transform ? { transform: `translateX(-50%) ${cap.transform}` } : {}) }}>
                 Whoever holds it <span style={{ color: C.lblue }}>decides where they go.</span>
             </div>
-            <Typos t={t} />
+            <div style={{ position: 'absolute', left: 0, top: 0, opacity: (1 - ease(t, T.c12 - 0.2, 0.6)) + ease(t, T.even - 0.7, 0.6) }}><Typos t={t} /></div>
             <DotCm t={t} />
             <CameroonMap t={t} />
             <Research t={t} />

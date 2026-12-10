@@ -65,8 +65,9 @@ export function PartB() {
     const from: P = [lerp(LIST.x + 40, PILL_B[0], popK), lerp(LIST.y + 268, PILL_B[1], popK)];
     const to: P = [A_END.pill.left, A_END.pill.y];
     const pillXY: P = [lerp(from[0], to[0], ride), lerp(from[1], to[1], ride)];
-    const pillO = popK > 0 ? Math.min(1, popK * 3) * (1 - smooth(prog(t, T.picked + 0.6, T.picked + 0.85))) : 0;
-    const reg = rise(t, T.dot - 0.1, 0.4, 12, T.picked - 0.3, 0.3);
+    const pillO = popK > 0 ? Math.min(1, popK * 3) * (1 - smooth(prog(ride, 0.7, 0.97))) : 0;
+    const reg = rise(t, T.registered + 0.15, 0.4, 12);
+    const regO = Number(reg.opacity) * (1 - smooth(prog(ride, 0.5, 0.85)));
     // back home: Amazon's door, the thread pulsing, the name kept
     const th = aThread();
     const glow = smooth(prog(t, T.amazon - 0.2, T.amazon + 0.3)) * (1 - smooth(prog(t, voEnd(9) + 0.3, voEnd(9) + 0.9)));
@@ -100,7 +101,7 @@ export function PartB() {
                 const a = T.abra + i * 0.07;
                 const k = prog(t, a, a + 0.7);
                 if (k <= 0 || k >= 1) return null;
-                const x = CARD.x + 120 + i * 120 + jit(i, 2) * 30, y = CARD.y + 190 + jit(i, 4) * 70 - k * 60;
+                const x = CARD.x + 140 + i * 120 + jit(i, 2) * 30, y = CARD.y + 70 + jit(i, 4) * 30 - k * 60;
                 return <div key={i} style={{ position: 'absolute', left: x, top: y, fontSize: 34, color: C.lblue, opacity: Math.sin(Math.PI * k), transform: `scale(${0.6 + k}) rotate(${k * 90}deg)` }}>✦</div>;
             })}
 
@@ -118,9 +119,9 @@ export function PartB() {
             {bubble > 0 && line > 0 && (
                 <div style={{ position: 'absolute', left: 1330, top: CARD.y + 110, padding: '22px 34px', borderRadius: 24, background: '#FFFFFF', color: C.ink, fontSize: 60, fontWeight: 700,
                     letterSpacing: '-0.02em', opacity: bubble * line, transform: `scale(${0.8 + 0.2 * bubble})`, transformOrigin: '0 50%', boxShadow: '0 24px 50px rgba(0,0,0,0.35)', whiteSpace: 'nowrap' }}>
-                    “Cada<span style={{ display: 'inline-block', position: 'relative' }}>
-                        <span style={{ opacity: 1 - morph, filter: `blur(${morph * 6}px)` }}>bra</span>
-                        <span style={{ position: 'absolute', left: 0, top: 0, opacity: morph, filter: `blur(${(1 - morph) * 6}px)` }}>ver?</span>
+                    “Cada<span style={{ display: 'inline-grid' }}>
+                        <span style={{ gridArea: '1 / 1', opacity: 1 - morph, filter: `blur(${morph * 6}px)` }}>bra</span>
+                        <span style={{ gridArea: '1 / 1', opacity: morph, filter: `blur(${(1 - morph) * 6}px)` }}>ver?</span>
                     </span>”
                     <div style={{ position: 'absolute', left: 34, bottom: -34, fontSize: 18, fontWeight: 600, color: C.soft, letterSpacing: '0.04em', opacity: morph }}>what the lawyer heard</div>
                 </div>
@@ -144,7 +145,7 @@ export function PartB() {
 
             {/* relentless.com, registered; it goes back to its place */}
             {pillO > 0 && <DomainPill x={pillXY[0]} y={pillXY[1]} text="relentless.com" size={34} style={{ opacity: pillO, transform: `scale(${0.7 + 0.3 * Math.min(1, popK * 1.4)})` }} />}
-            <div style={{ position: 'absolute', left: PILL_B[0] + 6, top: PILL_B[1] + 50, ...kicker, fontSize: 20, ...reg }}>REGISTERED · SEP 25, 1994</div>
+            <div style={{ position: 'absolute', left: pillXY[0] + 6, top: pillXY[1] + 50, ...kicker, fontSize: 22, ...reg, opacity: regO }}>REGISTERED · SEP 25, 1994</div>
 
             {/* home: the door glows, the thread pulses, the name is kept */}
             {glow > 0 && <div style={{ position: 'absolute', left: be.left - 8, top: be.top - 8, width: be.right - be.left + 16, height: be.bottom - be.top + 16, borderRadius: 14,

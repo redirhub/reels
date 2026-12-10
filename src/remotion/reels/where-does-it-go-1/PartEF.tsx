@@ -35,8 +35,9 @@ const YOURS: { d: string; cap: string; y: number; a: number; to: 'q' | 'err' }[]
     { d: 'myretiredproduct.com', cap: 'a product you retired', y: 2650, a: 1, to: 'err' },
     { d: 'mybarnd.com', cap: 'a typo of your name', y: 2830, a: 2, to: 'q' },
 ];
-const X0 = 1150;
-const SITE: P = [2420, 2650];
+const X0 = 1500;
+const Q_X = 2640; // where their threads run out
+const SITE: P = [2720, 2650];
 const CHK = { x: 2820, y: 2380, w: 1240 };
 
 export function PartEF() {
@@ -46,6 +47,8 @@ export function PartEF() {
     const nowhere = smooth(prog(t, T.nowhere - 0.2, T.nowhere + 0.3));
     const home = ease(t, T.points - 0.15, 0.9, inOut);
     const logo = rise(t, T.redir - 0.2, 0.5, 16);
+    // the dead ends step aside while the camera is on the checker (they peeked in at its edge), and come back for "nowhere"
+    const endsO = 1 - ease(t, word(21, "we're") - 0.5, 0.4) + ease(t, at(22) - 0.2, 0.4);
     return (
         <>
             {/* E: your names */}
@@ -56,7 +59,7 @@ export function PartEF() {
                 const a = [T.old, T.product, T.typos][i] - 0.15;
                 const w = pillW(y.d, 32);
                 const from: P = [X0 + w + 4, y.y];
-                const qEnd: P = [2380, y.y];
+                const qEnd: P = [Q_X, y.y];
                 const out = curve(from, qEnd, 0);
                 const outDraw = ease(t, T.where - 0.3 + i * 0.12, 0.6) * (1 - home);
                 const homePts = curve(from, [SITE[0] - 6, SITE[1] + (i - 1) * 26], 30);
@@ -65,20 +68,30 @@ export function PartEF() {
                         <DomainPill x={X0} y={y.y} text={y.d} size={32} style={pop(t, a, 0.4)} />
                         <div style={{ position: 'absolute', left: X0 + 8, top: y.y + 40, fontSize: 20, fontWeight: 600, color: C.soft, ...rise(t, a + 0.15, 0.4, 8) }}>{y.cap}</div>
                         {/* people still type it */}
-                        {[0, 1].map((j) => {
-                            const s0 = T.someone - 0.1 + (i * 2 + j) * 0.22;
-                            const k = ease(t, s0, 0.6, inOut);
-                            if (k <= 0 || k >= 1) return null;
-                            const sx = lerp(X0 - 260, X0 - 8, k), sy = y.y + (j ? -60 : 60) * (1 - k);
-                            return <div key={j} style={{ position: 'absolute', left: sx - 8, top: sy - 8, width: 16, height: 16, borderRadius: 8, background: '#FFFFFF', boxShadow: '0 0 12px rgba(124,183,232,0.9)', opacity: Math.sin(Math.PI * k) }} />;
-                        })}
+                        {(() => {
+                            const s0 = T.someone - 0.25 + i * 0.3;
+                            const box = rise(t, s0, 0.25, 8);
+                            const gone = 1 - smooth(prog(t, s0 + 0.75, s0 + 0.95));
+                            const fly = ease(t, s0 + 0.8, 0.45, inOut);
+                            return (
+                                <>
+                                    {gone > 0 && Number(box.opacity) > 0 && (
+                                        <div style={{ position: 'absolute', left: 1075, top: y.y - 26, width: 380, height: 52, borderRadius: 26, background: '#FFFFFF', color: C.ink, display: 'flex', alignItems: 'center',
+                                            paddingLeft: 20, boxSizing: 'border-box', fontSize: 22, fontWeight: 500, boxShadow: '0 12px 26px rgba(0,0,0,0.35)', ...box, opacity: Number(box.opacity) * gone }}>
+                                            {typed(t, y.d, s0 + 0.1, s0 + 0.6, i + 4)}<span style={{ width: 2.5, height: 24, marginLeft: 2, background: C.blue }} />
+                                        </div>
+                                    )}
+                                    {fly > 0 && fly < 1 && <div style={{ position: 'absolute', left: lerp(1455, X0 - 6, fly) - 8, top: y.y - 8, width: 16, height: 16, borderRadius: 8, background: '#FFFFFF', boxShadow: '0 0 12px rgba(124,183,232,0.9)' }} />}
+                                </>
+                            );
+                        })()}
                         {/* …where do they go? nowhere */}
-                        <Thread pts={out} draw={outDraw} color={y.to === 'err' ? '#5B6676' : C.blue} width={5} />
-                        {outDraw > 0.95 && (y.to === 'q' ? (
-                            <div style={{ position: 'absolute', left: qEnd[0] + 10, top: y.y - 44, fontSize: 70, fontWeight: 800, color: nowhere > 0 ? C.red : C.lblue, opacity: 1 - home }}>?</div>
+                        <Thread pts={out} draw={outDraw} color={y.to === 'err' ? '#5B6676' : C.blue} width={5} opacity={endsO} />
+                        {outDraw > 0.95 && endsO > 0 && (y.to === 'q' ? (
+                            <div style={{ position: 'absolute', left: qEnd[0] + 10, top: y.y - 44, fontSize: 70, fontWeight: 800, color: nowhere > 0 ? C.red : C.lblue, opacity: (1 - home) * endsO }}>?</div>
                         ) : (
-                            <div style={{ position: 'absolute', left: qEnd[0] + 10, top: y.y - 40, width: 230, height: 80, borderRadius: 14, background: '#E9EDF2', color: C.ink, padding: '12px 18px', boxSizing: 'border-box', opacity: 1 - home }}>
-                                <div style={{ fontSize: 26, fontWeight: 800, color: C.red }}>404</div><div style={{ fontSize: 16, color: C.ink2 }}>Page not found</div>
+                            <div style={{ position: 'absolute', left: qEnd[0] + 10, top: y.y - 40, width: 270, height: 80, borderRadius: 14, background: '#E9EDF2', color: C.ink, padding: '12px 18px', boxSizing: 'border-box', opacity: (1 - home) * endsO }}>
+                                <div style={{ fontSize: 24, fontWeight: 800, color: C.red }}>✕ Can't be reached</div><div style={{ fontSize: 17, color: C.ink2 }}>This site can't be reached</div>
                             </div>
                         ))}
                         {/* F: pointed home */}
@@ -156,7 +169,7 @@ function EndCard({ t }: { t: number }) {
         <>
             <Thread pts={pts} draw={thread} end="arrive" />
             <div style={{ position: 'absolute', left: 1400, top: 3420 }}>
-                <div style={{ ...kicker, fontSize: 22, opacity: ttl(0) }}>WHERE DOES IT GO? · #1 · RELENTLESS.COM</div>
+                <div style={{ ...kicker, fontSize: 22, opacity: ttl(0) }}>EPISODE #1 · RELENTLESS.COM</div>
                 <div style={{ marginTop: 16, fontSize: 120, fontWeight: 800, letterSpacing: '-0.045em', lineHeight: 1, whiteSpace: 'nowrap' }}>
                     {'Where Does It Go?'.split('').map((ch, i) => <span key={i} style={{ display: 'inline-block', whiteSpace: 'pre', opacity: ttl(i + 1), transform: `translateY(${(1 - ttl(i + 1)) * 30}px)` }}>{ch}</span>)}
                 </div>

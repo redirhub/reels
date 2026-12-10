@@ -9,7 +9,7 @@ import { curve, DomainPill, kicker, pillW, pop, Pulses, rise, Thread, typed } fr
 import { BAR, BH, BW, Lock, TOP } from './Opening';
 import { aThread } from './PartB';
 import { at, voEnd, word, wordEnd } from './timeline';
-import { A_END, back, C, CHECKED, ease } from './world';
+import { A_END, back, C, CHECKED, ease, smooth } from './world';
 
 const T = {
     almost: word(15, 'almost'),
@@ -40,6 +40,17 @@ export const B2 = { cx: A_END.browser.cx, cy: 1420, s: A_END.browser.s };
 const edge2 = () => ({ left: B2.cx - (BW / 2) * B2.s, right: B2.cx + (BW / 2) * B2.s, top: B2.cy - (BH / 2) * B2.s, bottom: B2.cy + (BH / 2) * B2.s });
 const ROW3: [string, number][] = [['relentlss.com', 1720], ['relentlesss.com', 1840], ['relentess.com', 1960]];
 
+/** Where relentless loses its second s: a small orange gap with a caret under it and the s floating above. */
+function MissingS({ k }: { k: number }) {
+    const open = smooth(Math.min(1, k * 2.5));
+    return (
+        <span style={{ display: 'inline-block', position: 'relative', width: `${0.55 * open}em`, height: '1em' }}>
+            <span style={{ position: 'absolute', left: '50%', bottom: -14, transform: 'translateX(-50%)', color: C.orange, fontSize: '0.8em', fontWeight: 800, opacity: open }}>^</span>
+            <span style={{ position: 'absolute', left: '50%', top: '-1.2em', transform: `translateX(-50%) translateY(${(1 - open) * 10}px)`, color: C.orange, fontWeight: 800, opacity: open }}>s</span>
+        </span>
+    );
+}
+
 function Window({ t }: { t: number }) {
     const typedText = typed(t, URL2, T.typeA, T.typeB, 11);
     const loading = t >= ENTER && t < PAINT;
@@ -49,7 +60,7 @@ function Window({ t }: { t: number }) {
     const bar = t < ENTER ? 0 : Math.min(1, prog(t, ENTER, PAINT));
     const key = ease(t, ENTER - 0.5, 0.3) * (1 - ease(t, ENTER + 0.35, 0.25));
     const press = t >= ENTER - 0.06 ? 1 : 0;
-    const sGone = prog(t, T.s - 0.05, T.s + 0.75);
+    const sGone = prog(t, T.s - 0.15, T.s + 0.5);
     const notAmazon = pop(t, T.not, 0.4);
     const rec = rise(t, T.registered - 0.1, 0.45, 14);
     const market = pop(t, T.market - 0.2, 0.4);
@@ -77,12 +88,11 @@ function Window({ t }: { t: number }) {
             {paint < 1 && t < ENTER + 0.3 && (
                 <div style={{ position: 'absolute', left: 440, top: TOP + BAR + 300, width: 720, height: 64, borderRadius: 32, background: '#FFFFFF', boxShadow: '0 14px 34px rgba(16,24,40,0.18), 0 0 0 1px rgba(16,24,40,0.08)',
                     display: 'flex', alignItems: 'center', paddingLeft: 30, boxSizing: 'border-box', fontSize: 26, opacity: 1 - ease(t, ENTER + 0.05, 0.2) }}>
-                    <span style={{ fontWeight: 500, position: 'relative' }}>
-                        {typedText}
-                        {typedText.length >= 9 && sGone > 0 && sGone < 1 && (
-                            <span style={{ position: 'absolute', left: 'calc(9ch - 0.1ch)', top: 0, color: C.orange, fontWeight: 700, opacity: Math.sin(Math.PI * Math.min(1, sGone * 1.3)),
-                                transform: `translateY(${-30 - sGone * 30}px) scale(${1.4 - 0.4 * sGone})` }}>s</span>
-                        )}
+                    <span style={{ fontWeight: 500, display: 'inline-flex', alignItems: 'baseline' }}>
+                        {typedText.slice(0, 9)}
+                        {/* the missing s: a gap opens where it should be, marked in orange, held until Enter */}
+                        {typedText.length >= 9 && <MissingS k={sGone} />}
+                        {typedText.slice(9)}
                     </span>
                     <span style={{ width: 2.5, height: 30, marginLeft: 2, background: C.blue }} />
                 </div>
@@ -119,7 +129,7 @@ function Window({ t }: { t: number }) {
                     </div>
                     <div style={{ position: 'absolute', left: 1040, top: 160, padding: '14px 30px', borderRadius: 14, border: `6px solid ${C.red}`, color: C.red, fontSize: 48, fontWeight: 800,
                         letterSpacing: '0.04em', transform: `rotate(-6deg) ${notAmazon.transform}`, opacity: notAmazon.opacity }}>NOT AMAZON</div>
-                    <div style={{ position: 'absolute', left: 1040, top: 330, fontSize: 26, fontWeight: 700, color: C.ink2, ...market }}>On the market.</div>
+                    <div style={{ position: 'absolute', left: 1040, top: 330, fontSize: 32, fontWeight: 800, color: C.ink, ...market }}>On the market.</div>
                 </div>
             )}
         </div>
@@ -153,11 +163,14 @@ export function PartD() {
                 <div style={{ position: 'absolute', left: A_END.pill.left - 14, top: A_END.pill.y - 48, width: A_END.pill.right - A_END.pill.left + 28, height: 96, borderRadius: 48,
                     border: `4px solid ${C.lblue}`, opacity: ring, transform: `scale(${1.15 - 0.15 * ring})` }} />
             )}
-            {ring > 0 && <div style={{ position: 'absolute', left: A_END.pill.left + 20, top: A_END.pill.y - 140, fontSize: 70, fontWeight: 800, color: C.lblue, opacity: ring }}>?</div>}
+            {ring > 0 && ['relentles.com', 'relentlss.com', 'relentess.com'].map((d, i) => (
+                <div key={d} style={{ position: 'absolute', left: A_END.pill.left + 10 + i * 40, top: A_END.pill.y + 90 + i * 74, fontSize: 30, fontWeight: 500, color: C.lblue,
+                    opacity: ring * (0.55 - i * 0.12) * ease(t, T.almost + i * 0.12, 0.35), whiteSpace: 'nowrap' }}>{d} <span style={{ fontWeight: 800 }}>?</span></div>
+            ))}
 
             {/* row 2 */}
             <Thread pts={p2Pts} draw={p2Draw} color="#5B6676" width={6} end="dead" />
-            <DomainPill x={A_END.pill.left} y={B2.cy} text={<span>relentle<span style={{ color: C.soft }}>s</span>.com</span>} size={34} style={p2} />
+            <DomainPill x={A_END.pill.left} y={B2.cy} text={<span style={{ display: 'inline-flex', alignItems: 'baseline' }}>relentles<span style={{ color: C.orange, fontWeight: 800, margin: '0 0.08em' }}>‸</span>.com</span>} size={34} style={p2} />
             {/* row 3 */}
             {ROW3.map(([d, y], i) => {
                 const a = T.typos - 0.15 + i * 0.18;
@@ -175,13 +188,13 @@ export function PartD() {
                 );
             })}
             {deadEnd > 0 && (
-                <div style={{ position: 'absolute', left: 2800, top: 1815, fontSize: 30, fontWeight: 800, color: C.red, opacity: deadEnd, whiteSpace: 'nowrap' }}>0 of 4 lead to Amazon</div>
+                <div style={{ position: 'absolute', left: 2800, top: 1790, fontSize: 48, fontWeight: 800, color: C.red, opacity: deadEnd, whiteSpace: 'nowrap' }}>0 of 4 lead to Amazon</div>
             )}
             {/* row 1, the kept name, pulses; the two lines */}
             <Pulses pts={th} t={t} from={T.still - 0.2} to={voEnd(18)} every={0.7} />
             <div style={{ position: 'absolute', left: 1480, top: 360, fontSize: 84, fontWeight: 800, letterSpacing: '-0.035em', whiteSpace: 'nowrap', ...still }}>Still the address.</div>
             <div style={{ position: 'absolute', left: 2890, top: 1370, fontSize: 64, fontWeight: 800, letterSpacing: '-0.03em', whiteSpace: 'nowrap', color: C.soft, ...spelling }}>Not every spelling.</div>
-            <div style={{ position: 'absolute', left: 2800, top: 1862, fontSize: 18, color: C.soft, opacity: deadEnd, whiteSpace: 'nowrap' }}>registry and traces checked {CHECKED}</div>
+            <div style={{ position: 'absolute', left: 2800, top: 1860, fontSize: 22, color: C.soft, opacity: deadEnd, whiteSpace: 'nowrap' }}>registry and traces checked {CHECKED}</div>
         </>
     );
 }
