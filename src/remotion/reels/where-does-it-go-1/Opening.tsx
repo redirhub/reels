@@ -9,7 +9,7 @@ import type { CSSProperties } from 'react';
 import { AbsoluteFill } from 'remotion';
 import { prog, useTime } from '../../lib/anim';
 import { voEnd, word, wordEnd } from './timeline';
-import { AmazonLogo, back, bez, bezPath, C, ease, FONT, Floor, inOut, jit, lerp, out, out3, Pill, smooth, type P } from './world';
+import { AmazonLogo, back, bez, bezPath, C, CHECKED, ease, FONT, Floor, inOut, jit, lerp, out, out3, Pill, smooth, type P } from './world';
 
 // ---------------------------------------------------------------- timing, from her words
 const T = {
@@ -221,11 +221,13 @@ function Cursor({ t }: { t: number }) {
 }
 
 // ---------------------------------------------------------------- the world around it
-/** Names from the story, far off in the dark, revealed as the camera pulls back; they drift at their own depth. */
+/** Far off in the dark, revealed as the camera pulls back: real typos of "amazon". Every one is held by Amazon
+    Technologies and lands on www.amazon.com (RDAP + trace, 2026-12-10, fact-check-claude.md), so a viewer who tries
+    one finds Amazon. They drift at their own depth. */
 const FAR: [string, number, number, number][] = [
-    ['awake.com', 1500, 150, 0.45], ['browse.com', 1760, 900, 0.6], ['bookmall.com', 760, 960, 0.35], ['amzon.com', 2050, 330, 0.5],
-    ['amazn.com', 980, 110, 0.3], ['amaozn.com', 1720, 1010, 0.4], ['amazon.cm', 2200, 760, 0.55], ['amazom.com', 120, 980, 0.3],
-    ['browse.com', -420, 170, 0.35], ['awake.com', -760, 940, 0.5], ['bookmall.com', -260, 1010, 0.45],
+    ['amzon.com', 1500, 150, 0.45], ['amazoon.com', 1760, 900, 0.6], ['amaon.com', 760, 960, 0.35], ['amazn.com', 2050, 330, 0.5],
+    ['anazon.com', 980, 110, 0.3], ['amaozn.com', 1720, 1010, 0.4], ['amazonn.com', 2200, 760, 0.55], ['amazom.com', 120, 980, 0.3],
+    ['amzaon.com', -420, 170, 0.35], ['amozon.com', -760, 940, 0.5], ['amazno.com', -260, 1010, 0.45],
 ];
 
 function Thread({ t, a, b, draw, opacity = 1 }: { t: number; a: P; b: P; draw: number; opacity?: number }) {
@@ -337,10 +339,14 @@ export function Opening() {
 
             {/* the record: who holds relentless.com */}
             {rec > 0 && (
-                <div style={{ position: 'absolute', left: 330 + pan, top: 404 + (1 - rec) * 14, opacity: rec, display: 'flex', gap: 26, padding: '14px 22px', borderRadius: 14,
+                <div style={{ position: 'absolute', left: 330 + pan, top: 372 + (1 - rec) * 14, opacity: rec, padding: '14px 22px 12px', borderRadius: 14,
                     background: 'rgba(21,28,37,0.92)', border: '1px solid rgba(124,183,232,0.25)', fontSize: 18 }}>
-                    <div><div style={{ fontSize: 13, letterSpacing: '0.14em', color: C.lblue, fontWeight: 700 }}>HELD BY</div><div style={{ marginTop: 4, fontWeight: 600 }}>Amazon Technologies, Inc.</div></div>
-                    <div><div style={{ fontSize: 13, letterSpacing: '0.14em', color: C.lblue, fontWeight: 700 }}>SINCE</div><div style={{ marginTop: 4, fontWeight: 600 }}>Sep 25, 1994</div></div>
+                    <div style={{ display: 'flex', gap: 26 }}>
+                        <div><div style={{ fontSize: 13, letterSpacing: '0.14em', color: C.lblue, fontWeight: 700 }}>HELD BY</div><div style={{ marginTop: 4, fontWeight: 600 }}>Amazon Technologies, Inc.</div></div>
+                        <div><div style={{ fontSize: 13, letterSpacing: '0.14em', color: C.lblue, fontWeight: 700 }}>SINCE</div><div style={{ marginTop: 4, fontWeight: 600 }}>Sep 25, 1994</div></div>
+                    </div>
+                    {/* the side note: still held, as of the day we checked */}
+                    <div style={{ marginTop: 10, paddingTop: 8, borderTop: '1px solid rgba(124,183,232,0.18)', fontSize: 14, color: C.soft }}>Still held today · registry checked {CHECKED}</div>
                 </div>
             )}
 

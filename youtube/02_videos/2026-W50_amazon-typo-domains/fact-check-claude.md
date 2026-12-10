@@ -162,3 +162,33 @@ public, which the line says), and beat 16 "A name you let go doesn't just disapp
 (✅ as a general statement, shown with relentless's typos: relentles.com was re-registered by a drop-catcher in 2025).
 Beat 9 now says "More than thirty years later" (✅ 32 years). Beat 20 names one researcher (✅ Krebs: Matthew
 Chambers). Beat 21 says "among the top three targeted brands" (✅ Zscaler wording).
+
+# Dec 10 · the typos in the opening's background (Leo: real Amazon typos a viewer can try)
+
+Live from this session's server, 2026-12-10: Verisign RDAP (registrar, created), MarkMonitor RDAP (registrant),
+and `curl -L` from `http://<domain>` to where it lands.
+
+| Domain | Created | Registrant | Lands on | Used |
+|---|---|---|---|---|
+| amzon.com | 1998-04-22 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amazn.com | 1997-07-19 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amaozn.com | 1998-07-20 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amazom.com | 1997-09-22 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amazoon.com | 2001-01-24 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amzaon.com | 2002-04-19 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amazonn.com | 1998-11-16 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amaon.com | 2000-11-13 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| anazon.com | 1997-07-19 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amazno.com | 1998-10-31 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amozon.com | 1997-08-01 | Amazon Technologies, Inc. | https://www.amazon.com/ | ✅ |
+| amazin.com | 2000-03-06 | not Amazon (Network Solutions; stays on amazin.com) | http://amazin.com/ | ❌ left out |
+| amazone.com | 1996-08-09 | Amazon Technologies, Inc. | https://www.amazon.fr/ | ❌ left out (not amazon.com) |
+| amzn.com | 1997-06-17 | Amazon Technologies, Inc. | https://www.amazon.com/ | ❌ left out (Amazon's short name, not a typo) |
+
+## Dec 10 · relentless.com, for the on-screen side note
+
+Verisign RDAP: created 1994-09-25, expires 2027-04-16; MarkMonitor RDAP: registrant Amazon Technologies, Inc.
+(Hostmaster, Amazon Legal Dept.); `curl -L http://relentless.com` → https://www.amazon.com/ in 2 redirects.
+On screen (Leo, Dec 10): the record card carries the side note "Still held today · registry checked Dec 10, 2026",
+so "owned it for more than thirty years, and still does" is dated. The date is one constant (`CHECKED` in
+`src/remotion/reels/where-does-it-go-1/world.tsx`): re-run these checks within 48 h of the final render and move it.

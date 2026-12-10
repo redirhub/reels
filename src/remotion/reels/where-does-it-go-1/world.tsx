@@ -21,6 +21,9 @@ export const C = {
     chrome: '#EEF1F5', // browser chrome
 } as const;
 export const FONT = "'Inter', system-ui, sans-serif";
+/** The date every live fact on screen was last checked (ownership, traces). On screen as a side note, so "still does"
+    is pinned to a day. Re-run the checks within 48 h of the final render and move this date (fact-check-claude.md). */
+export const CHECKED = 'Dec 10, 2026';
 
 /** Easing: everything eases out (Leo: ease-out only); camera moves ease in and out. */
 export const out = (x: number) => 1 - Math.pow(1 - clamp(x), 4);
