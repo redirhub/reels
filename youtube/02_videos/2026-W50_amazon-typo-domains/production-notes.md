@@ -60,3 +60,16 @@
 - Assembly (`layout.json`): 0.35 s between passages; 2.4 s before part B (the series title holds), 0.7-0.8 s before
   the twist and your names; 1.1 s after "one S short" (the typing and the page load); 12 s end screen. 2:45 in all.
 - "relentles" and "relentless" sound the same; the picture spells the difference (the missing s drops away in orange).
+
+## Voice (v3.2, Dec 11): the tone
+
+- Leo: the delivery was too optimistic; the film is about curiosity and mystery. Mysterious, not dramatic. Same
+  narrator (Sarah), same model and settings, same words: only the v4 delivery tags changed (script.md v3.2; the
+  playful, amused, warm and confident tags became low, curious, measured, dry, intrigued, calm).
+- All 7 passages re-taken (3 takes each; 6 for the opening and the .cm section). The bright v3.1 takes are kept in
+  `voiceover/v3.1-bright/`.
+- Picking rule for this tone: a lower, quieter read measures flatter than W46's brighter one by design, so takes
+  were picked word-complete and not monotone (pitch spread about 11 st or more; the 8-9 st takes sound robotic):
+  p01 t2 · p02 t2 · p03 t1 · p04 t3 · p05 t3 · p06 t1 · p07 t1.
+- 2:49.5 with the same pauses (the slower delivery adds 4.8 s). Whisper on the assembled voice: 0.968
+  (`voiceover/whisper-report.md`); beat 22's "points it home" was heard as "points at home".

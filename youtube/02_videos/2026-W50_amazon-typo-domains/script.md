@@ -1,6 +1,6 @@
 # W50 · Where Does It Go? #1 · "Type relentless.com and You Land on Amazon. Why?"
 
-Script **v3.1, 2026-12-10** (Leo: direction approved Dec 10; beats 8-9 tightened: awake.com and browse.com cut, beat 9 no longer repeats beat 4's question), rewritten after Leo's notes on the rough cut (5.2/10): the story
+Script **v3.2, 2026-12-11** (Leo: a mysterious, curious tone, not optimistic, not dramatic; same narrator, same words: only the delivery tags changed) (Leo: direction approved Dec 10; beats 8-9 tightened: awake.com and browse.com cut, beat 9 no longer repeats beat 4's question), rewritten after Leo's notes on the rough cut (5.2/10): the story
 now runs root → question → how it happened → twist → your names → reward, each part ending on the question the next one
 answers. RedirHub appears only in the last part, as the reward for watching to the end; no disclaimer; no chapter
 cards. v2.2 is kept word for word in `script-v2.2.md`. Words in [brackets] are ElevenLabs v4 delivery tags (performed,
@@ -8,61 +8,61 @@ not spoken); "…" marks a breath. Target ≈ 3:00 at her natural pace (~165 wpm
 
 ## A · The trick (show it happening)
 
-**1.** [playful, curious] Open a new tab. Type relentless dot com… and hit enter.
+**1.** [quietly curious] Open a new tab. Type relentless dot com… and hit enter.
 
-**2.** [surprised, amused] You're on Amazon.
+**2.** [low, intrigued] You're on Amazon.
 
-**3.** [knowing] Not a glitch. Amazon owns this name… and has pointed it at its own front door for more than thirty years.
+**3.** [measured, a little mysterious] Not a glitch. Amazon owns this name… and has pointed it at its own front door for more than thirty years.
 
-**4.** [intrigued, leaning in] So why would the biggest store on earth hang on to a word it never used?
+**4.** [low, curious] So why would the biggest store on earth hang on to a word it never used?
 
 ## B · The root: the name it almost had
 
-**5.** [storytelling, warm] Because in 1994, Amazon wasn't Amazon. Jeff Bezos called it Cadabra… as in abracadabra.
+**5.** [storytelling, low] Because in 1994, Amazon wasn't Amazon. Jeff Bezos called it Cadabra… as in abracadabra.
 
-**6.** [amused, playful] Until his lawyer heard it over the phone as "cadaver."
+**6.** [dry] Until his lawyer heard it over the phone as "cadaver."
 
-**7.** [storytelling] So Bezos wrote a list of new names. One of them was Relentless. That September, he registered relentless dot com.
+**7.** [measured] So Bezos wrote a list of new names. One of them was Relentless. That September, he registered relentless dot com.
 
-**8.** [thoughtful] He picked Amazon instead. But he never let relentless go.
+**8.** [thoughtful, low] He picked Amazon instead. But he never let relentless go.
 
-**9.** [intrigued] That's how Amazon got the name. It isn't why it never let go.
+**9.** [intrigued, slower] That's how Amazon got the name. It isn't why it never let go.
 
 ## C · Why you keep it
 
-**10.** [knowing, warm, a little playful] Because people still type it. A name doesn't stop working when you stop using it… and whoever holds it decides where those people end up.
+**10.** [knowing, low] Because people still type it. A name doesn't stop working when you stop using it… and whoever holds it decides where those people end up.
 
-**11.** [delighted, quick] Amazon knows this better than anyone. Type Amazon with a letter missing. Two letters swapped. Every one lands back home, because Amazon owns them.
+**11.** [curious, measured] Amazon knows this better than anyone. Type Amazon with a letter missing. Two letters swapped. Every one lands back home, because Amazon owns them.
 
-**12.** [serious, low] Here's why it bothers. Drop the O from dot com and you get dot C-M: the internet ending of Cameroon.
+**12.** [low, mysterious] Here's why it bothers. Drop the O from dot com and you get dot C-M: the internet ending of Cameroon.
 
-**13.** [serious] In 2018, a security researcher found more than a thousand dot C-M lookalikes of Walmart, Chase and Costco. People who slipped landed on fake virus alerts.
+**13.** [serious, measured] In 2018, a security researcher found more than a thousand dot C-M lookalikes of Walmart, Chase and Costco. People who slipped landed on fake virus alerts.
 
-**14.** [matter-of-fact] And in 2024, Amazon was among the three brands copied most. So it holds those doors first. Even amazon dot C-M takes you home.
+**14.** [matter-of-fact, low] And in 2024, Amazon was among the three brands copied most. So it holds those doors first. Even amazon dot C-M takes you home.
 
 ## D · The twist
 
-**15.** [setting up] So Amazon guards every way you could mistype its name. We wondered… does it guard the name it almost had?
+**15.** [curious, low] So Amazon guards every way you could mistype its name. We wondered… does it guard the name it almost had?
 
-**16.** [curious, quick] We typed relentless one S short.
+**16.** [low, curious] We typed relentless one S short.
 
-**17.** [surprised] Not Amazon. A for-sale page. Somebody registered relentles dot com last year, and it's on the market. The other typos we tried? Parked pages. Not one leads to Amazon.
+**17.** [dry, intrigued] Not Amazon. A for-sale page. Somebody registered relentles dot com last year, and it's on the market. The other typos we tried? Parked pages. Not one leads to Amazon.
 
-**18.** [wry] Relentless never became the name. It's still the address… just not every spelling of it.
+**18.** [low, reflective] Relentless never became the name. It's still the address… just not every spelling of it.
 
 ## E · Your names
 
-**19.** [warm, turning to the viewer] You're not Amazon. But you have names like these. An old brand. A product you retired. The typos of your own name.
+**19.** [calm, turning to the viewer] You're not Amazon. But you have names like these. An old brand. A product you retired. The typos of your own name.
 
-**20.** [thoughtful] Someone still types them. The only question is… where do they go?
+**20.** [low, curious] Someone still types them. The only question is… where do they go?
 
 ## F · The reward
 
-**21.** [warm] That's the question we follow for a living. We're RedirHub. Every trace in this video, you can run yourself, free, in our Redirect Checker.
+**21.** [calm, matter-of-fact] That's the question we follow for a living. We're RedirHub. Every trace in this video, you can run yourself, free, in our Redirect Checker.
 
-**22.** [confident] And when a name leads nowhere, RedirHub points it home, padlock on.
+**22.** [calm, assured] And when a name leads nowhere, RedirHub points it home, padlock on.
 
-**23.** [friendly] Which domain should we follow next? Tell us in the comments.
+**23.** [curious, inviting] Which domain should we follow next? Tell us in the comments.
 
 ---
 
