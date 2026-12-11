@@ -8,7 +8,7 @@ not spoken); "…" marks a breath. Target ≈ 3:00 at her natural pace (~165 wpm
 
 ## A · The trick (show it happening)
 
-**1.** [quietly curious] Open a new tab. Type relentless dot com… and hit enter.
+**1.** [curious, measured] Open a new tab. Type relentless dot com… and hit enter.
 
 **2.** [low, intrigued] You're on Amazon.
 

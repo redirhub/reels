@@ -334,7 +334,7 @@ export function Opening() {
                     transform: `scale(${back(prog(t, PAN + PAN_D * 0.8, PAN + PAN_D * 0.8 + 0.35), 2)})` }} />
             )}
             {backDraw > 0.85 && (
-                <div style={{ position: 'absolute', left: back2[0] - 70, top: back2[1] + 30, width: 140, textAlign: 'center', fontSize: 30, fontWeight: 700, color: C.lblue,
+                <div style={{ position: 'absolute', left: back2[0] - 70, top: back2[1] - 64, width: 140, textAlign: 'center', fontSize: 30, fontWeight: 700, color: C.lblue,
                     opacity: ease(t, PAN + PAN_D * 0.82, 0.3) * nodeO, letterSpacing: '0.04em' }}>1994</div>
             )}
 

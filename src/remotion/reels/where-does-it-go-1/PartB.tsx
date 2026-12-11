@@ -109,13 +109,13 @@ export function PartB() {
             {line > 0 && (
                 <svg style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', opacity: line }} width="1" height="1" aria-hidden="true">
                     <path d={Array.from({ length: 61 }, (_, i) => {
-                        const u = i / 60, x = CARD.x + CARD.w + 20 + u * 330 * wave;
+                        const u = i / 60, x = CARD.x + CARD.w + 96 + u * 250 * wave;
                         const y = CARD.y + 190 + Math.sin(u * 22 - t * 14) * 16 * Math.sin(Math.PI * u) * (0.4 + 0.6 * smooth(prog(t, T.phone, T.cadaver)));
                         return `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`;
                     }).join(' ')} stroke={C.lblue} strokeWidth={4} fill="none" strokeLinecap="round" />
                 </svg>
             )}
-            {line > 0 && <Handset x={CARD.x + CARD.w - 6} y={CARD.y + 160} o={line} />}
+            {line > 0 && <Handset x={CARD.x + CARD.w + 30} y={CARD.y + 162} o={line} />}
             {bubble > 0 && line > 0 && (
                 <div style={{ position: 'absolute', left: 1330, top: CARD.y + 110, padding: '22px 34px', borderRadius: 24, background: '#FFFFFF', color: C.ink, fontSize: 60, fontWeight: 700,
                     letterSpacing: '-0.02em', opacity: bubble * line, transform: `scale(${0.8 + 0.2 * bubble})`, transformOrigin: '0 50%', boxShadow: '0 24px 50px rgba(0,0,0,0.35)', whiteSpace: 'nowrap' }}>

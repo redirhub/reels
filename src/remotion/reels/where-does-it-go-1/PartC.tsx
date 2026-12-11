@@ -126,7 +126,7 @@ function Typos({ t }: { t: number }) {
                         <Thread pts={typoThread(i)} draw={draw} color={C.teal} width={5} end="home" />
                         {i < 2 && t < a + 0.6 ? <TypoMoment t={t} x={ty.x} y={ty.y} a={a} kind={i === 0 ? 'missing' : 'swapped'} />
                             : <DomainPill x={ty.x} y={ty.y} text={ty.d} style={i < 2 ? {} : pop(t, a, 0.35)} />}
-                        {t > T.guards - 0.2 && <Padlock x={ty.x + pw + 22} y={ty.y} s={0.9} style={lock} />}
+                        {t > T.guards - 0.2 && <Padlock x={ty.x + pw + 46} y={ty.y} s={0.9} style={lock} />}
                     </div>
                 );
             })}

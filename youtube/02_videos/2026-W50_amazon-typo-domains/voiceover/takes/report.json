@@ -466,5 +466,53 @@
    "- c",
    "- m"
   ]
+ },
+ "p01-t7": {
+  "match": 0.97,
+  "spread_st": 11.08,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.76,
+  "wpm": 172.3,
+  "max_gap": 1.0,
+  "peak": 0.502,
+  "heard": "Open  a  new  tab,  type  relentless .com,  and  hit  enter.  You're  on  Amazon.  Not  a  glitch.  Amazon  owns  this  name  and  has  pointed  it  at  its  own  front  door  for  more  than  30  years.  So  why  would  the  biggest  store  on  earth  hang  on  to  a  word  it  never  used?",
+  "diff": [
+   "- dot",
+   "- thirty",
+   "+ 30"
+  ]
+ },
+ "p01-t8": {
+  "match": 0.97,
+  "spread_st": 9.33,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.92,
+  "wpm": 170.8,
+  "max_gap": 1.0,
+  "peak": 0.597,
+  "heard": "Open  a  new  tab.  Type  relentless .com  and  hit  enter.  You're  on  Amazon.  Not  a  glitch.  Amazon  owns  this  name  and  has  pointed  it  at  its  own  front  door  for  more  than  30  years.  So  why  would  the  biggest  store  on  earth  hang  on  to  a  word  it  never  used?",
+  "diff": [
+   "- dot",
+   "- thirty",
+   "+ 30"
+  ]
+ },
+ "p01-t9": {
+  "match": 0.97,
+  "spread_st": 10.42,
+  "w46_spread_st": 13.58,
+  "pitch_ok": false,
+  "dur": 17.68,
+  "wpm": 173.1,
+  "max_gap": 0.96,
+  "peak": 0.512,
+  "heard": "Open  a  new  tab,  type  relentless .com,  and  hit  enter.  You're  on  Amazon.  Not  a  glitch.  Amazon  owns  this  name  and  has  pointed  it  at  its  own  front  door  for  more  than  30  years.  So  why  would  the  biggest  store  on  earth  hang  on  to  a  word  it  never  used?",
+  "diff": [
+   "- dot",
+   "- thirty",
+   "+ 30"
+  ]
  }
 }

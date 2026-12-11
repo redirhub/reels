@@ -73,3 +73,7 @@
   p01 t2 · p02 t2 · p03 t1 · p04 t3 · p05 t3 · p06 t1 · p07 t1.
 - 2:49.5 with the same pauses (the slower delivery adds 4.8 s). Whisper on the assembled voice: 0.968
   (`voiceover/whisper-report.md`); beat 22's "points it home" was heard as "points at home".
+- Dec 11 (Leo): the opening was performed as a whisper ("[quietly curious]": voiced in 25 % of its first 5.5 s at
+  −32 dB, against 41 % at −22 dB for a normal read of the same words). Beat 1 is now "[curious, measured]";
+  make_passages.py maps "quietly curious" to "curious" so it can't come back. Opening re-taken: p01 t7 (voiced
+  44 %, −24.5 dB, pitch spread 11.1 st). Whisper on the assembled voice: 0.968.

@@ -5,7 +5,8 @@ intonation carries across sentences (Leo, pass 3: per-line takes sounded reset a
     python3 youtube/02_videos/2026-W50_amazon-typo-domains/voiceover/make_passages.py
 
 Sent text = the script's words with its delivery tags, three changes only, all from earlier videos' lessons:
-- "softly" and "quiet" become "gently" and "calm": on W46 "[softly]" was performed as a whisper.
+- "softly", "quiet" and "quietly" become "gently", "calm" or nothing: on W46 "[softly]", and on W50 (Dec 11)
+  "[quietly curious]", were performed as a whisper.
 - "[beat]" becomes "[short pause]" (v4's own tag).
 - Said the way a person says them: "301" -> "three-oh-one", "RedirHub" -> "Redir Hub" (W46's alias, P-1).
 """
@@ -16,7 +17,7 @@ beats = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r'^\*\*(\d+)\.
 assert sorted(beats) == list(range(1, 24)), sorted(beats)
 PASSAGES = [(1, 4), (5, 9), (10, 11), (12, 14), (15, 18), (19, 20), (21, 23)]  # script v3: parts A-F, C in two (2-5 beats each)
 SAY = [('a 301.', 'a three-oh-one.'), ('RedirHub', 'Redir Hub')]
-TAG = [('softly', 'gently'), ('quiet,', 'calm,'), ('quietly amused', 'gently amused'), ('[beat]', '[short pause]')]
+TAG = [('quietly curious', 'curious'), ('softly', 'gently'), ('quiet,', 'calm,'), ('quietly amused', 'gently amused'), ('[beat]', '[short pause]')]
 
 
 def tagfix(s):

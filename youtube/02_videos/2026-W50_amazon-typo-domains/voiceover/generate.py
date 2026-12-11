@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TAKES = os.path.join(HERE, 'takes')
 VOICE, MODEL = 'GkP5h0UAcZQ2i4aDPipF', 'eleven_v4'
 SETTINGS = {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.19, 'use_speaker_boost': True, 'speed': 1.0}
-SEEDS = [42, 1042, 2042, 3042, 4042, 5042]
+SEEDS = [42, 1042, 2042, 3042, 4042, 5042, 6042, 7042, 8042]
 
 
 def call(body):
